@@ -26,10 +26,11 @@ export interface MustTryItem {
   maps_url: string;
   source: "curated" | "duckduckgo";
 }
-export type TravelMode = "walk" | "scooter" | "taxi";
+export type TravelMode = "auto" | "walk" | "scooter" | "taxi" | "car" | "transit";
 export type IslandTheme = "highland_pine" | "sunny_street" | "sakura_town" | "coastal_breeze";
 export type CafeStyle = "view" | "quality" | "both";
-export type StayStyle = "homestay" | "hotel" | "resort" | "budget";
+export type StayStyle = "any" | "none" | "homestay" | "hotel" | "resort" | "budget";
+export type BudgetTier = "flexible" | "budget" | "moderate" | "treat" | "custom";
 
 export interface MenuComboSuggestion {
   title: string;
@@ -232,7 +233,8 @@ export interface TripRequestPayload {
   cafe_style: CafeStyle;
   cuisine_prefs: string[];
   stay_style: StayStyle;
-  budget: "budget" | "moderate" | "treat";
+  budget: BudgetTier;
+  custom_budget_vnd: string;
   pace: "chill" | "balanced" | "packed";
   transport: TravelMode;
   custom_notes: string;

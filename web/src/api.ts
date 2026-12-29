@@ -184,10 +184,18 @@ function haversineKm(lat1: number, lon1: number, lat2: number, lon2: number): nu
 function makeClientLeg(a: PlaceCandidate, b: PlaceCandidate, preferred: TravelMode): RouteLeg {
   const straight = haversineKm(a.lat, a.lon, b.lat, b.lon);
   const roadKm = Number(Math.max(0.18, straight * 1.3).toFixed(2));
-  const mode: TravelMode = roadKm <= 0.75 ? "walk" : preferred;
+  const effPref: TravelMode = preferred === "auto" ? "scooter" : preferred;
+  const mode: TravelMode = roadKm <= 0.75 ? "walk" : effPref;
   const speed = mode === "walk" ? 4.5 : 22;
   const duration = Math.max(2, Math.round((roadKm / speed) * 60));
-  const gmode = mode === "walk" ? "walking" : mode === "scooter" ? "two-wheeler" : "driving";
+  const gmode =
+    mode === "walk"
+      ? "walking"
+      : mode === "transit"
+      ? "transit"
+      : mode === "scooter"
+      ? "two-wheeler"
+      : "driving";
   return {
     from_place_id: a.place_id,
     to_place_id: b.place_id,

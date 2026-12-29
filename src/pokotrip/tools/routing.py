@@ -28,7 +28,15 @@ def build_google_maps_directions_url(
     dest: PlaceCandidate,
     mode: TravelMode,
 ) -> str:
-    gmode = "walking" if mode == "walk" else "two-wheeler" if mode == "scooter" else "driving"
+    gmode = (
+        "walking"
+        if mode == "walk"
+        else "transit"
+        if mode == "transit"
+        else "two-wheeler"
+        if mode == "scooter"
+        else "driving"
+    )
     params = urlencode(
         {
             "api": "1",
@@ -43,12 +51,18 @@ def build_google_maps_directions_url(
 def _recommend_mode(distance_km: float, preferred: TravelMode) -> TravelMode:
     if distance_km <= 0.75:
         return "walk"
+    if preferred == "auto":
+        return "scooter"
     return preferred
 
 
 def _make_route_tip(distance_km: float, duration_min: int, mode: TravelMode) -> str:
     if mode == "walk":
         return f"Đi bộ thư thả tầm {duration_min} phút ({distance_km:.1f} km), tiện ghé chụp ảnh dọc đường."
+    if mode == "transit":
+        return f"Đi tàu điện/bus tầm {duration_min} phút ({distance_km:.1f} km), vừa nhanh vừa đỡ kẹt xe."
+    if mode == "car":
+        return f"Lái ô tô tầm {duration_min} phút ({distance_km:.1f} km), nhớ kiểm tra chỗ đậu gần quán."
     if mode == "scooter":
         if distance_km > 4.0:
             return f"Chạy xe máy khoảng {duration_min} phút ({distance_km:.1f} km), nhớ mang áo khoác nhẹ."

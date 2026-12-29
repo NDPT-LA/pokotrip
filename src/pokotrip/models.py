@@ -33,13 +33,15 @@ TravelFocus = Literal["balanced", "photo", "foodie", "explore"]
 
 TrustTier = Literal["verified_map_and_social", "verified_map", "social_lead"]
 
-TravelMode = Literal["walk", "scooter", "taxi"]
+TravelMode = Literal["auto", "walk", "scooter", "taxi", "car", "transit"]
 
 IslandTheme = Literal["highland_pine", "sunny_street", "sakura_town", "coastal_breeze"]
 
 CafeStyle = Literal["view", "quality", "both"]
 
-StayStyle = Literal["homestay", "hotel", "resort", "budget"]
+StayStyle = Literal["any", "none", "homestay", "hotel", "resort", "budget"]
+
+BudgetTier = Literal["flexible", "budget", "moderate", "treat", "custom"]
 
 
 class MenuComboSuggestion(BaseModel):
@@ -214,8 +216,8 @@ class AgentEvent(BaseModel):
 
 class TripRequest(BaseModel):
     destination: str = Field(..., min_length=2, max_length=120)
-    days: int = Field(default=2, ge=1, le=5)
-    group_size: int = Field(default=2, ge=1, le=12)
+    days: int = Field(default=2, ge=1, le=14)
+    group_size: int = Field(default=2, ge=1, le=30)
     travel_focus: TravelFocus = "balanced"
     start_mode: StartScheduleMode = "standard"
     start_time: str = "07:30"  # HH:MM e.g. "04:30", "05:00", "07:30", "09:30"
@@ -227,10 +229,11 @@ class TripRequest(BaseModel):
     cuisine_prefs: list[str] = Field(
         default_factory=lambda: ["local", "noodle_soup"]
     )
-    stay_style: StayStyle = "homestay"
-    budget: Literal["budget", "moderate", "treat"] = "moderate"
+    stay_style: StayStyle = "any"
+    budget: BudgetTier = "flexible"
+    custom_budget_vnd: str = Field(default="", max_length=60)
     pace: Literal["chill", "balanced", "packed"] = "balanced"
-    transport: TravelMode = "scooter"
+    transport: TravelMode = "auto"
     custom_notes: str = Field(default="", max_length=300)
 
 

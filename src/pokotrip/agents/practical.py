@@ -321,7 +321,8 @@ def build_practical_guide(
         best_area = str(preset["best_area"])
         raw_stays = list(preset["stays"])  # type: ignore[arg-type]
         # Prioritize user's preferred stay_style first!
-        raw_stays.sort(key=lambda x: 0 if x[2] == request.stay_style else 1)
+        if request.stay_style not in {"any", "none"}:
+            raw_stays.sort(key=lambda x: 0 if x[2] == request.stay_style else 1)
         for name, area, style, price, rating, why in raw_stays[:3]:
             room_fit = (
                 f" Phù hợp cho {g} người ({math.ceil(g / 2)} phòng đôi)."
@@ -346,6 +347,8 @@ def build_practical_guide(
         )
         # Use real OSM stays if Bento found any, else clean city-level estimates
         price_by_style: dict[StayStyle, str] = {
+            "any": "550k – 1.2tr/đêm",
+            "none": "0đ (đã có phòng / về trong ngày)",
             "budget": "320k – 550k/đêm",
             "homestay": "550k – 900k/đêm",
             "hotel": "950k – 1.6tr/đêm",
@@ -358,14 +361,15 @@ def build_practical_guide(
                     st_copy.price_per_night_vnd = price_by_style.get(request.stay_style, "600k – 1.1tr/đêm")
                 stay_options.append(st_copy)
         if not stay_options:
+            eff_style: StayStyle = "homestay" if request.stay_style in {"any", "none"} else request.stay_style
             stay_options = [
                 StayOption(
                     name=f"Homestay / Boutique Trung Tâm {center.destination}",
                     area=f"Trung tâm {center.destination}",
-                    style=request.stay_style,
-                    price_per_night_vnd=price_by_style[request.stay_style],
+                    style=eff_style,
+                    price_per_night_vnd=price_by_style[eff_style],
                     why_fit=f"Gần trục ăn chơi chính, thuận tiện cho nhóm {g} người ({math.ceil(g / 2)} phòng).",
-                    maps_url=_maps_search_url(f"{request.stay_style} tốt nhất {center.destination}"),
+                    maps_url=_maps_search_url(f"{eff_style} tốt nhất {center.destination}"),
                 ),
                 StayOption(
                     name=f"Khách sạn 3–4★ gần cụm quán ăn {center.destination}",
@@ -377,8 +381,13 @@ def build_practical_guide(
                 ),
             ]
 
-    # 2. Rental & transport guide scaled to group_size
+    # 2. Rental & transport guide scaled to group_size & auto-resolved transport
     is_jp = center.country_code == "jp"
+    is_island_walk = any(k in low_dest for k in ("trường châu", "cheung chau", "hội an", "hoi an"))
+    eff_transport = request.transport
+    if eff_transport == "auto":
+        eff_transport = "transit" if is_jp else "walk" if is_island_walk else ("car" if g >= 5 else "scooter")
+
     scooter_low, scooter_high = preset["scooter_day"] if preset else (120, 155)  # type: ignore[misc]
     car_low, car_high = preset["car_day"] if preset else (750, 950)  # type: ignore[misc]
     tips = list(preset["rental_tips"]) if preset else [  # type: ignore[arg-type]
@@ -386,18 +395,18 @@ def build_practical_guide(
         "Hỏi lễ tân chỗ ở để thuê xe giao tận cửa, thường không cần cọc tiền mặt lớn.",
     ]
 
-    if is_jp or request.transport == "walk":
-        per_day_low = 140 if is_jp else 50
-        per_day_high = 220 if is_jp else 120
+    if eff_transport in {"walk", "transit"} or (is_jp and eff_transport != "car"):
+        per_day_low = 140 if is_jp else 75 if eff_transport == "transit" else 50
+        per_day_high = 220 if is_jp else 140 if eff_transport == "transit" else 120
         rental = RentalGuide(
-            recommended_vehicle="Đi bộ kết hợp Tàu điện / Bus nội đô" if is_jp else f"Đi bộ kết hợp Grab/Taxi ngắn ({g} người)",
+            recommended_vehicle="Đi bộ kết hợp Tàu điện / Bus nội đô" if (is_jp or eff_transport == "transit") else f"Đi bộ / Xe đạp kết hợp Grab ngắn ({g} người)",
             price_per_day_vnd=_fmt_range(per_day_low * g, per_day_high * g) + "/ngày (cả nhóm)",
-            fuel_or_transit_note="Lộ trình tuyến tính gọn giúp tiết kiệm tối đa tiền tàu/xe." if is_jp else "Các chặng cách nhau ngắn, đi bộ kết hợp bắt xe khi mỏi chân rất hợp lý.",
+            fuel_or_transit_note="Lộ trình tuyến tính gọn giúp tiết kiệm tối đa tiền tàu/xe." if (is_jp or eff_transport == "transit") else "Các chặng cách nhau ngắn, đi bộ/xe đạp kết hợp bắt xe khi mỏi chân rất hợp lý.",
             per_person_per_day_vnd=_fmt_range(per_day_low, per_day_high) + "/người/ngày",
             tips=tips,
         )
         transport_pp_day_low, transport_pp_day_high = per_day_low, per_day_high
-    elif request.transport == "scooter":
+    elif eff_transport == "scooter":
         bikes = max(1, math.ceil(g / 2))
         fuel_k = 45 * bikes
         day_low = bikes * scooter_low + fuel_k
@@ -414,18 +423,22 @@ def build_practical_guide(
         transport_pp_day_low, transport_pp_day_high = pp_low, pp_high
     else:
         # Taxi / Grab or self-drive car
-        cars = max(1, math.ceil(g / 4))
+        seats = 7 if g >= 5 else 4
+        cars = max(1, math.ceil(g / seats))
         veh_label = (
-            f"Grab 4 chỗ / Thuê {cars} xe tự lái" if g <= 4 else f"Thuê xe 7 chỗ / {cars} xe Grab 4 chỗ"
+            f"Thuê {cars} xe ô tô tự lái ({seats} chỗ) cho nhóm {g} người"
+            if eff_transport == "car"
+            else (f"Grab 4 chỗ / Thuê {cars} xe cho {g} người" if g <= 4 else f"Thuê {cars} xe 7 chỗ / Grab chia nhóm {g} người")
         )
-        day_low = int(round(car_low * 0.65)) * cars if g <= 2 else car_low * cars
-        day_high = int(round(car_high * 0.85)) * cars if g <= 2 else car_high * cars
+        mult = 1.25 if seats == 7 else 1.0
+        day_low = int(round(car_low * mult * (0.7 if (g <= 2 and eff_transport == "taxi") else 1.0))) * cars
+        day_high = int(round(car_high * mult * (0.9 if (g <= 2 and eff_transport == "taxi") else 1.0))) * cars
         pp_low = int(round(day_low / g))
         pp_high = int(round(day_high / g))
         rental = RentalGuide(
             recommended_vehicle=veh_label,
             price_per_day_vnd=f"{_fmt_range(day_low, day_high)}/ngày",
-            fuel_or_transit_note="Mát mẻ không ngại nắng mưa, chia đầu người rất êm nếu đi từ 3–4 bạn.",
+            fuel_or_transit_note="Mát mẻ không ngại nắng mưa, chia đầu người rất êm khi đi nhóm đông.",
             per_person_per_day_vnd=f"{_fmt_range(pp_low, pp_high)}/người/ngày",
             tips=tips,
         )
@@ -433,15 +446,20 @@ def build_practical_guide(
 
     # 3. Cost breakdown per person & whole group
     room_per_night_map: dict[StayStyle, tuple[int, int]] = {
+        "any": (650, 1150) if not is_jp else (2200, 3400),
+        "none": (0, 0),
         "budget": (350, 550) if not is_jp else (1200, 1700),
         "homestay": (600, 900) if not is_jp else (2000, 3000),
         "hotel": (1100, 1700) if not is_jp else (3000, 4500),
         "resort": (2200, 3400) if not is_jp else (5000, 7200),
     }
-    r_low, r_high = room_per_night_map[request.stay_style]
+    r_low, r_high = room_per_night_map.get(request.stay_style, room_per_night_map["any"])
     rooms_needed = max(1, math.ceil(g / 2))
-    effective_nights = request.days - 1  # 1-day trip = 0 nights; 2-day trip = 1 night; 3-day = 2 nights
-    if effective_nights == 0:
+    effective_nights = request.days - 1
+    if request.stay_style == "none":
+        stay_pp_low, stay_pp_high = 0, 0
+        stay_label = "0đ (đã có phòng / không cần thuê)"
+    elif effective_nights == 0:
         stay_pp_low, stay_pp_high = 0, 0
         stay_label = "0đ (đi về trong ngày)"
     else:
@@ -452,9 +470,11 @@ def build_practical_guide(
     food_day_map = {
         "budget": (320, 480) if not is_jp else (950, 1300),
         "moderate": (480, 750) if not is_jp else (1300, 1850),
+        "flexible": (450, 780) if not is_jp else (1250, 1900),
+        "custom": (450, 780) if not is_jp else (1250, 1900),
         "treat": (780, 1200) if not is_jp else (1900, 2800),
     }
-    f_low, f_high = food_day_map[request.budget]
+    f_low, f_high = food_day_map.get(request.budget, food_day_map["moderate"])
     food_pp_low = f_low * request.days
     food_pp_high = f_high * request.days
 
@@ -467,6 +487,12 @@ def build_practical_guide(
     tot_pp_low = stay_pp_low + trans_pp_low + food_pp_low + ticket_pp_low
     tot_pp_high = stay_pp_high + trans_pp_high + food_pp_high + ticket_pp_high
 
+    total_pp_str = (
+        f"{_fmt_range(tot_pp_low, tot_pp_high)} (mục tiêu: {request.custom_budget_vnd})"
+        if request.budget == "custom" and request.custom_budget_vnd.strip()
+        else _fmt_range(tot_pp_low, tot_pp_high)
+    )
+
     cost = CostBreakdown(
         group_size=g,
         nights=effective_nights,
@@ -474,7 +500,7 @@ def build_practical_guide(
         transport_per_person_vnd=_fmt_range(trans_pp_low, trans_pp_high),
         food_cafe_per_person_vnd=_fmt_range(food_pp_low, food_pp_high),
         tickets_misc_per_person_vnd=_fmt_range(ticket_pp_low, ticket_pp_high),
-        total_per_person_vnd=_fmt_range(tot_pp_low, tot_pp_high),
+        total_per_person_vnd=total_pp_str,
         total_group_vnd=_fmt_range(tot_pp_low * g, tot_pp_high * g),
     )
 

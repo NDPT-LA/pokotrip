@@ -7,6 +7,7 @@ import {
   CATEGORY_META,
   type AgendaSlot,
   type AgentEvent,
+  type BudgetTier,
   type CafeStyle,
   type DayPlan,
   type MustTryItem,
@@ -145,31 +146,36 @@ function mountShell(): void {
 
           <div class="form-row-3">
             <div class="form-group">
-              <label for="inp-days">Số ngày</label>
-              <select id="inp-days" class="select-input">
-                <option value="1">1 ngày</option>
-                <option value="2" selected>2 ngày</option>
-                <option value="3">3 ngày</option>
-                <option value="4">4 ngày</option>
-              </select>
+              <label for="inp-days">Số ngày (1–14)</label>
+              <div class="stepper-box">
+                <button type="button" class="stepper-btn" data-step-target="inp-days" data-step-delta="-1">−</button>
+                <input id="inp-days" type="number" class="stepper-input" min="1" max="14" value="2" />
+                <button type="button" class="stepper-btn" data-step-target="inp-days" data-step-delta="1">+</button>
+              </div>
             </div>
             <div class="form-group">
-              <label for="inp-group">Số người đi</label>
-              <select id="inp-group" class="select-input">
-                <option value="1">🧑 1 người</option>
-                <option value="2" selected>👫 2 người</option>
-                <option value="4">👯 4 người</option>
-                <option value="6">👨‍👩‍👧‍👦 6 người</option>
-              </select>
+              <label for="inp-group">Số người (1–30)</label>
+              <div class="stepper-box">
+                <button type="button" class="stepper-btn" data-step-target="inp-group" data-step-delta="-1">−</button>
+                <input id="inp-group" type="number" class="stepper-input" min="1" max="30" value="2" />
+                <button type="button" class="stepper-btn" data-step-target="inp-group" data-step-delta="1">+</button>
+              </div>
             </div>
             <div class="form-group">
               <label for="inp-budget">Ngân sách</label>
               <select id="inp-budget" class="select-input">
+                <option value="flexible" selected>✨ Linh hoạt</option>
                 <option value="budget">💸 Tiết kiệm</option>
-                <option value="moderate" selected>💰 Vừa phải</option>
-                <option value="treat">✨ Thoải mái</option>
+                <option value="moderate">💰 Vừa phải</option>
+                <option value="treat">💎 Thoải mái</option>
+                <option value="custom">✍️ Tự nhập...</option>
               </select>
             </div>
+          </div>
+
+          <div class="form-group" id="custom-budget-group" style="display:none">
+            <label for="inp-custom-budget">Mức ngân sách mong muốn / người</label>
+            <input id="inp-custom-budget" class="text-input" placeholder="VD: 1.5tr/người, dưới 800k/ngày, thoải mái..." />
           </div>
 
           <div class="form-row-3">
@@ -184,18 +190,23 @@ function mountShell(): void {
             <div class="form-group">
               <label for="inp-transport">Di chuyển</label>
               <select id="inp-transport" class="select-input">
-                <option value="scooter" selected>🛵 Xe máy</option>
-                <option value="walk">🚶 Đi bộ / Đạp xe</option>
-                <option value="taxi">🚕 Taxi / Ô tô</option>
+                <option value="auto" selected>✨ Theo nơi</option>
+                <option value="scooter">🛵 Xe máy</option>
+                <option value="walk">🚶 Đi bộ/Đạp xe</option>
+                <option value="taxi">🚕 Taxi / Grab</option>
+                <option value="car">🚗 Ô tô tự lái</option>
+                <option value="transit">🚆 Tàu / Bus</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="inp-stay">Chỗ ở ưu tiên</label>
+              <label for="inp-stay">Chỗ ở</label>
               <select id="inp-stay" class="select-input">
-                <option value="homestay" selected>🏡 Homestay</option>
+                <option value="any" selected>✨ Tuỳ chọn</option>
+                <option value="homestay">🏡 Homestay</option>
                 <option value="hotel">🏨 Khách sạn</option>
-                <option value="resort">🌴 Resort / Villa</option>
-                <option value="budget">🎒 Gọn tiết kiệm</option>
+                <option value="resort">🌴 Resort/Villa</option>
+                <option value="budget">🎒 Tiết kiệm</option>
+                <option value="none">✅ Đã có phòng</option>
               </select>
             </div>
           </div>
@@ -357,6 +368,30 @@ function bindGlobalControls(): void {
       btn.classList.add("selected");
       audio.playPop(610);
     });
+  });
+
+  // Number stepper buttons (- / +) for flexible days & group size
+  document.querySelectorAll<HTMLButtonElement>(".stepper-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetId = btn.dataset.stepTarget!;
+      const delta = Number(btn.dataset.stepDelta ?? 0);
+      const inp = document.getElementById(targetId) as HTMLInputElement;
+      const min = Number(inp.min || 1);
+      const max = Number(inp.max || 30);
+      const cur = Number(inp.value || min);
+      inp.value = String(Math.max(min, Math.min(max, cur + delta)));
+      audio.playPop(delta > 0 ? 630 : 510);
+    });
+  });
+
+  // Toggle inline custom budget field when user picks "✍️ Tự nhập..."
+  const budgetSel = document.getElementById("inp-budget") as HTMLSelectElement;
+  const customBudgetGroup = document.getElementById("custom-budget-group")!;
+  budgetSel.addEventListener("change", () => {
+    customBudgetGroup.style.display = budgetSel.value === "custom" ? "block" : "none";
+    if (budgetSel.value === "custom") {
+      (document.getElementById("inp-custom-budget") as HTMLInputElement).focus();
+    }
   });
 
   syncPlannerFormToCity(destInput.value, true);
@@ -645,7 +680,16 @@ function renderTimeline(): void {
 
     if (slot.route_to_next) {
       const leg = slot.route_to_next;
-      const modeIcon = leg.mode === "walk" ? "🚶 Đi bộ" : leg.mode === "scooter" ? "🛵 Xe máy" : "🚕 Taxi";
+      const modeIcon =
+        leg.mode === "walk"
+          ? "🚶 Đi bộ"
+          : leg.mode === "transit"
+          ? "🚆 Tàu / Bus"
+          : leg.mode === "car"
+          ? "🚗 Ô tô"
+          : leg.mode === "scooter"
+          ? "🛵 Xe máy"
+          : "🚕 Taxi";
       parts.push(`
         <div class="route-connector">
           <span>${modeIcon} · <strong>${leg.duration_min} phút</strong> (${leg.distance_km} km)</span>
@@ -886,9 +930,10 @@ function syncPlannerFormToCity(destination: string, updateTransport: boolean): v
 
 async function handleCreateTrip(): Promise<void> {
   const dest = (document.getElementById("inp-dest") as HTMLInputElement).value.trim();
-  const days = Number((document.getElementById("inp-days") as HTMLSelectElement).value);
-  const groupSize = Number((document.getElementById("inp-group") as HTMLSelectElement).value);
-  const budget = (document.getElementById("inp-budget") as HTMLSelectElement).value as "budget" | "moderate" | "treat";
+  const days = Math.max(1, Math.min(14, Number((document.getElementById("inp-days") as HTMLInputElement).value) || 2));
+  const groupSize = Math.max(1, Math.min(30, Number((document.getElementById("inp-group") as HTMLInputElement).value) || 2));
+  const budget = (document.getElementById("inp-budget") as HTMLSelectElement).value as BudgetTier;
+  const customBudgetVnd = (document.getElementById("inp-custom-budget") as HTMLInputElement).value.trim();
   const pace = (document.getElementById("inp-pace") as HTMLSelectElement).value as "chill" | "balanced" | "packed";
   const transport = (document.getElementById("inp-transport") as HTMLSelectElement).value as TravelMode;
   const stayStyle = (document.getElementById("inp-stay") as HTMLSelectElement).value as StayStyle;
@@ -946,6 +991,7 @@ async function handleCreateTrip(): Promise<void> {
         pace,
         transport,
         budget,
+        custom_budget_vnd: customBudgetVnd,
         custom_notes: customNotes,
         vibes: derivedVibes,
       },
