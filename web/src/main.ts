@@ -185,7 +185,7 @@ function mountShell(): void {
               <label for="inp-transport">Di chuyển</label>
               <select id="inp-transport" class="select-input">
                 <option value="scooter" selected>🛵 Xe máy</option>
-                <option value="walk">🚶 Đi bộ / Xe đạp / Tàu</option>
+                <option value="walk">🚶 Đi bộ / Đạp xe</option>
                 <option value="taxi">🚕 Taxi / Ô tô</option>
               </select>
             </div>

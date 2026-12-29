@@ -3,7 +3,7 @@
   "title": "Trường Châu 1 Ngày: Ăn Malo (Mochi Xoài), Cá Viên Khổng Lồ & Đạp Xe Biển",
   "subtitle": "Lịch trình đi bộ & đạp xe chuẩn đảo biển Animal Crossing — gom đủ các món phải ăn ở Trường Châu!",
   "destination": "Trường Châu",
-  "created_at": "2026-12-29T06:28:42.359229+00:00",
+  "created_at": "2026-12-29T06:30:26.293536+00:00",
   "center": {
     "destination": "Trường Châu",
     "display_name": "Cheung Chau Island, Hong Kong",
@@ -42,8 +42,8 @@
       "why_famous": "Đặc sản số 1 phải ăn khi đặt chân lên đảo Trường Châu — vỏ mochi dẻo mềm bọc nguyên miếng xoài tươi mọng lạnh!",
       "best_time": "Ăn ngay khi xuống phà / Tráng miệng trưa",
       "price_hint": "~45k – 60k/cái",
-      "matched_slot_id": "cc_d1_s1",
-      "matched_place_name": "Kwok Kam Kee Cake Shop (Bánh bao Bình An)",
+      "matched_slot_id": "cc_d1_s2",
+      "matched_place_name": "Wan Sing Dessert — Mochi Xoài (Malo Trường Châu)",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Mochi+Xo%C3%A0i+%28Malo+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u%29+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
       "source": "curated"
     },
@@ -1122,7 +1122,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:28:42.359223+00:00",
+      "timestamp": "2026-12-29T06:30:26.293529+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1131,7 +1131,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:28:42.359224+00:00",
+      "timestamp": "2026-12-29T06:30:26.293530+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1140,7 +1140,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:28:42.359225+00:00",
+      "timestamp": "2026-12-29T06:30:26.293531+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1149,7 +1149,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:28:42.359227+00:00",
+      "timestamp": "2026-12-29T06:30:26.293533+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1158,7 +1158,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:28:42.359228+00:00",
+      "timestamp": "2026-12-29T06:30:26.293534+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

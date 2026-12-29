@@ -3,7 +3,7 @@
   "title": "Đà Lạt 2 Ngày: Săn Quán Hot & Tuyến Thẳng Không Vòng Ngược",
   "subtitle": "Từ Túi Mơ To xuôi Ga cổ, Hồ Xuân Hương tới Đồi Thông & Lẩu Gà Lá É — có sẵn option trú mưa!",
   "destination": "Đà Lạt",
-  "created_at": "2026-12-29T06:28:42.357642+00:00",
+  "created_at": "2026-12-29T06:30:26.292412+00:00",
   "center": {
     "destination": "Đà Lạt",
     "display_name": "Đà Lạt, Lâm Đồng, Việt Nam",
@@ -2519,7 +2519,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:28:42.357422+00:00",
+      "timestamp": "2026-12-29T06:30:26.292178+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -2528,7 +2528,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:28:42.357633+00:00",
+      "timestamp": "2026-12-29T06:30:26.292402+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -2537,7 +2537,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:28:42.357635+00:00",
+      "timestamp": "2026-12-29T06:30:26.292404+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -2546,7 +2546,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:28:42.357637+00:00",
+      "timestamp": "2026-12-29T06:30:26.292408+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -2555,7 +2555,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:28:42.357638+00:00",
+      "timestamp": "2026-12-29T06:30:26.292409+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

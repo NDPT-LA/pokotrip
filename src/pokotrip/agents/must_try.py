@@ -15,8 +15,8 @@ def _maps_url(query: str) -> str:
 # Tuple format: (item_id, emoji, name, kind, why_famous, best_time, price_hint, match_keywords)
 CITY_MUST_TRY: dict[str, list[tuple[str, str, str, str, str, str, str, tuple[str, ...]]]] = {
     "trường châu": [
-        ("cc_malo", "🥭", "Bánh Mochi Xoài (Malo Trường Châu)", "food", "Đặc sản số 1 phải ăn khi đặt chân lên đảo Trường Châu — vỏ mochi dẻo mềm bọc nguyên miếng xoài tươi mọng lạnh!", "Ăn ngay khi xuống phà / Tráng miệng trưa", "~45k – 60k/cái", ("mochi", "malo", "xoài", "mango", "trường châu")),
-        ("cc_fishball", "🍢", "Cá viên khổng lồ (Big Fishballs)", "food", "Xiên cá viên to bằng nắm tay dai giòn sần sật, chấm sốt cà ri cay nhẹ cực cuốn dọc phố ven cảng.", "Ăn vặt sáng / chiều", "~40k – 55k/xiên", ("cá viên", "fishball", "kam wing", "hải sản")),
+        ("cc_malo", "🥭", "Bánh Mochi Xoài (Malo Trường Châu)", "food", "Đặc sản số 1 phải ăn khi đặt chân lên đảo Trường Châu — vỏ mochi dẻo mềm bọc nguyên miếng xoài tươi mọng lạnh!", "Ăn ngay khi xuống phà / Tráng miệng trưa", "~45k – 60k/cái", ("mochi", "malo", "xoài", "mango", "wan sing")),
+        ("cc_fishball", "🍢", "Cá viên khổng lồ (Big Fishballs)", "food", "Xiên cá viên to bằng nắm tay dai giòn sần sật, chấm sốt cà ri cay nhẹ cực cuốn dọc phố ven cảng.", "Ăn vặt sáng / chiều", "~40k – 55k/xiên", ("cá viên", "fishball", "kam wing")),
         ("cc_bun", "🥟", "Bánh bao Bình An (Ping On Bun)", "food", "Biểu tượng may mắn của lễ hội Trường Châu, nhân hạt sen/mè đen/đậu đỏ mềm thơm nóng hổi.", "Sáng hoặc mua làm quà", "~35k – 45k/cái", ("bánh bao", "ping on", "kwok kam", "bun")),
         ("cc_potato", "🥔", "Khoai tây lốc xoáy & Kem dưa hấu", "food", "Món ăn vặt quốc dân vừa đi bộ dạo bến phà vừa nhâm nhi rắc phô mai/rong biển.", "Xế chiều", "~55k – 75k", ("khoai tây", "ăn vặt", "snack", "bến phà")),
         ("cc_bike", "🚲", "Đạp xe ven biển & ngắm hoàng hôn Tung Wan", "experience", "Đảo không có ô tô nên thuê xe đạp dạo quanh bãi biển Tung Wan & đỉnh North Lookout cực chill kiểu Animal Crossing!", "Hoàng hôn 16:30 – 18:00", "~90k – 130k/buổi", ("đạp xe", "tung wan", "hoàng hôn", "lookout", "biển")),
