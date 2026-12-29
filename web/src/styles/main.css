@@ -223,14 +223,16 @@ body,
 
 .btn-tour {
   font-family: var(--font-display);
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
-  padding: 6px 12px;
+  padding: 6px 11px;
   border-radius: 999px;
   border: 2px solid #5aa466;
   background: var(--leaf-soft);
   color: var(--leaf-deep);
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
   box-shadow: 0 3px 0 #b7dfbc;
   transition: transform 0.12s;
 }
@@ -1327,16 +1329,23 @@ body,
   background: #e87a52;
 }
 
-/* Floating HUD top-right */
+/* Floating HUD top-right (respects top-left Leaflet +/- zoom clearance!) */
 .stage-hud-top {
   position: absolute;
-  top: 16px;
-  right: 16px;
+  top: 14px;
+  right: 14px;
+  left: 58px;
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: flex-end;
+  gap: 6px;
   flex-wrap: wrap;
+  pointer-events: none;
   z-index: 700;
+}
+
+.stage-hud-top > * {
+  pointer-events: auto;
 }
 
 .hud-pill {
