@@ -878,9 +878,9 @@ body,
   height: 100%;
 }
 
-/* Cozy Pokopia / Animal Crossing warm pastel filter for real Leaflet map tiles */
+/* Cozy Pokopia / Animal Crossing warm pastel filter for real OpenStreetMap tiles */
 .map-host .leaflet-tile-pane {
-  filter: sepia(14%) saturate(118%) brightness(102%) hue-rotate(-5deg);
+  filter: sepia(16%) saturate(112%) brightness(102%) contrast(96%) hue-rotate(-5deg);
 }
 
 .map-host .leaflet-control-zoom {
@@ -978,23 +978,31 @@ body,
   box-shadow: 0 3px 8px rgba(60, 44, 28, 0.14);
 }
 
-/* Backup / Alternative Pin on Map */
+/* Backup / Alternative Pin on Map (compact icon, expands on hover!) */
 .map-backup-pin {
   transform: translate(-50%, -50%);
   display: inline-flex;
   align-items: center;
-  gap: 3px;
-  padding: 3px 8px;
+  gap: 4px;
+  padding: 4px 7px;
   border-radius: 999px;
-  background: rgba(242, 238, 255, 0.95);
+  background: rgba(242, 238, 255, 0.96);
   border: 2px dashed #8f7dc7;
   color: #54458c;
   font-family: var(--font-body);
   font-size: 11px;
   font-weight: 800;
   white-space: nowrap;
-  box-shadow: 0 4px 10px rgba(74, 58, 128, 0.18);
+  box-shadow: 0 4px 10px rgba(74, 58, 128, 0.2);
   cursor: pointer;
+}
+
+.map-backup-pin .mbp-hover-name {
+  display: none;
+}
+
+.map-backup-pin:hover .mbp-hover-name {
+  display: inline;
 }
 
 .map-backup-popup {

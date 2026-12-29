@@ -34,10 +34,10 @@ export class CozyRealMap {
       preferCanvas: false,
     }).setView([11.9404, 108.4583], 14);
 
-    // CartoDB Voyager: crisp street names, parks, water & landmarks — tinted cozy pastel via CSS!
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> · <a href="https://carto.com/">CARTO</a>',
-      subdomains: "abcd",
+    // OpenStreetMap standard tiles (100% keyless, crisp Vietnamese/global street names, lakes & coastlines!)
+    // Tinted into warm Pokopia / Animal Crossing pastel parchment via CSS filter.
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       maxZoom: 19,
     }).addTo(this.map);
 
@@ -173,14 +173,16 @@ export class CozyRealMap {
       mk.setZIndexOffset(isActive ? 850 : 400 + s.order);
     }
 
-    // Highlight outgoing leg from active stop in warm coral!
+    // Highlight outgoing leg from active stop in warm coral & only show its midpoint pill so map stays clean!
     for (const [sid, entry] of this.legLines.entries()) {
       const isActiveLeg = sid === slotId;
       entry.line.setStyle({
         color: isActiveLeg ? "#ef7550" : "#5ea867",
-        weight: isActiveLeg ? 6 : 4.5,
-        opacity: isActiveLeg ? 1.0 : 0.78,
+        weight: isActiveLeg ? 6.5 : 4.2,
+        opacity: isActiveLeg ? 1.0 : 0.72,
       });
+      entry.badge.setOpacity(isActiveLeg ? 1.0 : 0.0);
+      entry.badge.setZIndexOffset(isActiveLeg ? 760 : 100);
       if (isActiveLeg) {
         entry.casing.bringToFront();
         entry.line.bringToFront();
@@ -276,7 +278,7 @@ export class CozyRealMap {
         zIndexOffset: 360,
         icon: L.divIcon({
           className: "map-backup-pin-wrap",
-          html: `<div class="map-backup-pin" title="${escapeAttr(b.place.name)}">🔄 ${escapeHtml(truncate(b.place.name, 16))}</div>`,
+          html: `<div class="map-backup-pin" title="Quán dự phòng: ${escapeAttr(b.place.name)}">🔄<span class="mbp-hover-name">${escapeHtml(truncate(b.place.name, 16))}</span></div>`,
           iconSize: [0, 0],
         }),
       })
