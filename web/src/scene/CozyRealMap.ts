@@ -154,6 +154,13 @@ export class CozyRealMap {
     this.focusSlot(targetId, true);
   }
 
+  private getBottomMapPadding(): number {
+    const card = document.getElementById("stop-action-card");
+    if (!card) return 96;
+    const h = card.getBoundingClientRect().height;
+    return Math.max(72, Math.min(220, Math.round(h + 26)));
+  }
+
   public focusSlot(slotId: string, skipFly = false): void {
     if (!this.currentDay) return;
     const slots = this.currentDay.slots;
@@ -207,7 +214,8 @@ export class CozyRealMap {
     }
 
     if (!skipFly) {
-      // Frame active stop cleanly (with bottom room for the Stop Action Card!)
+      // Frame active stop cleanly above the Stop Action Card based on its actual height!
+      const bottomPad = this.getBottomMapPadding();
       const nextSlot = slots[idx + 1];
       if (nextSlot) {
         const bounds = L.latLngBounds(
@@ -215,8 +223,8 @@ export class CozyRealMap {
           [nextSlot.primary.lat, nextSlot.primary.lon]
         );
         this.map.flyToBounds(bounds, {
-          paddingTopLeft: [56, 76],
-          paddingBottomRight: [56, 215],
+          paddingTopLeft: [48, 68],
+          paddingBottomRight: [48, bottomPad],
           maxZoom: 16,
           duration: 0.65,
         });
@@ -233,8 +241,8 @@ export class CozyRealMap {
     const pts: [number, number][] = this.currentDay.slots.map((s) => [s.primary.lat, s.primary.lon]);
     const bounds = L.latLngBounds(pts);
     const opts: L.FitBoundsOptions = {
-      paddingTopLeft: [54, 72],
-      paddingBottomRight: [54, 215],
+      paddingTopLeft: [48, 68],
+      paddingBottomRight: [48, this.getBottomMapPadding()],
       maxZoom: 16,
       animate,
     };

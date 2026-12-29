@@ -112,15 +112,18 @@ function mountShell(): void {
           <button id="btn-audio" class="hud-pill" type="button">🔊</button>
         </div>
 
-        <!-- Rich On-Map Stop Action Card: What to do right here + Next step + Quick navigation! -->
+        <!-- Rich On-Map Stop Action Card (collapsible so map is ALWAYS clear & unobstructed!) -->
         <div id="stop-action-card" class="stop-action-card">
           <div class="sac-header">
             <div class="sac-title-col">
-              <span id="sac-badge" class="sac-badge">🌿 PokoTrip</span>
-              <h3 id="sac-place-name">Chọn một điểm dừng trên bản đồ</h3>
+              <div class="sac-title-inline">
+                <span id="sac-badge" class="sac-badge">🌿 PokoTrip</span>
+                <h3 id="sac-place-name">Chọn một điểm dừng trên bản đồ</h3>
+              </div>
               <div id="sac-meta" class="sac-meta">Xem đường đi thực tế, món nên ăn và chặng tiếp theo ngay tại đây</div>
             </div>
             <div class="sac-nav-btns">
+              <button id="btn-toggle-sac" class="sac-step-btn" type="button" title="Thu gọn / Mở rộng thẻ">▼</button>
               <button id="btn-prev-stop" class="sac-step-btn" type="button" title="Điểm trước">◀</button>
               <button id="btn-next-stop" class="sac-step-btn primary" type="button" title="Điểm kế tiếp">Tiếp ▶</button>
             </div>
@@ -382,6 +385,20 @@ function bindGlobalControls(): void {
 
   document.getElementById("btn-prev-stop")!.addEventListener("click", () => stepSlot(-1));
   document.getElementById("btn-next-stop")!.addEventListener("click", () => stepSlot(1));
+
+  // Collapsible Stop Action Card (starts compact on narrower/shorter panes so map stays 90% open!)
+  const sacEl = document.getElementById("stop-action-card")!;
+  const toggleSacBtn = document.getElementById("btn-toggle-sac")!;
+  const setSacCollapsed = (collapsed: boolean) => {
+    sacEl.classList.toggle("collapsed", collapsed);
+    toggleSacBtn.textContent = collapsed ? "▲" : "▼";
+    toggleSacBtn.title = collapsed ? "Mở chi tiết chặng" : "Thu gọn để xem bản đồ rộng hơn";
+  };
+  setSacCollapsed(window.innerWidth < 1180 || window.innerHeight < 760);
+  toggleSacBtn.addEventListener("click", () => {
+    setSacCollapsed(!sacEl.classList.contains("collapsed"));
+    audio.playPop(540);
+  });
 
   // Planner Modal
   const plannerModal = document.getElementById("planner-modal")!;
