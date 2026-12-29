@@ -1,4 +1,4 @@
-/** Gentle Animal Crossing / Pokopia-style Web Audio chimes (opt-in / toggleable). */
+/** Gentle cozy pastel Web Audio chimes (opt-in / toggleable). */
 
 export class CozyAudio {
   private ctx: AudioContext | null = null;

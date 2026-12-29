@@ -971,7 +971,7 @@ body,
   height: 100%;
 }
 
-/* Cozy Pokopia / Animal Crossing warm pastel filter for real OpenStreetMap tiles */
+/* Cozy warm pastel filter for real OpenStreetMap tiles */
 .map-host .leaflet-tile-pane {
   filter: sepia(16%) saturate(112%) brightness(102%) contrast(96%) hue-rotate(-5deg);
 }
@@ -1456,7 +1456,7 @@ body,
   background: #fff;
 }
 
-/* Animal Crossing Villager Dialogue Box at bottom of 3D stage */
+/* Cozy Dialogue Box at bottom of 3D stage */
 .villager-box {
   position: absolute;
   left: 50%;

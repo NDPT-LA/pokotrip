@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "pokotrip"
 version = "0.1.0"
-description = "Cozy multi-agent travel agenda planner powered by social trends, OpenStreetMap/Google Maps, and OSRM routing — displayed as a Pokopia / Animal Crossing 3D island."
+description = "Cozy multi-agent travel agenda planner powered by social trends, OpenStreetMap/Google Maps, and OSRM routing — displayed as a cute pastel interactive map & 3D diorama island."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }

@@ -85,7 +85,7 @@ CURATED_CITY_PLACES: dict[str, list[PlaceCandidate]] = {
         _p("dl_b3", "Phở Bằng Nguyễn Văn Trỗi", "breakfast", 11.9445, 108.4384, "18 Nguyễn Văn Trỗi, P.1, Đà Lạt", 4.5, 1120, "$", "55k–75k", ["Phở tái nạm nước thanh", "Quẩy giòn"], ["Trú mưa ấm áp", "Ít phải chờ"], 0.72, "Quán phở gia truyền nước dùng ngọt thanh, dự phòng hoàn hảo khi trời mưa"),
         _p("dl_c1", "Tiệm Cà Phê Túi Mơ To", "coffee", 11.9585, 108.4728, "Hẻm 31 Sào Nam, P.11, Đà Lạt", 4.6, 6820, "$$", "65k–95k", ["Cà phê kem muối", "Trà hoa cúc mật ong"], ["Hot TikTok", "Vườn cúc họa mi", "View đồi"], 0.96, "Biểu tượng sống ảo Đà Lạt, góc nhà kính và vườn cúc ngập tràn TikTok", indoor=False),
         _p("dl_c2", "La Viet Coffee Nguyên Công Trứ", "coffee", 11.9532, 108.4426, "200 Nguyễn Công Trứ, P.8, Đà Lạt", 4.6, 3910, "$$", "60k–95k", ["Cold Brew Cầu Đất", "Pour Over Arabica"], ["Specialty coffee", "Top Google Maps", "Trong nhà rộng"], 0.89, "Xưởng rang cà phê specialty 4.6★ siêu chill, phương án trú mưa lý tưởng"),
-        _p("dl_c3", "Still Cafe Nguyễn Trãi", "afternoon_cafe", 11.9438, 108.4552, "59 Nguyễn Trãi, P.9, Đà Lạt", 4.5, 2890, "$$", "55k–85k", ["Matcha Latte", "Bánh mì Totoro"], ["Vibe Ghibli/Pokopia", "Hot TikTok", "Cute"], 0.92, "Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương"),
+        _p("dl_c3", "Still Cafe Nguyễn Trãi", "afternoon_cafe", 11.9438, 108.4552, "59 Nguyễn Trãi, P.9, Đà Lạt", 4.5, 2890, "$$", "55k–85k", ["Matcha Latte", "Bánh mì nướng phô mai"], ["Vibe nhà gỗ cute", "Hot TikTok", "Cozy"], 0.92, "Tổ hợp tiệm bánh, tiệm cà phê gỗ phong cách hoạt hình Nhật siêu dễ thương"),
         _p("dl_a1", "Ga Đà Lạt (Nhà ga cổ)", "activity", 11.9419, 108.4545, "Quang Trung, P.10, Đà Lạt", 4.5, 9120, "$", "50k", ["Toa tàu gỗ cổ", "Chụp ảnh kiến trúc Pháp"], ["Check-in biểu tượng", "Ngay cạnh Still Cafe"], 0.86, "Ngay sát trục Nguyễn Trãi - Yersin, đi bộ sang Still Cafe chỉ 3 phút"),
         _p("dl_a2", "Hồ Xuân Hương & Quảng Trường Lâm Viên", "activity", 11.9408, 108.4452, "Trần Quốc Toản, P.1, Đà Lạt", 4.6, 14200, "$", "0đ", ["Dạo bờ hồ", "Check-in nụ hoa Atiso"], ["Không gian xanh", "Tuyến đường thẳng"], 0.82, "Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa", indoor=False),
         _p("dl_l1", "Nem Nướng Bà Hùng Phan Đình Phùng", "lunch", 11.9450, 108.4368, "328 Phan Đình Phùng, P.2, Đà Lạt", 4.4, 4120, "$$", "75k–110k", ["Nem nướng cuốn bánh tráng", "Nước chấm tương đậu nóng"], ["Đặc sản phải thử", "Top Google Maps"], 0.87, "Nem nướng giòn thơm, nước chấm sánh mịn được review dày đặc"),
@@ -121,7 +121,7 @@ CURATED_CITY_PLACES: dict[str, list[PlaceCandidate]] = {
         _p("tk_ac1", "The Matcha Tokyo Shibuya Miyashita", "afternoon_cafe", 35.6620, 139.7020, "MIYASHITA PARK, Shibuya, Tokyo", 4.6, 2150, "$$", "110k–160k", ["100% Organic Matcha Latte", "Kem mềm Matcha"], ["Trend Matcha", "Hot TikTok", "Công viên tầng mái"], 0.94, "Matcha đánh tay tại quầy ngay khu công viên trên cao Miyashita Park"),
         _p("tk_s1", "Shibuya Sky Observation Deck", "sunset", 35.6584, 139.7022, "Shibuya Scramble Square 46F, Tokyo", 4.7, 26500, "$$$", "420k", ["Hoàng hôn nhìn thấy núi Phú Sĩ", "Góc thang cuốn kính"], ["Biểu tượng TikTok", "Hoàng hôn 360°"], 0.98, "Điểm ngắm hoàng hôn đẹp nhất Tokyo, nối thẳng xuống từ Miyashita Park chỉ 5 phút đi bộ", indoor=False),
         _p("tk_d1", "Uobei Genki Sushi / Gyukatsu Motomura Shibuya", "dinner", 35.6579, 139.7003, "Shibuya Center, Tokyo", 4.6, 6230, "$$", "260k–380k", ["Bò Gyukatsu nướng đá tại bàn", "Sốt mù tạt mật ong"], ["Top Google Maps", "Hot TikTok"], 0.93, "Bò tẩm bột chiên giòn tự áp chảo đá nóng, ngay dưới chân khu Shibuya"),
-        _p("tk_n1", "Nakameguro Riverside & Starbucks Reserve Roastery", "nightlife", 35.6492, 139.6927, "2-19-23 Aobadai, Meguro, Tokyo", 4.6, 9820, "$$", "180k–280k", ["Cocktail Espresso Martini", "Dạo kênh đèn lồng"], ["Cozy đêm", "Vibe Animal Crossing", "Chốt tuyến Nam"], 0.92, "Đi thẳng tiếp về phía Nam tới bờ kênh Nakameguro lung linh đèn vàng siêu ấm cúng"),
+        _p("tk_n1", "Nakameguro Riverside & Starbucks Reserve Roastery", "nightlife", 35.6492, 139.6927, "2-19-23 Aobadai, Meguro, Tokyo", 4.6, 9820, "$$", "180k–280k", ["Cocktail Espresso Martini", "Dạo kênh đèn lồng"], ["Cozy đêm", "Lãng mạn", "Chốt tuyến Nam"], 0.92, "Đi thẳng tiếp về phía Nam tới bờ kênh Nakameguro lung linh đèn vàng siêu ấm cúng"),
     ],
     "trường châu": [
         # Linear coastal island walk: Pier (West) -> Kwok Kam Bun -> Mango Mochi Malo -> Big Fishballs -> Valor Coffee -> Tung Wan Beach -> North Lookout Sunset -> Pier Seafood
@@ -129,7 +129,7 @@ CURATED_CITY_PLACES: dict[str, list[PlaceCandidate]] = {
         _p("cc_b2", "Kam Wing Fishball (Cá viên khổng lồ)", "breakfast", 22.2089, 114.0281, "Tai San Praya Rd, Cheung Chau, HK", 4.4, 1540, "$", "45k–75k", ["Cá viên khổng lồ sốt cà ri", "Khoai tây lốc xoáy"], ["Hot TikTok", "Ăn vặt quốc dân"], 0.94, "Đi Trường Châu là phải cầm xiên cá viên to bằng nắm tay vừa đi vừa ăn!"),
         _p("cc_c1", "Wan Sing Dessert — Mochi Xoài (Malo Trường Châu)", "coffee", 22.2084, 114.0284, "53B San Hing Street, Cheung Chau, HK", 4.6, 2650, "$", "45k–85k", ["Bánh Mochi Xoài (Malo) tươi lạnh", "Mochi sầu riêng / trà xanh"], ["Must-eat số 1 Trường Châu", "Hot TikTok", "4.6★ Google Maps"], 0.98, "Đi Trường Châu nhất định phải ăn Malo (Mochi xoài) ở đây — vỏ mềm dẻo bọc nguyên má xoài ngọt mọng!"),
         _p("cc_c2", "Valor Cheung Chau Specialty Coffee", "afternoon_cafe", 22.2079, 114.0294, "4 Sun Hing Back St, Cheung Chau, HK", 4.6, 890, "$$", "95k–145k", ["Dirty Latte", "Cold Brew hương cam", "Bánh sừng bò"], ["Specialty coffee", "Không gian gỗ tối giản"], 0.89, "Quán cà phê specialty cực xinh giữa con hẻm nhỏ dẫn thẳng ra bãi biển Tung Wan"),
-        _p("cc_a1", "Bãi Biển Tung Wan & Đạp Xe Ven Biển", "activity", 22.2081, 114.0315, "Tung Wan Beach, Cheung Chau, HK", 4.5, 3120, "$", "90k–130k", ["Thuê xe đạp dạo bờ biển", "Chụp ảnh cổng biển xanh"], ["Vibe Animal Crossing", "Đảo không ô tô"], 0.90, "Đường đi bộ thẳng từ quán cafe ra bãi cát trắng mịn, không khí đảo biển siêu thư giãn", indoor=False),
+        _p("cc_a1", "Bãi Biển Tung Wan & Đạp Xe Ven Biển", "activity", 22.2081, 114.0315, "Tung Wan Beach, Cheung Chau, HK", 4.5, 3120, "$", "90k–130k", ["Thuê xe đạp dạo bờ biển", "Chụp ảnh cổng biển xanh"], ["Đảo biển cute", "Đảo không ô tô"], 0.90, "Đường đi bộ thẳng từ quán cafe ra bãi cát trắng mịn, không khí đảo biển siêu thư giãn", indoor=False),
         _p("cc_l1", "Hing Lok Seafood / New Baccarat Seafood", "lunch", 22.2072, 114.0289, "Pak She Praya Rd, Cheung Chau, HK", 4.4, 1420, "$$", "220k–340k", ["Nghêu xào sốt tàu xì", "Tôm sú hấp tỏi miến", "Mực chiên muối tiêu"], ["Hải sản tươi sống", "Ngồi sát bến tàu"], 0.88, "Ăn trưa hải sản tươi sống ngay dãy nhà hàng sát bờ biển, gió thổi mát rượi"),
         _p("cc_s1", "North Lookout Pavilion (Đỉnh ngắm hoàng hôn đảo)", "sunset", 22.2156, 114.0338, "North Lookout, Cheung Chau, HK", 4.7, 1650, "$", "0đ", ["Toàn cảnh eo biển Trường Châu 360°", "Đón gió hoàng hôn"], ["Top Google Maps 4.7★", "Hoàng hôn cực phẩm"], 0.93, "Điểm cao đẹp nhất đảo nhìn xuống toàn bộ eo biển và thuyền đánh cá dưới nắng vàng", indoor=False),
         _p("cc_d1", "So Bor Kee Seafood Pier (Hải sản tối bến cảng)", "dinner", 22.2066, 114.0284, "San Hing Praya St, Cheung Chau, HK", 4.5, 1980, "$$", "260k–390k", ["Hàu nướng mỡ hành", "Cơm chiên hải sản", "Cua sốt gừng hành"], ["Top Google Maps", "Chốt ngày sát bến phà"], 0.91, "Ngay cạnh bến phà Central, ăn tối hải sản xong đi bộ 2 phút lên phà về lại trung tâm Hồng Kông!"),
@@ -240,7 +240,7 @@ def build_showcase_trips() -> list[TripAgenda]:
                     insider_tip="Khung 06:45–07:45 nắng trong veo và chưa đông khách du lịch, chụp hình nhà kính cực đẹp.",
                     backups=[
                         _backup(dl["dl_c1"], dl["dl_c2"], "Trời mưa hoặc muốn uống cà phê specialty trong nhà siêu rộng"),
-                        _backup(dl["dl_c1"], dl["dl_c3"], "Gần trung tâm hơn, vibe Ghibli/Pokopia cực dễ thương"),
+                        _backup(dl["dl_c1"], dl["dl_c3"], "Gần trung tâm hơn, tổ hợp nhà gỗ siêu dễ thương"),
                     ],
                 ),
                 AgendaSlot(
@@ -366,7 +366,7 @@ def build_showcase_trips() -> list[TripAgenda]:
                     slot_id="dl_d2_s5", day=2, order=5, start_time="15:00", end_time="17:15",
                     label="Tổ hợp Ghibli & Trà chiều", category="afternoon_cafe", time_of_day="sunset",
                     primary=dl["dl_c3"],
-                    why_picked="Đi tiếp về phía Đông tới khu nhà gỗ nhỏ xinh có tiệm bánh, mèo lười ngủ nắng chuẩn phong cách Pokopia.",
+                    why_picked="Đi tiếp về phía Đông tới khu nhà gỗ nhỏ xinh có tiệm bánh, mèo lười ngủ nắng siêu ấm cúng.",
                     insider_tip="Thử bánh mì phô mai nướng mới ra lò buổi chiều và ngắm ánh nắng vàng qua hiên gỗ.",
                     backups=[_backup(dl["dl_c3"], dl["dl_ac1"], "Muốn đổi sang view thung lũng rộng mở hơn")],
                 ),
@@ -586,7 +586,7 @@ def build_showcase_trips() -> list[TripAgenda]:
                     slot_id="tk_d1_s8", day=1, order=8, start_time="20:45", end_time="22:00",
                     label="Dạo bờ kênh Nakameguro đêm", category="nightlife", time_of_day="night",
                     primary=tk["tk_n1"],
-                    why_picked="Đi tiếp 1 trạm về phía Nam là tới bờ kênh rợp cây và đèn vàng ấm áp chuẩn vibe đảo Animal Crossing ban đêm.",
+                    why_picked="Đi tiếp 1 trạm về phía Nam là tới bờ kênh rợp cây và đèn vàng ấm áp siêu thư giãn ban đêm.",
                     insider_tip="Lên tầng 3 Starbucks Reserve Roastery có ban công nhìn thẳng xuống hàng cây bên kênh.",
                     backups=[_backup(tk["tk_n1"], tk["tk_ac1"], "Dạo khu Miyashita Yokocho ngay Shibuya nếu không muốn đi thêm 1 trạm tàu")],
                 ),
@@ -668,7 +668,7 @@ def build_showcase_trips() -> list[TripAgenda]:
                     slot_id="cc_d1_s5", day=1, order=5, start_time="15:00", end_time="16:25", stay_duration_min=80,
                     label="Đạp xe & Dạo biển Tung Wan", category="activity", time_of_day="afternoon",
                     primary=cc["cc_a1"],
-                    why_picked="Chỉ cách quán cafe 3 phút đi bộ! Thuê xe đạp dạo dọc bờ biển Tung Wan không khói xe đúng chuẩn đảo Animal Crossing.",
+                    why_picked="Chỉ cách quán cafe 3 phút đi bộ! Thuê xe đạp dạo dọc bờ biển Tung Wan không khói xe đúng chuẩn đảo nghỉ dưỡng dễ thương.",
                     insider_tip="Dọc bãi biển có nhiều quầy nước dừa mát lạnh và góc chụp ảnh cầu gỗ cực xinh.",
                     backups=[_backup(cc["cc_a1"], cc["cc_c2"], "Trời nắng gắt hoặc mưa rào thì ngồi chill lâu hơn ở Valor Coffee")],
                 ),
@@ -697,7 +697,7 @@ def build_showcase_trips() -> list[TripAgenda]:
     cheung_chau_trip = TripAgenda(
         trip_id="truong-chau-malo-1d",
         title="Trường Châu 1 Ngày: Ăn Malo (Mochi Xoài), Cá Viên Khổng Lồ & Đạp Xe Biển",
-        subtitle="Lịch trình đi bộ & đạp xe chuẩn đảo biển Animal Crossing — gom đủ các món phải ăn ở Trường Châu!",
+        subtitle="Lịch trình đi bộ & đạp xe cực chill quanh đảo biển — gom đủ các món phải ăn ở Trường Châu!",
         destination="Trường Châu",
         center=GeoCenter(
             destination="Trường Châu",

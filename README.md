@@ -2,7 +2,7 @@
 
 # POKOTRIP
 
-**A cozy multi-agent travel agenda planner — displayed as an interactive Pokopia / Animal Crossing map & 3D island.**
+**A cozy multi-agent travel agenda planner — displayed as a cute pastel interactive map & 3D miniature island.**
 
 Five specialized agents scout trending TikTok & social spots, verify real OpenStreetMap / Google Maps places,
 build a minute-accurate food, coffee & sightseeing agenda with corridor-aligned backup options, must-try & souvenir
@@ -34,8 +34,8 @@ checklists, and stay/rental cost estimates — optimized into a **linear, non-ba
       <p align="center"><sub><b>Cozy Interactive Map (Default)</b> — Real OpenStreetMap streets, curved OSRM road legs, compact backup pins (<code>🔄</code>), on-map action card &amp; Must-Try / Souvenir stamp checklist.</sub></p>
     </td>
     <td width="50%">
-      <img src="docs/images/preview-3d.png" alt="3D Pokopia / Animal Crossing Island Mode" width="100%">
-      <p align="center"><sub><b>3D Pokopia Island Mode</b> — Procedural cafes, bistros, pine/sakura trees, 04:30 misty sea-of-clouds dawn lighting, and a hopping Poko explorer buddy.</sub></p>
+      <img src="docs/images/preview-3d.png" alt="Cute 3D Cozy Island Diorama Mode" width="100%">
+      <p align="center"><sub><b>Cute 3D Island Mode</b> — Procedural pastel cafes, bistros, pine/sakura trees, 04:30 misty sea-of-clouds dawn lighting, and a hopping Poko explorer buddy.</sub></p>
     </td>
   </tr>
 </table>

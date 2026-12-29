@@ -19,7 +19,7 @@ CITY_MUST_TRY: dict[str, list[tuple[str, str, str, str, str, str, str, tuple[str
         ("cc_fishball", "🍢", "Cá viên khổng lồ (Big Fishballs)", "food", "Xiên cá viên to bằng nắm tay dai giòn sần sật, chấm sốt cà ri cay nhẹ cực cuốn dọc phố ven cảng.", "Ăn vặt sáng / chiều", "~40k – 55k/xiên", ("cá viên", "fishball", "kam wing")),
         ("cc_bun", "🥟", "Bánh bao Bình An (Ping On Bun)", "food", "Biểu tượng may mắn của lễ hội Trường Châu, nhân hạt sen/mè đen/đậu đỏ mềm thơm nóng hổi.", "Sáng hoặc mua làm quà", "~35k – 45k/cái", ("bánh bao", "ping on", "kwok kam", "bun")),
         ("cc_potato", "🥔", "Khoai tây lốc xoáy & Kem dưa hấu", "food", "Món ăn vặt quốc dân vừa đi bộ dạo bến phà vừa nhâm nhi rắc phô mai/rong biển.", "Xế chiều", "~55k – 75k", ("khoai tây", "ăn vặt", "snack", "bến phà")),
-        ("cc_bike", "🚲", "Đạp xe ven biển & ngắm hoàng hôn Tung Wan", "experience", "Đảo không có ô tô nên thuê xe đạp dạo quanh bãi biển Tung Wan & đỉnh North Lookout cực chill kiểu Animal Crossing!", "Hoàng hôn 16:30 – 18:00", "~90k – 130k/buổi", ("đạp xe", "tung wan", "hoàng hôn", "lookout", "biển")),
+        ("cc_bike", "🚲", "Đạp xe ven biển & ngắm hoàng hôn Tung Wan", "experience", "Đảo không có ô tô nên thuê xe đạp dạo quanh bãi biển Tung Wan & đỉnh North Lookout cực chill như đảo nghỉ dưỡng!", "Hoàng hôn 16:30 – 18:00", "~90k – 130k/buổi", ("đạp xe", "tung wan", "hoàng hôn", "lookout", "biển")),
         ("cc_seafood", "🦞", "Hải sản tươi ven bến cảng buổi tối", "food", "Ngồi bàn ngoài trời sát biển ăn nghêu xào sốt tàu xì, tôm hấp tỏi và hàu nướng siêu tươi.", "Bữa tối 18:30+", "~280k – 420k/người", ("hải sản", "seafood", "cảng", "bến")),
     ],
     "đà lạt": [
@@ -55,7 +55,7 @@ CITY_MUST_TRY: dict[str, list[tuple[str, str, str, str, str, str, str, tuple[str
         ("ha_caolau", "🍜", "Cao Lầu Hội An chính gốc", "food", "Sợi mì vàng dai trộn nước tro tràm, thịt xá xíu thơm và tóp mỡ vuông giòn rụm.", "Ăn trưa", "45k – 65k", ("cao lầu",)),
         ("ha_banhmi", "🥖", "Bánh mì Phượng / Madam Khánh", "food", "Bánh mì vỏ giòn xốp kẹp hơn chục loại nhân sốt đặc biệt trứ danh phố cổ.", "Sáng / Xế chiều", "30k – 45k", ("bánh mì",)),
         ("ha_mot", "🌿", "Trà thảo mộc Mót Hội An", "drink", "Ly trà sả chanh hoa sen mát lành gắn cánh sen hồng sống ảo cực xinh giữa phố cổ.", "Trưa / Chiều nắng", "18k – 25k", ("mót", "trà")),
-        ("ha_denlong", "🏮", "Dạo phố đèn lồng & thả hoa đăng sông Hoài", "experience", "Khi phố cổ lên đèn vàng rực đẹp y như đảo Animal Crossing phiên bản đời thực!", "18:30 – 21:00", "50k – 150k", ("sông hoài", "đèn lồng", "phố cổ")),
+        ("ha_denlong", "🏮", "Dạo phố đèn lồng & thả hoa đăng sông Hoài", "experience", "Khi phố cổ lên đèn vàng rực đẹp lung linh như khung cảnh cổ tích đời thực!", "18:30 – 21:00", "50k – 150k", ("sông hoài", "đèn lồng", "phố cổ")),
     ],
     "tokyo": [
         ("tk_matcha", "🍵", "Matcha hữu cơ đánh tay & Kem Matcha", "drink", "Trà xanh Uji đậm vị thanh chát nhẹ không bị ngọt gắt, cực kỳ hot trên mạng xã hội.", "Trà chiều", "110k – 160k", ("matcha",)),
@@ -163,7 +163,7 @@ CITY_SOUVENIRS: dict[str, list[tuple[str, str, str, str, str, str, str]]] = {
     "tokyo": [
         ("tk_s_banana", "🍌", "Bánh Tokyo Banana / KitKat Nhật vị độc quyền", "food_gift", "Ga Shibuya / Don Quijote / Sân bay Haneda & Narita", "180k – 320k / hộp", "Mua ở cửa hàng miễn thuế sân bay cho đỡ nặng tay khi đi chơi."),
         ("tk_s_matcha", "🍵", "Bột Matcha Uji hộp thiếc & Bánh quy trà xanh", "food_gift", "The Matcha Tokyo / Itohkyuemon / Tầng hầm Depachika Shibuya", "220k – 450k", "Hộp thiếc nhỏ gọn giữ trọn hương trà xanh Nhật."),
-        ("tk_s_gacha", "🧸", "Gacha, Stationery Nhật & Móc khoá Pokémon/Sanrio", "lifestyle", "Pokémon Center Shibuya / Loft / Cat Street", "80k – 350k", "Thiên đường quà cute chuẩn phong cách Pokopia, nhớ mang theo passport để hoàn thuế >5.500¥!"),
+        ("tk_s_gacha", "🧸", "Gacha, Stationery Nhật & Móc khoá nhân vật dễ thương", "lifestyle", "Khu cửa hàng đồ chơi Shibuya / Loft / Cat Street", "80k – 350k", "Thiên đường quà cute siêu xịn, nhớ mang theo passport để hoàn thuế >5.500¥!"),
         ("tk_s_omamori", "⛩️", "Bùa bình an Omamori & Đũa gỗ sơn mài", "craft", "Đền Meiji Jingu / Khu lưu niệm Asakusa", "120k – 280k", "Nhỏ xinh, tinh tế và giàu ý nghĩa may mắn."),
     ],
     "bangkok": [

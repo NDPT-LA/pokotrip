@@ -200,7 +200,7 @@ CITY_STAY_PRESETS: dict[str, dict[str, object]] = {
     "đà lạt": {
         "best_area": "Ưu tiên ở **Phường 1, Phường 2 hoặc đầu Phường 10 (quanh Hồ Xuân Hương / Yersin)** — nằm đúng trục giữa tuyến Bắc → Nam nên sáng đi Túi Mơ To, chiều xuống Đồi Thông đều cực gần, không phải chạy ngược dốc.",
         "stays": [
-            ("LengKeng / Cú Trên Cây Homestay", "Phường 3 – view đồi thông chill", "homestay", "550k – 850k/đêm", 4.7, "Nhà gỗ ấm áp chuẩn vibe Pokopia, săn mây sáng ngay ban công."),
+            ("LengKeng / Cú Trên Cây Homestay", "Phường 3 – view đồi thông chill", "homestay", "550k – 850k/đêm", 4.7, "Nhà gỗ ấm áp siêu dễ thương, săn mây sáng ngay ban công."),
             ("Ana Mandara / Dalat Wonder Resort", "Khu biệt thự cổ / Hồ Tuyền Lâm", "resort", "1.8tr – 2.9tr/đêm", 4.7, "Yên tĩnh giữa rừng thông, rất hợp cặp đôi hoặc nhóm muốn nghỉ dưỡng xịn."),
             ("Colline / MerPerle Dalat Hotel", "Phường 1 – sát Chợ Đêm & Hồ", "hotel", "1.1tr – 1.7tr/đêm", 4.6, "Ngay trung tâm đi bộ ra chợ đêm, có bãi đậu xe rộng và ăn sáng buffet."),
             ("The Circle / Sleep Box Dalat", "Phường 2 – trung tâm gọn nhẹ", "budget", "280k – 450k/đêm", 4.5, "Sạch đẹp, dễ thương, tối ưu chi phí cho nhóm trẻ đi chơi cả ngày."),
@@ -265,7 +265,7 @@ CITY_STAY_PRESETS: dict[str, dict[str, object]] = {
         "stays": [
             ("Warwick Hotel Cheung Chau", "Bãi biển Tung Wan – sát biển", "hotel", "2.1tr – 3.4tr/đêm", 4.3, "Khách sạn duy nhất có hồ bơi hướng thẳng ra biển Tung Wan, ngắm bình minh cực đẹp."),
             ("B&B Cheung Chau / Lychee Sunset Hotel", "Gần bến phà San Hing Praya", "homestay", "1.4tr – 2.2tr/đêm", 4.5, "Phòng gỗ sáng xinh phong cách đảo biển, bước ra cửa là hàng Mochi xoài Malo."),
-            ("Saiyuen Camping & Adventure Park", "Đồi phía Nam đảo Trường Châu", "resort", "2.6tr – 4.0tr/đêm", 4.6, "Glamping lều tròn cực chill kiểu Animal Crossing, thích hợp nhóm bạn."),
+            ("Saiyuen Camping & Adventure Park", "Đồi phía Nam đảo Trường Châu", "resort", "2.6tr – 4.0tr/đêm", 4.6, "Glamping lều tròn cực chill giữa đảo xanh, thích hợp nhóm bạn."),
             ("Holiday Flat ven bãi Tung Wan", "Khu bãi biển Đông", "budget", "950k – 1.4tr/đêm", 4.4, "Căn hộ nghỉ dưỡng địa phương cho thuê ngay bến phà, giá mềm."),
         ],
         "scooter_day": (90, 140),

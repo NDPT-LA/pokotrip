@@ -1,9 +1,9 @@
 {
   "trip_id": "truong-chau-malo-1d",
   "title": "Trường Châu 1 Ngày: Ăn Malo (Mochi Xoài), Cá Viên Khổng Lồ & Đạp Xe Biển",
-  "subtitle": "Lịch trình đi bộ & đạp xe chuẩn đảo biển Animal Crossing — gom đủ các món phải ăn ở Trường Châu!",
+  "subtitle": "Lịch trình đi bộ & đạp xe cực chill quanh đảo biển — gom đủ các món phải ăn ở Trường Châu!",
   "destination": "Trường Châu",
-  "created_at": "2026-12-29T06:55:15.807712+00:00",
+  "created_at": "2026-12-29T07:03:41.758609+00:00",
   "center": {
     "destination": "Trường Châu",
     "display_name": "Cheung Chau Island, Hong Kong",
@@ -91,7 +91,7 @@
       "emoji": "🚲",
       "name": "Đạp xe ven biển & ngắm hoàng hôn Tung Wan",
       "kind": "experience",
-      "why_famous": "Đảo không có ô tô nên thuê xe đạp dạo quanh bãi biển Tung Wan & đỉnh North Lookout cực chill kiểu Animal Crossing!",
+      "why_famous": "Đảo không có ô tô nên thuê xe đạp dạo quanh bãi biển Tung Wan & đỉnh North Lookout cực chill như đảo nghỉ dưỡng!",
       "best_time": "Hoàng hôn 16:30 – 18:00",
       "price_hint": "~90k – 130k/buổi",
       "matched_slot_id": "cc_d1_s5",
@@ -181,7 +181,7 @@
         "area": "Đồi phía Nam đảo Trường Châu",
         "style": "resort",
         "price_per_night_vnd": "2.6tr – 4.0tr/đêm",
-        "why_fit": "Glamping lều tròn cực chill kiểu Animal Crossing, thích hợp nhóm bạn. Rất vừa vặn cho 2 người.",
+        "why_fit": "Glamping lều tròn cực chill giữa đảo xanh, thích hợp nhóm bạn. Rất vừa vặn cho 2 người.",
         "maps_url": "https://www.google.com/maps/search/?api=1&query=Saiyuen+Camping+%26+Adventure+Park+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
         "rating": 4.6
       }
@@ -809,7 +809,7 @@
               "Chụp ảnh cổng biển xanh"
             ],
             "vibe_tags": [
-              "Vibe Animal Crossing",
+              "Đảo biển cute",
               "Đảo không ô tô"
             ],
             "source": "curated",
@@ -823,7 +823,7 @@
                 "snippet": "Must-try: Thuê xe đạp dạo bờ biển, Chụp ảnh cổng biển xanh",
                 "url": "https://www.google.com/maps/search/?api=1&query=22.208100,114.031500",
                 "buzz_tags": [
-                  "Vibe Animal Crossing",
+                  "Đảo biển cute",
                   "Đảo không ô tô"
                 ],
                 "viral_score": 0.9
@@ -833,7 +833,7 @@
             "website": "",
             "indoor": false
           },
-          "why_picked": "Chỉ cách quán cafe 3 phút đi bộ! Thuê xe đạp dạo dọc bờ biển Tung Wan không khói xe đúng chuẩn đảo Animal Crossing.",
+          "why_picked": "Chỉ cách quán cafe 3 phút đi bộ! Thuê xe đạp dạo dọc bờ biển Tung Wan không khói xe đúng chuẩn đảo nghỉ dưỡng dễ thương.",
           "insider_tip": "Dọc bãi biển có nhiều quầy nước dừa mát lạnh và góc chụp ảnh cầu gỗ cực xinh.",
           "what_next_note": "Xong lúc 17:00: đi thẳng 14 phút (1.08 km) sang North Lookout Pavilion (Đỉnh ngắm hoàng hôn đảo) (tới lúc 17:20 cho chặng hoàng hôn đỉnh north lookout).",
           "recommended_combo": null,
@@ -986,7 +986,7 @@
                   "Chụp ảnh cổng biển xanh"
                 ],
                 "vibe_tags": [
-                  "Vibe Animal Crossing",
+                  "Đảo biển cute",
                   "Đảo không ô tô"
                 ],
                 "source": "curated",
@@ -1000,7 +1000,7 @@
                     "snippet": "Must-try: Thuê xe đạp dạo bờ biển, Chụp ảnh cổng biển xanh",
                     "url": "https://www.google.com/maps/search/?api=1&query=22.208100,114.031500",
                     "buzz_tags": [
-                      "Vibe Animal Crossing",
+                      "Đảo biển cute",
                       "Đảo không ô tô"
                     ],
                     "viral_score": 0.9
@@ -1164,7 +1164,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:55:15.807704+00:00",
+      "timestamp": "2026-12-29T07:03:41.758602+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1173,7 +1173,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:55:15.807706+00:00",
+      "timestamp": "2026-12-29T07:03:41.758604+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1182,7 +1182,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:55:15.807707+00:00",
+      "timestamp": "2026-12-29T07:03:41.758605+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1191,7 +1191,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:55:15.807709+00:00",
+      "timestamp": "2026-12-29T07:03:41.758606+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1200,7 +1200,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:55:15.807710+00:00",
+      "timestamp": "2026-12-29T07:03:41.758608+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

@@ -35,7 +35,7 @@ export class CozyRealMap {
     }).setView([11.9404, 108.4583], 14);
 
     // OpenStreetMap standard tiles (100% keyless, crisp Vietnamese/global street names, lakes & coastlines!)
-    // Tinted into warm Pokopia / Animal Crossing pastel parchment via CSS filter.
+    // Tinted into warm cute pastel parchment via CSS filter.
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       maxZoom: 19,

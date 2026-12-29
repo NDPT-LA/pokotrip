@@ -278,7 +278,7 @@ export class CozyIslandScene {
     this.foamRing.position.y = -0.4;
     this.scene.add(this.foamRing);
 
-    // Puffy Pokopia clouds drifting gently in the sky
+    // Puffy cozy clouds drifting gently in the sky
     const cloudMat = new THREE.MeshStandardMaterial({
       color: 0xffffff,
       roughness: 0.9,
@@ -367,7 +367,7 @@ export class CozyIslandScene {
     sand.receiveShadow = true;
     this.envGroup.add(sand);
 
-    // Clay earth cliff rim (Animal Crossing layered cliff!)
+    // Clay earth cliff rim (layered storybook cliff)
     const cliffGeo = new THREE.CylinderGeometry(ISLAND_RADIUS - 0.65, ISLAND_RADIUS - 0.3, 0.75, 42);
     const cliffMat = new THREE.MeshStandardMaterial({ color: 0xc99c72, roughness: 0.9 });
     const cliff = new THREE.Mesh(cliffGeo, cliffMat);
@@ -458,7 +458,7 @@ export class CozyIslandScene {
       c2.castShadow = true;
       g.add(c1, c2);
     } else {
-      // Soft Animal Crossing round-blossom canopy (3 overlapping spheres!)
+      // Soft rounded pastel canopy (3 overlapping spheres)
       const blobs: [number, number, number, number][] = [
         [0, 1.05, 0, 0.56],
         [-0.3, 0.9, 0.18, 0.4],
@@ -476,7 +476,7 @@ export class CozyIslandScene {
   }
 
   private buildBuddy(): void {
-    // Adorable Ditto / Pokopia squishy explorer mascot!
+    // Adorable squishy lavender explorer mascot!
     const g = new THREE.Group();
     const bodyMat = new THREE.MeshStandardMaterial({
       color: 0xc9a7ff, // Cute Ditto lavender-lilac!
@@ -511,7 +511,7 @@ export class CozyIslandScene {
     cheekR.position.x = 0.24;
     g.add(cheekL, cheekR);
 
-    // Yellow Pokopia explorer sunhat
+    // Yellow cozy explorer sunhat
     const hatMat = new THREE.MeshStandardMaterial({ color: 0xffd166, roughness: 0.65 });
     const brim = new THREE.Mesh(new THREE.CylinderGeometry(0.44, 0.48, 0.07, 16), hatMat);
     brim.position.y = 0.72;

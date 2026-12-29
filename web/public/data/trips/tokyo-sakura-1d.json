@@ -3,7 +3,7 @@
   "title": "Tokyo 1 Ngày: Tuyến Thẳng Omotesando → Shibuya → Nakameguro",
   "subtitle": "Lộ trình Bắc → Nam đi bộ siêu mượt, kết hợp Matcha viral TikTok, Koffee Mameya & Shibuya Sky.",
   "destination": "Tokyo",
-  "created_at": "2026-12-29T06:55:15.807449+00:00",
+  "created_at": "2026-12-29T07:03:41.758354+00:00",
   "center": {
     "destination": "Tokyo",
     "display_name": "Shibuya, Tokyo, Japan",
@@ -124,12 +124,12 @@
     {
       "item_id": "tk_s_gacha",
       "emoji": "🧸",
-      "name": "Gacha, Stationery Nhật & Móc khoá Pokémon/Sanrio",
+      "name": "Gacha, Stationery Nhật & Móc khoá nhân vật dễ thương",
       "category": "lifestyle",
-      "where_to_buy": "Pokémon Center Shibuya / Loft / Cat Street",
+      "where_to_buy": "Khu cửa hàng đồ chơi Shibuya / Loft / Cat Street",
       "price_range_vnd": "80k – 350k",
-      "packing_tip": "Thiên đường quà cute chuẩn phong cách Pokopia, nhớ mang theo passport để hoàn thuế >5.500¥!",
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gacha%2C+Stationery+Nh%E1%BA%ADt+%26+M%C3%B3c+kho%C3%A1+Pok%C3%A9mon%2FSanrio+Tokyo"
+      "packing_tip": "Thiên đường quà cute siêu xịn, nhớ mang theo passport để hoàn thuế >5.500¥!",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gacha%2C+Stationery+Nh%E1%BA%ADt+%26+M%C3%B3c+kho%C3%A1+nh%C3%A2n+v%E1%BA%ADt+d%E1%BB%85+th%C6%B0%C6%A1ng+Tokyo"
     },
     {
       "item_id": "tk_s_omamori",
@@ -974,7 +974,7 @@
                 ],
                 "vibe_tags": [
                   "Cozy đêm",
-                  "Vibe Animal Crossing",
+                  "Lãng mạn",
                   "Chốt tuyến Nam"
                 ],
                 "source": "curated",
@@ -989,7 +989,7 @@
                     "url": "https://www.google.com/maps/search/?api=1&query=35.649200,139.692700",
                     "buzz_tags": [
                       "Cozy đêm",
-                      "Vibe Animal Crossing",
+                      "Lãng mạn",
                       "Chốt tuyến Nam"
                     ],
                     "viral_score": 0.92
@@ -1197,7 +1197,7 @@
             ],
             "vibe_tags": [
               "Cozy đêm",
-              "Vibe Animal Crossing",
+              "Lãng mạn",
               "Chốt tuyến Nam"
             ],
             "source": "curated",
@@ -1212,7 +1212,7 @@
                 "url": "https://www.google.com/maps/search/?api=1&query=35.649200,139.692700",
                 "buzz_tags": [
                   "Cozy đêm",
-                  "Vibe Animal Crossing",
+                  "Lãng mạn",
                   "Chốt tuyến Nam"
                 ],
                 "viral_score": 0.92
@@ -1222,7 +1222,7 @@
             "website": "",
             "indoor": true
           },
-          "why_picked": "Đi tiếp 1 trạm về phía Nam là tới bờ kênh rợp cây và đèn vàng ấm áp chuẩn vibe đảo Animal Crossing ban đêm.",
+          "why_picked": "Đi tiếp 1 trạm về phía Nam là tới bờ kênh rợp cây và đèn vàng ấm áp siêu thư giãn ban đêm.",
           "insider_tip": "Lên tầng 3 Starbucks Reserve Roastery có ban công nhìn thẳng xuống hàng cây bên kênh.",
           "what_next_note": "Kết thúc ngày lúc 21:45: thong thả về phòng nghỉ ngơi nạp pin cho hành trình kế tiếp!",
           "recommended_combo": {
@@ -1294,7 +1294,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:55:15.807442+00:00",
+      "timestamp": "2026-12-29T07:03:41.758347+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1303,7 +1303,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:55:15.807444+00:00",
+      "timestamp": "2026-12-29T07:03:41.758349+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1312,7 +1312,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:55:15.807445+00:00",
+      "timestamp": "2026-12-29T07:03:41.758350+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1321,7 +1321,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:55:15.807446+00:00",
+      "timestamp": "2026-12-29T07:03:41.758351+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1330,7 +1330,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:55:15.807447+00:00",
+      "timestamp": "2026-12-29T07:03:41.758352+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",
