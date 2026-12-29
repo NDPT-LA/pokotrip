@@ -13,7 +13,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
-from pokotrip.agents.navigator import evaluate_day_linearity, project_slots_to_island
+from pokotrip.agents.navigator import evaluate_day_linearity, project_slots_to_island, sync_day_clock_schedule
 from pokotrip.agents.orchestrator import TripOrchestrator
 from pokotrip.agents.practical import build_menu_combo
 from pokotrip.config import Settings, get_settings
@@ -177,6 +177,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             2,
         )
         evaluate_day_linearity(day_obj)
+        sync_day_clock_schedule(day_obj, day_depart_hhmm=trip.start_time if day_obj.day == 1 else None)
         project_slots_to_island(trip.days)
         store.save_trip(trip)
         return trip

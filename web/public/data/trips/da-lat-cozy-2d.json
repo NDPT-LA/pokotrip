@@ -3,7 +3,7 @@
   "title": "Đà Lạt 2 Ngày: Săn Quán Hot & Tuyến Thẳng Không Vòng Ngược",
   "subtitle": "Từ Túi Mơ To xuôi Ga cổ, Hồ Xuân Hương tới Đồi Thông & Lẩu Gà Lá É — có sẵn option trú mưa!",
   "destination": "Đà Lạt",
-  "created_at": "2026-12-29T06:15:58.928318+00:00",
+  "created_at": "2026-12-29T06:19:39.398184+00:00",
   "center": {
     "destination": "Đà Lạt",
     "display_name": "Đà Lạt, Lâm Đồng, Việt Nam",
@@ -14,6 +14,8 @@
   },
   "island_theme": "highland_pine",
   "group_size": 2,
+  "start_mode": "cloud_hunting",
+  "start_time": "04:30",
   "cafe_style": "both",
   "cuisine_prefs": [
     "local",
@@ -86,20 +88,199 @@
   "days": [
     {
       "day": 1,
-      "title": "Ngày 1: Từ đồi cúc Túi Mơ To xuôi về Hồ Xuân Hương & Đồi Thông",
-      "theme_summary": "Chạy một mạch tuyến Bắc → Nam không quay đầu: cà phê sáng đồi cao, ăn sáng & check-in Ga cổ, trưa trung tâm, hoàng hôn đồi thông và lẩu gà lá é.",
-      "total_distance_km": 14.55,
-      "linearity_score": 76,
-      "route_flow_summary": "Tuyến chéo Bắc → Nam, Đông → Tây · 76% tuyến tính · Gọn theo cụm khu vực",
+      "title": "Ngày 1: 04:30 Săn mây Trại Mát → Xuôi Túi Mơ To → Ga cổ → Đồi Thông & Lẩu Gà",
+      "theme_summary": "Xuất phát 04:30 săn mây trên trục Trại Mát, 06:30 xuôi thẳng một đường xuống Túi Mơ To sưởi ấm bằng cà phê nóng, ăn bánh căn Yersin, nghỉ trưa nhẹ rồi đi thẳng xuống Đồi Thông & Lẩu Gà Lá É!",
+      "total_distance_km": 16.22,
+      "linearity_score": 79,
+      "route_flow_summary": "Tuyến chéo Bắc → Nam, Đông → Tây · 79% tuyến tính · Gọn theo cụm khu vực",
       "estimated_budget": "550k – 820k / người",
       "slots": [
         {
-          "slot_id": "dl_d1_s1",
+          "slot_id": "dl_d1_s0",
           "day": 1,
           "order": 1,
-          "start_time": "07:30",
-          "end_time": "08:45",
-          "label": "Cà phê sớm săn nắng",
+          "start_time": "04:55",
+          "end_time": "06:25",
+          "leave_prev_at": "04:30",
+          "stay_duration_min": 90,
+          "label": "Săn mây sáng sớm",
+          "category": "cloud_hunting",
+          "time_of_day": "dawn",
+          "primary": {
+            "place_id": "dl_ch3",
+            "name": "Săn Mây Cầu Gỗ Trại Mát / Đồi Chè",
+            "category": "cloud_hunting",
+            "lat": 11.9612,
+            "lon": 108.4848,
+            "address": "Trục Trại Mát – Xuân Trường, Đà Lạt",
+            "rating": 4.7,
+            "review_count": 4120,
+            "price_level": "$",
+            "estimated_cost_vnd": "90k–120k",
+            "opening_hours": "",
+            "signature_items": [
+              "Sàn gỗ săn mây trên cao",
+              "Trà nóng ngắm nắng lên"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "Có cà phê & toilet tại chỗ"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.95,
+            "social_reason": "Có sẵn sàn gỗ an toàn, quán nước nóng và chỗ gửi xe rất tiện cho nhóm đi lần đầu",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Săn Mây Cầu Gỗ Trại Mát / Đồi Chè — Có sẵn sàn gỗ an toàn, quán nước nóng và chỗ gửi xe rất tiện cho nhóm đi lần đầu",
+                "snippet": "Must-try: Sàn gỗ săn mây trên cao, Trà nóng ngắm nắng lên",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.961200,108.484800",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "Có cà phê & toilet tại chỗ"
+                ],
+                "viral_score": 0.95
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.961200,108.484800",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Xuất phát 04:30 đi trục Trại Mát – Đồi Chè săn mây cực tiện: có sẵn sàn gỗ an toàn, nước nóng và nằm thẳng cùng một cung đường xuôi xuống Túi Mơ To chỉ 5 phút chạy xe!",
+          "insider_tip": "Mặc áo phao/giữ nhiệt, mang găng tay. Tới sàn gỗ trước 05:10 để đón trọn biển mây & nắng bình minh lên lúc 05:30.",
+          "what_next_note": "Xong lúc 06:25: đi thẳng 5 phút (1.67 km) sang Tiệm Cà Phê Túi Mơ To (tới lúc 06:35 cho chặng cà phê nóng sau săn mây).",
+          "recommended_combo": null,
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_ch1",
+                "name": "Đồi Thiên Phúc Đức (Săn mây 04:30)",
+                "category": "cloud_hunting",
+                "lat": 11.9784,
+                "lon": 108.4596,
+                "address": "Phường 7, Đà Lạt (cách trung tâm 6km)",
+                "rating": 4.7,
+                "review_count": 2940,
+                "price_level": "$",
+                "estimated_cost_vnd": "0đ–20k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Biển mây thung lũng",
+                  "Cây thông cô đơn đón bình minh"
+                ],
+                "vibe_tags": [
+                  "Săn mây 04:30",
+                  "Hot TikTok",
+                  "Đồi thông bình minh"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.97,
+                "social_reason": "Điểm săn mây gần trung tâm nhất Đà Lạt, cực dễ xuôi thẳng về Túi Mơ To uống cà phê nóng!",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Đồi Thiên Phúc Đức (Săn mây 04:30) — Điểm săn mây gần trung tâm nhất Đà Lạt, cực dễ xuôi thẳng về Túi Mơ To uống cà phê nóng!",
+                    "snippet": "Must-try: Biển mây thung lũng, Cây thông cô đơn đón bình minh",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.978400,108.459600",
+                    "buzz_tags": [
+                      "Săn mây 04:30",
+                      "Hot TikTok",
+                      "Đồi thông bình minh"
+                    ],
+                    "viral_score": 0.97
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.978400,108.459600",
+                "website": "",
+                "indoor": false
+              },
+              "reason": "Đồi Thiên Phúc Đức gần trung tâm hơn & có cây thông cô đơn check-in",
+              "distance_from_primary_km": 3.34,
+              "extra_minutes": 11
+            },
+            {
+              "place": {
+                "place_id": "dl_ch2",
+                "name": "Đồi Đa Phú (Săn mây & Bình minh)",
+                "category": "cloud_hunting",
+                "lat": 11.9812,
+                "lon": 108.4265,
+                "address": "Phường 7, Đà Lạt",
+                "rating": 4.6,
+                "review_count": 1820,
+                "price_level": "$",
+                "estimated_cost_vnd": "0đ",
+                "opening_hours": "",
+                "signature_items": [
+                  "Biển mây trắng xóa",
+                  "Rừng thông sương sớm"
+                ],
+                "vibe_tags": [
+                  "Săn mây sớm",
+                  "Đỡ đông hơn Cầu Đất"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.91,
+                "social_reason": "Đường chạy xe máy dễ hơn, ít kẹt xe hơn Cầu Đất nếu đi cuối tuần",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Đồi Đa Phú (Săn mây & Bình minh) — Đường chạy xe máy dễ hơn, ít kẹt xe hơn Cầu Đất nếu đi cuối tuần",
+                    "snippet": "Must-try: Biển mây trắng xóa, Rừng thông sương sớm",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.981200,108.426500",
+                    "buzz_tags": [
+                      "Săn mây sớm",
+                      "Đỡ đông hơn Cầu Đất"
+                    ],
+                    "viral_score": 0.91
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.981200,108.426500",
+                "website": "",
+                "indoor": false
+              },
+              "reason": "Đồi Đa Phú đường dễ đi và ít đông hơn vào cuối tuần",
+              "distance_from_primary_km": 6.72,
+              "extra_minutes": 22
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_ch3",
+            "to_place_id": "dl_c1",
+            "from_name": "Săn Mây Cầu Gỗ Trại Mát / Đồi Chè",
+            "to_name": "Tiệm Cà Phê Túi Mơ To",
+            "distance_km": 1.67,
+            "duration_min": 5,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 5 phút (1.7 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.961200%2C108.484800&destination=11.958500%2C108.472800&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9612,
+                108.4848
+              ],
+              [
+                11.9585,
+                108.4728
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.72,
+          "island_z": -0.72
+        },
+        {
+          "slot_id": "dl_d1_s1",
+          "day": 1,
+          "order": 2,
+          "start_time": "06:35",
+          "end_time": "07:40",
+          "leave_prev_at": "06:25",
+          "stay_duration_min": 65,
+          "label": "Cà phê nóng sau săn mây",
           "category": "coffee",
           "time_of_day": "morning",
           "primary": {
@@ -145,8 +326,9 @@
             "website": "",
             "indoor": false
           },
-          "why_picked": "Đi sớm lúc nắng mới lên vừa vắng người chụp ảnh vườn cúc họa mi, vừa bắt đầu ở điểm cao nhất phía Đông Bắc để cả ngày xuôi một mạch về trung tâm.",
-          "insider_tip": "Tới trước 8h15 để chọn bàn gỗ ngoài trời nhìn thẳng ra thung lũng.",
+          "why_picked": "Vừa xuống đồi săn mây lạnh run là ghé thẳng Túi Mơ To sưởi ấm với trà hoa cúc mật ong, đón nắng sớm vàng rực ở vườn cúc họa mi cực vắng người!",
+          "insider_tip": "Khung 06:45–07:45 nắng trong veo và chưa đông khách du lịch, chụp hình nhà kính cực đẹp.",
+          "what_next_note": "Xong lúc 07:40: đi thẳng 8 phút (2.8 km) sang Bánh Căn Lệ Yersin (tới lúc 07:55 cho chặng ăn sáng ấm bụng).",
           "recommended_combo": {
             "title": "Combo chill quán cho 2 người",
             "items": [
@@ -278,15 +460,17 @@
             ],
             "source": "haversine"
           },
-          "island_x": 0.72,
-          "island_z": -0.72
+          "island_x": 0.3933,
+          "island_z": -0.6188
         },
         {
           "slot_id": "dl_d1_s2",
           "day": 1,
-          "order": 2,
-          "start_time": "09:00",
-          "end_time": "10:00",
+          "order": 3,
+          "start_time": "07:55",
+          "end_time": "08:50",
+          "leave_prev_at": "07:42",
+          "stay_duration_min": 55,
           "label": "Ăn sáng ấm bụng",
           "category": "breakfast",
           "time_of_day": "morning",
@@ -333,8 +517,9 @@
             "website": "",
             "indoor": true
           },
-          "why_picked": "Xuôi từ Sào Nam về đường Yersin đúng một trục thẳng, ghé làm ngay mẹt bánh căn trứng lòng đào chấm xíu mại nóng hổi.",
+          "why_picked": "Xuôi từ Sào Nam về đường Yersin đúng một trục thẳng, làm ngay mẹt bánh căn trứng lòng đào chấm xíu mại nóng hổi nạp lại năng lượng sau buổi sáng săn mây.",
           "insider_tip": "Gọi thêm ly sữa đậu nành nóng uống cùng bánh căn cực hợp tiết trời se lạnh.",
+          "what_next_note": "Xong lúc 08:50: đi thẳng 9 phút (0.66 km) sang Ga Đà Lạt (Nhà ga cổ) (tới lúc 09:05 cho chặng check-in ga cổ & phố gỗ).",
           "recommended_combo": {
             "title": "Gợi ý gọi bữa sáng (2 người)",
             "items": [
@@ -462,18 +647,20 @@
             ],
             "source": "haversine"
           },
-          "island_x": 0.2085,
-          "island_z": -0.3451
+          "island_x": 0.0106,
+          "island_z": -0.3018
         },
         {
           "slot_id": "dl_d1_s3",
           "day": 1,
-          "order": 3,
-          "start_time": "10:15",
-          "end_time": "11:45",
+          "order": 4,
+          "start_time": "09:05",
+          "end_time": "10:15",
+          "leave_prev_at": "08:51",
+          "stay_duration_min": 70,
           "label": "Check-in Ga cổ & Phố gỗ",
           "category": "activity",
-          "time_of_day": "midday",
+          "time_of_day": "morning",
           "primary": {
             "place_id": "dl_a1",
             "name": "Ga Đà Lạt (Nhà ga cổ)",
@@ -515,8 +702,9 @@
             "website": "",
             "indoor": true
           },
-          "why_picked": "Cách Bánh Căn Lệ chỉ vài trăm mét! Chụp ảnh toa tàu gỗ cổ rồi sang luôn Still Cafe kế bên không tốn xăng.",
-          "insider_tip": "Ánh nắng tầm 10h30 chiếu xiên vào mái ngói nhà ga lên hình cực trong.",
+          "why_picked": "Cách Bánh Căn Lệ chỉ vài trăm mét! Chụp ảnh toa tàu gỗ cổ xong có thể ghé phòng nghỉ nhẹ 30–40 phút trước bữa trưa cho đỡ mệt vì dậy sớm.",
+          "insider_tip": "Ánh nắng tầm 09:45–10:30 chiếu xiên vào mái ngói nhà ga lên hình cực trong.",
+          "what_next_note": "Xong lúc 10:15: có ~75p trống để về phòng nghỉ/thay đồ nhẹ, rồi 11:18 xuất phát (7 phút (2.45 km)) sang Nem Nướng Bà Hùng Phan Đình Phùng!",
           "recommended_combo": null,
           "backups": [
             {
@@ -636,15 +824,17 @@
             ],
             "source": "haversine"
           },
-          "island_x": 0.0406,
-          "island_z": 0.0908
+          "island_x": -0.088,
+          "island_z": 0.1401
         },
         {
           "slot_id": "dl_d1_s4",
           "day": 1,
-          "order": 4,
-          "start_time": "12:15",
-          "end_time": "13:30",
+          "order": 5,
+          "start_time": "11:30",
+          "end_time": "12:40",
+          "leave_prev_at": "11:18",
+          "stay_duration_min": 70,
           "label": "Ăn trưa đặc sản",
           "category": "lunch",
           "time_of_day": "midday",
@@ -690,7 +880,8 @@
             "indoor": true
           },
           "why_picked": "Nằm gọn trong khu trung tâm, nem nướng giòn thơm cuốn bánh tráng rau tươi chấm tương đậu nóng ai đi Đà Lạt cũng mê.",
-          "insider_tip": "Gọi phần vừa đủ ăn để chiều còn bụng uống trà và ăn bánh.",
+          "insider_tip": "Ăn trưa xong nhớ nghỉ trưa ở phòng 45–60 phút để chiều đi tiếp thật sung sức (do sáng dậy săn mây sớm).",
+          "what_next_note": "Xong lúc 12:40: có ~95p trống để về phòng nghỉ/thay đồ nhẹ, rồi 14:00 xuất phát (10 phút (3.52 km)) sang Tiệm Cà Phê Bình Minh Ơi!",
           "recommended_combo": {
             "title": "Combo lẩu/nướng chuẩn cho 2 người",
             "items": [
@@ -818,15 +1009,17 @@
             ],
             "source": "haversine"
           },
-          "island_x": -0.589,
-          "island_z": -0.292
+          "island_x": -0.6513,
+          "island_z": -0.2643
         },
         {
           "slot_id": "dl_d1_s5",
           "day": 1,
-          "order": 5,
-          "start_time": "14:45",
-          "end_time": "16:15",
+          "order": 6,
+          "start_time": "14:15",
+          "end_time": "15:30",
+          "leave_prev_at": "14:00",
+          "stay_duration_min": 75,
           "label": "Trà chiều thung lũng",
           "category": "afternoon_cafe",
           "time_of_day": "afternoon",
@@ -875,6 +1068,7 @@
           },
           "why_picked": "Bắt đầu xuôi xuống trục Hoàng Hoa Thám – phía Nam thành phố, ngồi thưởng trà ngắm nắng chiều đổ xuống thung lũng siêu chill.",
           "insider_tip": "Ngồi khu hiên gỗ tầng dưới đón nắng vàng xiên rất đẹp.",
+          "what_next_note": "Xong lúc 15:30: có ~60p trống để về phòng nghỉ/thay đồ nhẹ, rồi 16:19 xuất phát (6 phút (2.03 km)) sang Đồi Robin / Tiệm Cafe Hoàng Hôn Chiều!",
           "recommended_combo": {
             "title": "Combo chill quán cho 2 người",
             "items": [
@@ -1006,15 +1200,17 @@
             ],
             "source": "haversine"
           },
-          "island_x": 0.2024,
-          "island_z": 0.4054
+          "island_x": 0.0298,
+          "island_z": 0.4407
         },
         {
           "slot_id": "dl_d1_s6",
           "day": 1,
-          "order": 6,
-          "start_time": "16:45",
-          "end_time": "18:10",
+          "order": 7,
+          "start_time": "16:30",
+          "end_time": "17:45",
+          "leave_prev_at": "16:19",
+          "stay_duration_min": 75,
           "label": "Săn hoàng hôn rừng thông",
           "category": "sunset",
           "time_of_day": "sunset",
@@ -1063,6 +1259,7 @@
           },
           "why_picked": "Tiếp tục xuôi xuống cụm Đống Đa – Đồi Robin cực thuận đường, đón trọn khoảnh khắc mặt trời lặn sau rặng thông xanh.",
           "insider_tip": "Nhớ mang áo khoác vì sau 17h30 gió trên đồi xuống nhiệt khá nhanh.",
+          "what_next_note": "Xong lúc 17:45: đi thẳng 3 phút (1.02 km) sang Lẩu Gà Lá É Tao Ngộ (Đường 3/4) (tới lúc 18:15 cho chặng ăn tối lẩu ấm nóng).",
           "recommended_combo": null,
           "backups": [
             {
@@ -1134,18 +1331,20 @@
             ],
             "source": "haversine"
           },
-          "island_x": -0.2412,
-          "island_z": 0.72
+          "island_x": -0.3498,
+          "island_z": 0.7201
         },
         {
           "slot_id": "dl_d1_s7",
           "day": 1,
-          "order": 7,
-          "start_time": "18:45",
-          "end_time": "20:30",
+          "order": 8,
+          "start_time": "18:15",
+          "end_time": "19:45",
+          "leave_prev_at": "18:07",
+          "stay_duration_min": 90,
           "label": "Ăn tối lẩu ấm nóng",
           "category": "dinner",
-          "time_of_day": "night",
+          "time_of_day": "sunset",
           "primary": {
             "place_id": "dl_d1",
             "name": "Lẩu Gà Lá É Tao Ngộ (Đường 3/4)",
@@ -1191,6 +1390,7 @@
           },
           "why_picked": "Ngay chân đường 3/4 trên lối từ Đồi Robin chạy xuống! Nồi lẩu gà lá é thơm lừng cay nhẹ đúng đỉnh cao tối Đà Lạt.",
           "insider_tip": "Gọi thêm dĩa măng tươi và lá é, ăn 2 người gọi nồi nhỏ là no căng.",
+          "what_next_note": "Xong lúc 19:45: đi thẳng 6 phút (2.07 km) sang Chợ Đêm Đà Lạt & Sữa Đậu Nành Tăng Bạt Hổ (tới lúc 20:30 cho chặng sữa đậu nành & dạo đêm).",
           "recommended_combo": {
             "title": "Combo lẩu/nướng chuẩn cho 2 người",
             "items": [
@@ -1272,15 +1472,17 @@
             ],
             "source": "haversine"
           },
-          "island_x": -0.2439,
-          "island_z": 0.432
+          "island_x": -0.3965,
+          "island_z": 0.4846
         },
         {
           "slot_id": "dl_d1_s8",
           "day": 1,
-          "order": 8,
-          "start_time": "21:00",
-          "end_time": "22:15",
+          "order": 9,
+          "start_time": "20:30",
+          "end_time": "21:40",
+          "leave_prev_at": "20:19",
+          "stay_duration_min": 70,
           "label": "Sữa đậu nành & Dạo đêm",
           "category": "nightlife",
           "time_of_day": "night",
@@ -1325,8 +1527,9 @@
             "website": "",
             "indoor": true
           },
-          "why_picked": "Chạy thẳng một đường về lại trung tâm uống ly sữa đậu nành nóng, ăn bánh tráng nướng và khép lại ngày đầu siêu trọn vẹn.",
+          "why_picked": "Chạy thẳng một đường về lại trung tâm uống ly sữa đậu nành nóng, ăn bánh tráng nướng và khép lại ngày săn mây trọn vẹn.",
           "insider_tip": "Gửi xe sớm ở bãi gần đường Nguyễn Thị Minh Khai để đi bộ cho khỏe.",
+          "what_next_note": "Kết thúc ngày lúc 21:40: thong thả về phòng nghỉ ngơi nạp pin cho hành trình kế tiếp!",
           "recommended_combo": {
             "title": "Combo lẩu/nướng chuẩn cho 2 người",
             "items": [
@@ -1389,8 +1592,8 @@
             }
           ],
           "route_to_next": null,
-          "island_x": -0.5382,
-          "island_z": 0.0567
+          "island_x": -0.561,
+          "island_z": 0.148
         }
       ]
     },
@@ -1408,7 +1611,9 @@
           "day": 2,
           "order": 1,
           "start_time": "08:00",
-          "end_time": "09:00",
+          "end_time": "09:15",
+          "leave_prev_at": "07:50",
+          "stay_duration_min": 75,
           "label": "Ăn sáng bánh mì xíu mại",
           "category": "breakfast",
           "time_of_day": "morning",
@@ -1455,6 +1660,7 @@
           },
           "why_picked": "Mở đầu ngày 2 ở điểm cực Tây bằng chén xíu mại nóng hổi top 4.6★ Google Maps, chấm bánh mì giòn rụm.",
           "insider_tip": "Nên đi trước 9h vì quán rất đông khách địa phương.",
+          "what_next_note": "Xong lúc 09:15: đi thẳng 6 phút (2.36 km) sang La Viet Coffee Nguyên Công Trứ (tới lúc 09:30 cho chặng specialty coffee chill).",
           "recommended_combo": {
             "title": "Gợi ý gọi bữa sáng (2 người)",
             "items": [
@@ -1536,15 +1742,17 @@
             ],
             "source": "haversine"
           },
-          "island_x": -0.7774,
-          "island_z": 0.038
+          "island_x": -0.7925,
+          "island_z": 0.0847
         },
         {
           "slot_id": "dl_d2_s2",
           "day": 2,
           "order": 2,
-          "start_time": "09:15",
+          "start_time": "09:30",
           "end_time": "10:45",
+          "leave_prev_at": "09:19",
+          "stay_duration_min": 75,
           "label": "Specialty Coffee chill",
           "category": "coffee",
           "time_of_day": "morning",
@@ -1593,6 +1801,7 @@
           },
           "why_picked": "Tiến về phía Đông Bắc ghé xưởng rang La Viet không gian rộng thoáng, thưởng thức Cold Brew Cầu Đất.",
           "insider_tip": "Có bán hạt cà phê rang sẵn làm quà mang về rất xinh.",
+          "what_next_note": "Xong lúc 10:45: đi thẳng 4 phút (1.44 km) sang Bánh Ướt Lòng Gà Long (tới lúc 11:30 cho chặng ăn trưa bánh ướt lòng gà).",
           "recommended_combo": {
             "title": "Combo chill quán cho 2 người",
             "items": [
@@ -1676,8 +1885,8 @@
             ],
             "source": "haversine"
           },
-          "island_x": -0.3433,
-          "island_z": -0.5062
+          "island_x": -0.4287,
+          "island_z": -0.42
         },
         {
           "slot_id": "dl_d2_s3",
@@ -1685,6 +1894,8 @@
           "order": 3,
           "start_time": "11:30",
           "end_time": "12:45",
+          "leave_prev_at": "11:21",
+          "stay_duration_min": 75,
           "label": "Ăn trưa bánh ướt lòng gà",
           "category": "lunch",
           "time_of_day": "midday",
@@ -1731,6 +1942,7 @@
           },
           "why_picked": "Xuôi thẳng từ Nguyễn Công Trứ xuống Phan Đình Phùng, ăn tô bánh ướt lòng gà trứng non vừa ngon vừa nhẹ bụng.",
           "insider_tip": "Thêm ít nước mắm ớt gừng cho tròn vị.",
+          "what_next_note": "Xong lúc 12:45: đi thẳng 2 phút (0.9 km) sang Hồ Xuân Hương & Quảng Trường Lâm Viên (tới lúc 12:55 cho chặng dạo bờ hồ xuân hương).",
           "recommended_combo": {
             "title": "Combo ăn ngon cho 2 người",
             "items": [
@@ -1812,18 +2024,20 @@
             ],
             "source": "haversine"
           },
-          "island_x": -0.4018,
-          "island_z": -0.142
+          "island_x": -0.4706,
+          "island_z": -0.1065
         },
         {
           "slot_id": "dl_d2_s4",
           "day": 2,
           "order": 4,
-          "start_time": "13:30",
-          "end_time": "14:45",
+          "start_time": "12:55",
+          "end_time": "14:10",
+          "leave_prev_at": "12:48",
+          "stay_duration_min": 75,
           "label": "Dạo bờ Hồ Xuân Hương",
           "category": "activity",
-          "time_of_day": "afternoon",
+          "time_of_day": "midday",
           "primary": {
             "place_id": "dl_a2",
             "name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
@@ -1867,6 +2081,7 @@
           },
           "why_picked": "Chạy thẳng tiếp xuống phía Đông Nam dạo nhẹ bờ hồ & Quảng Trường Lâm Viên đón gió mát.",
           "insider_tip": "Mua thêm ly bắp nướng hoặc khoai mật nóng dọc bờ hồ cực vui.",
+          "what_next_note": "Xong lúc 14:10: đi thẳng 4 phút (1.42 km) sang Still Cafe Nguyễn Trãi (tới lúc 14:20 cho chặng tổ hợp ghibli & trà chiều).",
           "recommended_combo": null,
           "backups": [
             {
@@ -1940,18 +2155,20 @@
             ],
             "source": "haversine"
           },
-          "island_x": -0.2233,
-          "island_z": 0.0186
+          "island_x": -0.326,
+          "island_z": 0.0849
         },
         {
           "slot_id": "dl_d2_s5",
           "day": 2,
           "order": 5,
-          "start_time": "15:00",
-          "end_time": "17:15",
+          "start_time": "14:20",
+          "end_time": "15:35",
+          "leave_prev_at": "14:11",
+          "stay_duration_min": 75,
           "label": "Tổ hợp Ghibli & Trà chiều",
           "category": "afternoon_cafe",
-          "time_of_day": "sunset",
+          "time_of_day": "afternoon",
           "primary": {
             "place_id": "dl_c3",
             "name": "Still Cafe Nguyễn Trãi",
@@ -1997,6 +2214,7 @@
           },
           "why_picked": "Đi tiếp về phía Đông tới khu nhà gỗ nhỏ xinh có tiệm bánh, mèo lười ngủ nắng chuẩn phong cách Pokopia.",
           "insider_tip": "Thử bánh mì phô mai nướng mới ra lò buổi chiều và ngắm ánh nắng vàng qua hiên gỗ.",
+          "what_next_note": "Xong lúc 15:35: có ~160p trống để về phòng nghỉ/thay đồ nhẹ, rồi 18:05 xuất phát (5 phút (1.68 km)) sang Tiệm Nướng Khói Thông!",
           "recommended_combo": {
             "title": "Combo chill quán cho 2 người",
             "items": [
@@ -2080,18 +2298,20 @@
             ],
             "source": "haversine"
           },
-          "island_x": 0.073,
-          "island_z": -0.1471
+          "island_x": -0.1164,
+          "island_z": -0.0982
         },
         {
           "slot_id": "dl_d2_s6",
           "day": 2,
           "order": 6,
-          "start_time": "18:00",
-          "end_time": "20:15",
+          "start_time": "18:15",
+          "end_time": "19:30",
+          "leave_prev_at": "18:05",
+          "stay_duration_min": 75,
           "label": "BBQ nướng rừng thông",
           "category": "dinner",
-          "time_of_day": "night",
+          "time_of_day": "sunset",
           "primary": {
             "place_id": "dl_d2",
             "name": "Tiệm Nướng Khói Thông",
@@ -2135,6 +2355,7 @@
           },
           "why_picked": "Từ Nguyễn Trãi chạy thẳng xuống Đặng Thái Thân là tới tiệm nướng thịt tảng nóng xèo xèo dưới ánh đèn dây vàng siêu ấm cúng.",
           "insider_tip": "Đặt bàn trước 30 phút để ngồi hàng ghế hướng ra đồi thông.",
+          "what_next_note": "Kết thúc ngày lúc 19:30: thong thả về phòng nghỉ ngơi nạp pin cho hành trình kế tiếp!",
           "recommended_combo": {
             "title": "Combo lẩu/nướng chuẩn cho 2 người",
             "items": [
@@ -2197,15 +2418,15 @@
             }
           ],
           "route_to_next": null,
-          "island_x": -0.0272,
-          "island_z": 0.3263
+          "island_x": -0.1945,
+          "island_z": 0.3552
         }
       ]
     }
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:15:58.928093+00:00",
+      "timestamp": "2026-12-29T06:19:39.397924+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -2214,7 +2435,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:15:58.928311+00:00",
+      "timestamp": "2026-12-29T06:19:39.398175+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -2223,7 +2444,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:15:58.928313+00:00",
+      "timestamp": "2026-12-29T06:19:39.398178+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -2232,7 +2453,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:15:58.928314+00:00",
+      "timestamp": "2026-12-29T06:19:39.398179+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -2241,7 +2462,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:15:58.928316+00:00",
+      "timestamp": "2026-12-29T06:19:39.398180+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

@@ -6,7 +6,7 @@ immediately experience non-backtracking travel routes in Đà Lạt, Sài Gòn, 
 
 from __future__ import annotations
 
-from pokotrip.agents.navigator import evaluate_day_linearity, project_slots_to_island
+from pokotrip.agents.navigator import evaluate_day_linearity, project_slots_to_island, sync_day_clock_schedule
 from pokotrip.agents.practical import build_menu_combo, build_practical_guide
 from pokotrip.models import (
     AgendaSlot,
@@ -74,6 +74,10 @@ def _p(
 
 CURATED_CITY_PLACES: dict[str, list[PlaceCandidate]] = {
     "đà lạt": [
+        # Cloud-hunting dawn hills (North-East ridge — perfect start of North -> South linear sweep!)
+        _p("dl_ch1", "Đồi Thiên Phúc Đức (Săn mây 04:30)", "cloud_hunting", 11.9784, 108.4596, "Phường 7, Đà Lạt (cách trung tâm 6km)", 4.7, 2940, "$", "0đ–20k", ["Biển mây thung lũng", "Cây thông cô đơn đón bình minh"], ["Săn mây 04:30", "Hot TikTok", "Đồi thông bình minh"], 0.97, "Điểm săn mây gần trung tâm nhất Đà Lạt, cực dễ xuôi thẳng về Túi Mơ To uống cà phê nóng!", indoor=False),
+        _p("dl_ch2", "Đồi Đa Phú (Săn mây & Bình minh)", "cloud_hunting", 11.9812, 108.4265, "Phường 7, Đà Lạt", 4.6, 1820, "$", "0đ", ["Biển mây trắng xóa", "Rừng thông sương sớm"], ["Săn mây sớm", "Đỡ đông hơn Cầu Đất"], 0.91, "Đường chạy xe máy dễ hơn, ít kẹt xe hơn Cầu Đất nếu đi cuối tuần", indoor=False),
+        _p("dl_ch3", "Săn Mây Cầu Gỗ Trại Mát / Đồi Chè", "cloud_hunting", 11.9612, 108.4848, "Trục Trại Mát – Xuân Trường, Đà Lạt", 4.7, 4120, "$", "90k–120k", ["Sàn gỗ săn mây trên cao", "Trà nóng ngắm nắng lên"], ["Hot TikTok", "Có cà phê & toilet tại chỗ"], 0.95, "Có sẵn sàn gỗ an toàn, quán nước nóng và chỗ gửi xe rất tiện cho nhóm đi lần đầu", indoor=False),
         # Linear Corridor Day 1: North-East (Phường 10/Trại Mát ridge) -> Central Lake -> South-West Night Hub
         _p("dl_b1", "Bánh Căn Lệ Yersin", "breakfast", 11.9462, 108.4565, "27/44 Yersin, P.10, Đà Lạt", 4.5, 1980, "$", "45k–70k", ["Bánh căn trứng lòng đào", "Xíu mại chấm mắm nêm"], ["Hot TikTok", "Quán local", "Ăn sáng ấm bụng"], 0.91, "Clip đổ bánh căn nóng hổi giữa sáng sương mù trăm nghìn tim trên TikTok"),
         _p("dl_b2", "Bánh Mì Xíu Mại Hoàng Diệu", "breakfast", 11.9398, 108.4319, "26 Hoàng Diệu, P.5, Đà Lạt", 4.6, 2450, "$", "35k–55k", ["Chén xíu mại da heo", "Sữa đậu nành nóng"], ["Top Google Maps", "Huyền thoại sáng sớm"], 0.88, "Top đầu quán ăn sáng 4.6★ Google Maps, cực gần trục đường trung tâm"),
@@ -165,7 +169,7 @@ def _make_leg(a: PlaceCandidate, b: PlaceCandidate, mode: str) -> RouteLeg:
     )
 
 
-def _wire_day(day: DayPlan, mode: str) -> DayPlan:
+def _wire_day(day: DayPlan, mode: str, depart_time: str | None = None) -> DayPlan:
     total = 0.0
     for i in range(len(day.slots) - 1):
         leg = _make_leg(day.slots[i].primary, day.slots[i + 1].primary, mode)
@@ -173,6 +177,7 @@ def _wire_day(day: DayPlan, mode: str) -> DayPlan:
         total += leg.distance_km
     day.total_distance_km = round(total, 2)
     evaluate_day_linearity(day)
+    sync_day_clock_schedule(day, day_depart_hhmm=depart_time)
     return day
 
 
@@ -192,30 +197,41 @@ def build_showcase_trips() -> list[TripAgenda]:
     sg = {p.place_id: p for p in CURATED_CITY_PLACES["sài gòn"]}
     tk = {p.place_id: p for p in CURATED_CITY_PLACES["tokyo"]}
 
-    # 1. Đà Lạt 2 Ngày (Linear Corridor: Bắc Đông -> Trung Tâm -> Nam Đồi Thông)
+    # 1. Đà Lạt 2 Ngày (Linear Corridor: 04:30 Săn mây Trại Mát -> Túi Mơ To -> Trung Tâm -> Đồi Thông)
     dl_day1 = _wire_day(
         DayPlan(
             day=1,
-            title="Ngày 1: Từ đồi cúc Túi Mơ To xuôi về Hồ Xuân Hương & Đồi Thông",
-            theme_summary="Chạy một mạch tuyến Bắc → Nam không quay đầu: cà phê sáng đồi cao, ăn sáng & check-in Ga cổ, trưa trung tâm, hoàng hôn đồi thông và lẩu gà lá é.",
+            title="Ngày 1: 04:30 Săn mây Trại Mát → Xuôi Túi Mơ To → Ga cổ → Đồi Thông & Lẩu Gà",
+            theme_summary="Xuất phát 04:30 săn mây trên trục Trại Mát, 06:30 xuôi thẳng một đường xuống Túi Mơ To sưởi ấm bằng cà phê nóng, ăn bánh căn Yersin, nghỉ trưa nhẹ rồi đi thẳng xuống Đồi Thông & Lẩu Gà Lá É!",
             estimated_budget="550k – 820k / người",
             slots=[
                 AgendaSlot(
-                    slot_id="dl_d1_s1", day=1, order=1, start_time="07:30", end_time="08:45",
-                    label="Cà phê sớm săn nắng", category="coffee", time_of_day="morning",
+                    slot_id="dl_d1_s0", day=1, order=1, start_time="04:55", end_time="06:30", stay_duration_min=90,
+                    label="Săn mây sáng sớm", category="cloud_hunting", time_of_day="dawn",
+                    primary=dl["dl_ch3"],
+                    why_picked="Xuất phát 04:30 đi trục Trại Mát – Đồi Chè săn mây cực tiện: có sẵn sàn gỗ an toàn, nước nóng và nằm thẳng cùng một cung đường xuôi xuống Túi Mơ To chỉ 5 phút chạy xe!",
+                    insider_tip="Mặc áo phao/giữ nhiệt, mang găng tay. Tới sàn gỗ trước 05:10 để đón trọn biển mây & nắng bình minh lên lúc 05:30.",
+                    backups=[
+                        _backup(dl["dl_ch3"], dl["dl_ch1"], "Đồi Thiên Phúc Đức gần trung tâm hơn & có cây thông cô đơn check-in"),
+                        _backup(dl["dl_ch3"], dl["dl_ch2"], "Đồi Đa Phú đường dễ đi và ít đông hơn vào cuối tuần"),
+                    ],
+                ),
+                AgendaSlot(
+                    slot_id="dl_d1_s1", day=1, order=2, start_time="06:45", end_time="07:55", stay_duration_min=65,
+                    label="Cà phê nóng sau săn mây", category="coffee", time_of_day="morning",
                     primary=dl["dl_c1"],
-                    why_picked="Đi sớm lúc nắng mới lên vừa vắng người chụp ảnh vườn cúc họa mi, vừa bắt đầu ở điểm cao nhất phía Đông Bắc để cả ngày xuôi một mạch về trung tâm.",
-                    insider_tip="Tới trước 8h15 để chọn bàn gỗ ngoài trời nhìn thẳng ra thung lũng.",
+                    why_picked="Vừa xuống đồi săn mây lạnh run là ghé thẳng Túi Mơ To sưởi ấm với trà hoa cúc mật ong, đón nắng sớm vàng rực ở vườn cúc họa mi cực vắng người!",
+                    insider_tip="Khung 06:45–07:45 nắng trong veo và chưa đông khách du lịch, chụp hình nhà kính cực đẹp.",
                     backups=[
                         _backup(dl["dl_c1"], dl["dl_c2"], "Trời mưa hoặc muốn uống cà phê specialty trong nhà siêu rộng"),
                         _backup(dl["dl_c1"], dl["dl_c3"], "Gần trung tâm hơn, vibe Ghibli/Pokopia cực dễ thương"),
                     ],
                 ),
                 AgendaSlot(
-                    slot_id="dl_d1_s2", day=1, order=2, start_time="09:00", end_time="10:00",
+                    slot_id="dl_d1_s2", day=1, order=3, start_time="08:15", end_time="09:15", stay_duration_min=55,
                     label="Ăn sáng ấm bụng", category="breakfast", time_of_day="morning",
                     primary=dl["dl_b1"],
-                    why_picked="Xuôi từ Sào Nam về đường Yersin đúng một trục thẳng, ghé làm ngay mẹt bánh căn trứng lòng đào chấm xíu mại nóng hổi.",
+                    why_picked="Xuôi từ Sào Nam về đường Yersin đúng một trục thẳng, làm ngay mẹt bánh căn trứng lòng đào chấm xíu mại nóng hổi nạp lại năng lượng sau buổi sáng săn mây.",
                     insider_tip="Gọi thêm ly sữa đậu nành nóng uống cùng bánh căn cực hợp tiết trời se lạnh.",
                     backups=[
                         _backup(dl["dl_b1"], dl["dl_b3"], "Quán phở gia truyền nếu bạn thích ăn món nước nóng hổi"),
@@ -223,29 +239,29 @@ def build_showcase_trips() -> list[TripAgenda]:
                     ],
                 ),
                 AgendaSlot(
-                    slot_id="dl_d1_s3", day=1, order=3, start_time="10:15", end_time="11:45",
+                    slot_id="dl_d1_s3", day=1, order=4, start_time="09:30", end_time="10:45", stay_duration_min=70,
                     label="Check-in Ga cổ & Phố gỗ", category="activity", time_of_day="midday",
                     primary=dl["dl_a1"],
-                    why_picked="Cách Bánh Căn Lệ chỉ vài trăm mét! Chụp ảnh toa tàu gỗ cổ rồi sang luôn Still Cafe kế bên không tốn xăng.",
-                    insider_tip="Ánh nắng tầm 10h30 chiếu xiên vào mái ngói nhà ga lên hình cực trong.",
+                    why_picked="Cách Bánh Căn Lệ chỉ vài trăm mét! Chụp ảnh toa tàu gỗ cổ xong có thể ghé phòng nghỉ nhẹ 30–40 phút trước bữa trưa cho đỡ mệt vì dậy sớm.",
+                    insider_tip="Ánh nắng tầm 09:45–10:30 chiếu xiên vào mái ngói nhà ga lên hình cực trong.",
                     backups=[
                         _backup(dl["dl_a1"], dl["dl_c3"], "Ghé luôn Still Cafe ngay kế bên trú nắng/mưa cực cute"),
                         _backup(dl["dl_a1"], dl["dl_a2"], "Chạy thẳng ra bờ Hồ Xuân Hương hóng gió nếu muốn không gian mở"),
                     ],
                 ),
                 AgendaSlot(
-                    slot_id="dl_d1_s4", day=1, order=4, start_time="12:15", end_time="13:30",
+                    slot_id="dl_d1_s4", day=1, order=5, start_time="12:00", end_time="13:15", stay_duration_min=70,
                     label="Ăn trưa đặc sản", category="lunch", time_of_day="midday",
                     primary=dl["dl_l1"],
                     why_picked="Nằm gọn trong khu trung tâm, nem nướng giòn thơm cuốn bánh tráng rau tươi chấm tương đậu nóng ai đi Đà Lạt cũng mê.",
-                    insider_tip="Gọi phần vừa đủ ăn để chiều còn bụng uống trà và ăn bánh.",
+                    insider_tip="Ăn trưa xong nhớ nghỉ trưa ở phòng 45–60 phút để chiều đi tiếp thật sung sức (do sáng dậy săn mây sớm).",
                     backups=[
                         _backup(dl["dl_l1"], dl["dl_l2"], "Bánh ướt lòng gà trứng non ngay hẻm Phan Đình Phùng, rẻ & ra món nhanh"),
                         _backup(dl["dl_l1"], dl["dl_b3"], "Đổi sang món phở nóng nhẹ bụng nếu không thích đồ nướng"),
                     ],
                 ),
                 AgendaSlot(
-                    slot_id="dl_d1_s5", day=1, order=5, start_time="14:45", end_time="16:15",
+                    slot_id="dl_d1_s5", day=1, order=6, start_time="14:45", end_time="16:05", stay_duration_min=75,
                     label="Trà chiều thung lũng", category="afternoon_cafe", time_of_day="afternoon",
                     primary=dl["dl_ac1"],
                     why_picked="Bắt đầu xuôi xuống trục Hoàng Hoa Thám – phía Nam thành phố, ngồi thưởng trà ngắm nắng chiều đổ xuống thung lũng siêu chill.",
@@ -256,7 +272,7 @@ def build_showcase_trips() -> list[TripAgenda]:
                     ],
                 ),
                 AgendaSlot(
-                    slot_id="dl_d1_s6", day=1, order=6, start_time="16:45", end_time="18:10",
+                    slot_id="dl_d1_s6", day=1, order=7, start_time="16:35", end_time="17:55", stay_duration_min=75,
                     label="Săn hoàng hôn rừng thông", category="sunset", time_of_day="sunset",
                     primary=dl["dl_s1"],
                     why_picked="Tiếp tục xuôi xuống cụm Đống Đa – Đồi Robin cực thuận đường, đón trọn khoảnh khắc mặt trời lặn sau rặng thông xanh.",
@@ -266,7 +282,7 @@ def build_showcase_trips() -> list[TripAgenda]:
                     ],
                 ),
                 AgendaSlot(
-                    slot_id="dl_d1_s7", day=1, order=7, start_time="18:45", end_time="20:30",
+                    slot_id="dl_d1_s7", day=1, order=8, start_time="18:30", end_time="20:05", stay_duration_min=90,
                     label="Ăn tối lẩu ấm nóng", category="dinner", time_of_day="night",
                     primary=dl["dl_d1"],
                     why_picked="Ngay chân đường 3/4 trên lối từ Đồi Robin chạy xuống! Nồi lẩu gà lá é thơm lừng cay nhẹ đúng đỉnh cao tối Đà Lạt.",
@@ -276,10 +292,10 @@ def build_showcase_trips() -> list[TripAgenda]:
                     ],
                 ),
                 AgendaSlot(
-                    slot_id="dl_d1_s8", day=1, order=8, start_time="21:00", end_time="22:15",
+                    slot_id="dl_d1_s8", day=1, order=9, start_time="20:30", end_time="21:45", stay_duration_min=70,
                     label="Sữa đậu nành & Dạo đêm", category="nightlife", time_of_day="night",
                     primary=dl["dl_n1"],
-                    why_picked="Chạy thẳng một đường về lại trung tâm uống ly sữa đậu nành nóng, ăn bánh tráng nướng và khép lại ngày đầu siêu trọn vẹn.",
+                    why_picked="Chạy thẳng một đường về lại trung tâm uống ly sữa đậu nành nóng, ăn bánh tráng nướng và khép lại ngày săn mây trọn vẹn.",
                     insider_tip="Gửi xe sớm ở bãi gần đường Nguyễn Thị Minh Khai để đi bộ cho khỏe.",
                     backups=[
                         _backup(dl["dl_n1"], dl["dl_n2"], "Muốn yên tĩnh nhâm nhi cocktail 4.8★ thay vì chợ đêm đông đúc"),
@@ -288,6 +304,7 @@ def build_showcase_trips() -> list[TripAgenda]:
             ],
         ),
         "scooter",
+        depart_time="04:30",
     )
 
     dl_day2 = _wire_day(
@@ -594,12 +611,14 @@ def build_showcase_trips() -> list[TripAgenda]:
     trips = [dalat_trip, saigon_trip, tokyo_trip]
     # Enrich every showcase trip with group-aware menu combos & practical stay/rental/budget guide
     configs = [
-        (dalat_trip, TripRequest(destination="Đà Lạt", days=2, group_size=2, cafe_style="both", cuisine_prefs=["local", "street_food", "bbq_seafood"], stay_style="homestay", budget="moderate", transport="scooter")),
-        (saigon_trip, TripRequest(destination="Sài Gòn", days=1, group_size=2, cafe_style="both", cuisine_prefs=["noodle_soup", "local", "japanese"], stay_style="hotel", budget="moderate", transport="walk")),
-        (tokyo_trip, TripRequest(destination="Tokyo", days=1, group_size=2, cafe_style="quality", cuisine_prefs=["japanese", "western", "noodle_soup"], stay_style="hotel", budget="treat", transport="walk")),
+        (dalat_trip, TripRequest(destination="Đà Lạt", days=2, group_size=2, start_mode="cloud_hunting", start_time="04:30", cafe_style="both", cuisine_prefs=["local", "street_food", "bbq_seafood"], stay_style="homestay", budget="moderate", transport="scooter")),
+        (saigon_trip, TripRequest(destination="Sài Gòn", days=1, group_size=2, start_mode="standard", start_time="07:30", cafe_style="both", cuisine_prefs=["noodle_soup", "local", "japanese"], stay_style="hotel", budget="moderate", transport="walk")),
+        (tokyo_trip, TripRequest(destination="Tokyo", days=1, group_size=2, start_mode="standard", start_time="08:15", cafe_style="quality", cuisine_prefs=["japanese", "western", "noodle_soup"], stay_style="hotel", budget="treat", transport="walk")),
     ]
     for trip, req in configs:
         trip.group_size = req.group_size
+        trip.start_mode = req.start_mode
+        trip.start_time = req.start_time
         trip.cafe_style = req.cafe_style
         trip.cuisine_prefs = req.cuisine_prefs
         trip.stay_style = req.stay_style

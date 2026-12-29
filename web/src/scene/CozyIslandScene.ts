@@ -32,6 +32,18 @@ interface TimePalette {
 }
 
 const TIME_PALETTES: Record<TimeOfDay, TimePalette> = {
+  dawn: {
+    sky: 0xdcc7ef,
+    fog: 0xe9daf5,
+    sunColor: 0xffc6d4,
+    sunIntensity: 1.25,
+    hemiSky: 0xf0dcff,
+    hemiGround: 0x7ca28f,
+    hemiIntensity: 0.95,
+    sunPos: [16, 7, 12],
+    lanternGlow: 1.15,
+    waterColor: 0x89a8d0,
+  },
   morning: {
     sky: 0xffe9d2,
     fog: 0xffeede,
@@ -139,6 +151,8 @@ export class CozyIslandScene {
   private waterMesh!: THREE.Mesh;
   private foamRing!: THREE.Mesh;
   private clouds: THREE.Group[] = [];
+  private dawnMistGroup = new THREE.Group();
+  private dawnMistMat!: THREE.MeshStandardMaterial;
   private fireflies!: THREE.Points;
 
   private envGroup = new THREE.Group();
@@ -228,6 +242,7 @@ export class CozyIslandScene {
     this.scene.add(this.sunLight);
 
     this.buildBaseOceanAndClouds();
+    this.buildDawnMistSea();
     this.buildFireflies();
     this.scene.add(this.envGroup);
     this.scene.add(this.tripGroup);
@@ -294,6 +309,28 @@ export class CozyIslandScene {
       this.scene.add(g);
       this.clouds.push(g);
     }
+  }
+
+  private buildDawnMistSea(): void {
+    // Dreamy low-lying sea of morning clouds around the island for 04:30 Săn Mây!
+    this.dawnMistMat = new THREE.MeshStandardMaterial({
+      color: 0xffffff,
+      roughness: 0.95,
+      transparent: true,
+      opacity: 0.0,
+    });
+    for (let i = 0; i < 18; i++) {
+      const angle = (i / 18) * Math.PI * 2;
+      const rad = ISLAND_RADIUS - 1.2 + (i % 3) * 1.15;
+      const puff = new THREE.Mesh(
+        new THREE.SphereGeometry(1.45 + (i % 3) * 0.4, 12, 10),
+        this.dawnMistMat
+      );
+      puff.scale.set(1.5, 0.55, 1.2);
+      puff.position.set(Math.cos(angle) * rad, 0.65 + (i % 2) * 0.35, Math.sin(angle) * rad);
+      this.dawnMistGroup.add(puff);
+    }
+    this.scene.add(this.dawnMistGroup);
   }
 
   private buildFireflies(): void {
@@ -606,6 +643,44 @@ export class CozyIslandScene {
         lanterns.push(lan);
         group.add(lan);
       }
+    } else if (category === "cloud_hunting") {
+      // Wooden cloud-hunting bridge + lone Dalat pine + floating mini cloud puff!
+      const deck = new THREE.Mesh(
+        new THREE.BoxGeometry(1.38, 0.16, 0.72),
+        new THREE.MeshStandardMaterial({ color: 0xb98052, roughness: 0.85 })
+      );
+      deck.position.y = 0.42;
+      deck.castShadow = true;
+      group.add(deck);
+
+      // Little wooden stilts
+      const postMat = new THREE.MeshStandardMaterial({ color: 0x8b5a36, roughness: 0.9 });
+      for (const [px, pz] of [
+        [-0.56, -0.26],
+        [0.56, -0.26],
+        [-0.56, 0.26],
+        [0.56, 0.26],
+      ]) {
+        const post = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.68, 8), postMat);
+        post.position.set(px, 0.36, pz);
+        group.add(post);
+      }
+
+      // Iconic lone pine beside the viewing bridge
+      const pine = this.createCozyTree("highland_pine", 0x3b7d4e, 0.72);
+      pine.position.set(-0.48, 0.14, -0.35);
+      group.add(pine);
+
+      // Cute floating sunrise cloud puff + warm beacon
+      const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.9 });
+      const c1 = new THREE.Mesh(new THREE.SphereGeometry(0.28, 12, 10), cloudMat);
+      c1.position.set(0.32, 1.05, 0.15);
+      const c2 = new THREE.Mesh(new THREE.SphereGeometry(0.2, 10, 10), cloudMat);
+      c2.position.set(0.55, 0.98, 0.18);
+      const sunOrb = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 12), makeGlowMat(0xffc99e));
+      sunOrb.position.set(0.35, 1.48, -0.05);
+      lanterns.push(sunOrb);
+      group.add(c1, c2, sunOrb);
     } else if (category === "sunset") {
       // Scenic wooden lookout deck + sunset beacon
       const deck = new THREE.Mesh(
@@ -908,6 +983,12 @@ export class CozyIslandScene {
       c.position.x += Math.sin(elapsed * 0.2 + idx) * dt * 0.12;
       c.position.y += Math.cos(elapsed * 0.5 + idx) * dt * 0.05;
     });
+
+    // Dawn sea-of-clouds fades in smoothly when viewing 04:30 Săn mây!
+    const targetMist = this.targetTime === "dawn" ? 0.78 : 0.0;
+    this.dawnMistMat.opacity += (targetMist - this.dawnMistMat.opacity) * dt * 2.4;
+    this.dawnMistGroup.rotation.y = elapsed * 0.035;
+    this.dawnMistGroup.position.y = Math.sin(elapsed * 0.8) * 0.12;
 
     // Night fireflies fade in/out
     const ffMat = this.fireflies.material as THREE.PointsMaterial;

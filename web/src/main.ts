@@ -8,6 +8,7 @@ import {
   type AgentEvent,
   type CafeStyle,
   type DayPlan,
+  type StartScheduleMode,
   type StayStyle,
   type TimeOfDay,
   type TravelMode,
@@ -166,6 +167,22 @@ function mountShell(): void {
           </div>
 
           <div class="form-group">
+            <label>⏰ Mốc khởi hành & Hoạt động giờ vàng</label>
+            <div class="schedule-mode-row">
+              <div class="vibe-chips" id="start-mode-chips">
+                <button type="button" class="chip-btn" data-start-mode="cloud_hunting" data-default-time="04:30">☁️ Săn mây (04:30)</button>
+                <button type="button" class="chip-btn" data-start-mode="sunrise" data-default-time="05:00">🌅 Bình minh (05:00)</button>
+                <button type="button" class="chip-btn selected" data-start-mode="standard" data-default-time="07:30">☀️ Chuẩn (07:30)</button>
+                <button type="button" class="chip-btn" data-start-mode="late_chill" data-default-time="09:30">😴 Dậy trễ (09:30)</button>
+              </div>
+              <div class="start-time-picker">
+                <label for="inp-start-time">Giờ đi:</label>
+                <input id="inp-start-time" type="time" class="time-input" value="07:30" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
             <label>Gu quán Cà phê</label>
             <div class="vibe-chips" id="cafe-style-chips">
               <button type="button" class="chip-btn" data-cafe="view">🏞️ Lấy view đẹp / sống ảo</button>
@@ -231,8 +248,9 @@ function mountShell(): void {
 }
 
 function bindGlobalControls(): void {
-  const todOrder: TimeOfDay[] = ["morning", "midday", "afternoon", "sunset", "night"];
+  const todOrder: TimeOfDay[] = ["dawn", "morning", "midday", "afternoon", "sunset", "night"];
   const todLabels: Record<TimeOfDay, string> = {
+    dawn: "☁️ Bình minh (Săn mây)",
     morning: "🌤️ Sáng",
     midday: "☀️ Trưa",
     afternoon: "🍯 Chiều",
@@ -288,6 +306,18 @@ function bindGlobalControls(): void {
       document.querySelectorAll("#cafe-style-chips .chip-btn").forEach((b) => b.classList.remove("selected"));
       btn.classList.add("selected");
       audio.playPop(610);
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>("#start-mode-chips .chip-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#start-mode-chips .chip-btn").forEach((b) => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      const defTime = btn.dataset.defaultTime;
+      if (defTime) {
+        (document.getElementById("inp-start-time") as HTMLInputElement).value = defTime;
+      }
+      audio.playPop(640);
     });
   });
 
@@ -499,6 +529,11 @@ function renderTimeline(): void {
         </div>
 
         <h3 class="slot-place-name">${escapeHtml(p.name)}</h3>
+        ${
+          slot.leave_prev_at
+            ? `<div class="clock-strip">⏰ Xuất phát <strong>${escapeHtml(slot.leave_prev_at)}</strong> → Tới nơi <strong>${escapeHtml(slot.start_time)}</strong> (chơi/ăn đến ${escapeHtml(slot.end_time)})</div>`
+            : ""
+        }
         <div class="slot-address">📍 ${escapeHtml(p.address)}</div>
         <p class="slot-why">${escapeHtml(slot.why_picked)}</p>
         <div class="sig-tags">${sigChips}</div>
@@ -517,6 +552,7 @@ function renderTimeline(): void {
             : ""
         }
         ${slot.insider_tip ? `<div class="slot-tip">💡 ${escapeHtml(slot.insider_tip)}</div>` : ""}
+        ${slot.what_next_note ? `<div class="next-step-box">➡️ ${escapeHtml(slot.what_next_note)}</div>` : ""}
 
         <div class="slot-actions">
           <a class="btn-link-map" href="${escapeHtml(p.maps_url)}" target="_blank" rel="noopener noreferrer">
@@ -638,6 +674,7 @@ function selectSlot(slotId: string, scrollCardIntoView: boolean): void {
 
 function updateTodPill(tod: TimeOfDay): void {
   const labels: Record<TimeOfDay, string> = {
+    dawn: "☁️ Bình minh (Săn mây)",
     morning: "🌤️ Sáng",
     midday: "☀️ Trưa",
     afternoon: "🍯 Chiều",
@@ -716,6 +753,8 @@ async function handleCreateTrip(): Promise<void> {
   const transport = (document.getElementById("inp-transport") as HTMLSelectElement).value as TravelMode;
   const stayStyle = (document.getElementById("inp-stay") as HTMLSelectElement).value as StayStyle;
   const customNotes = (document.getElementById("inp-notes") as HTMLInputElement).value.trim();
+  const startMode = (document.querySelector<HTMLButtonElement>("#start-mode-chips .chip-btn.selected")?.dataset.startMode ?? "standard") as StartScheduleMode;
+  const startTime = (document.getElementById("inp-start-time") as HTMLInputElement).value || "07:30";
 
   const cafeStyle = (document.querySelector<HTMLButtonElement>("#cafe-style-chips .chip-btn.selected")?.dataset.cafe ?? "both") as CafeStyle;
   const cuisinePrefs = Array.from(document.querySelectorAll<HTMLButtonElement>("#cuisine-chips .chip-btn.selected"))
@@ -748,6 +787,8 @@ async function handleCreateTrip(): Promise<void> {
         destination: dest,
         days,
         group_size: groupSize,
+        start_mode: startMode,
+        start_time: startTime,
         cafe_style: cafeStyle,
         cuisine_prefs: cuisinePrefs.length ? cuisinePrefs : ["local"],
         stay_style: stayStyle,

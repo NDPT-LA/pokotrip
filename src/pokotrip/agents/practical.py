@@ -44,7 +44,7 @@ def build_menu_combo(
     budget: str = "moderate",
 ) -> MenuComboSuggestion | None:
     """Create a practical order/combo recommendation tailored to group size and venue type."""
-    if category in {"activity", "sunset"}:
+    if category in {"cloud_hunting", "activity", "sunset"}:
         return None
 
     sigs = place.signature_items or []

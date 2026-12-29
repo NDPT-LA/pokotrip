@@ -14,6 +14,7 @@ from pydantic import BaseModel, Field
 
 
 SlotCategory = Literal[
+    "cloud_hunting",
     "breakfast",
     "coffee",
     "activity",
@@ -24,7 +25,9 @@ SlotCategory = Literal[
     "nightlife",
 ]
 
-TimeOfDay = Literal["morning", "midday", "afternoon", "sunset", "night"]
+TimeOfDay = Literal["dawn", "morning", "midday", "afternoon", "sunset", "night"]
+
+StartScheduleMode = Literal["cloud_hunting", "sunrise", "standard", "late_chill"]
 
 TrustTier = Literal["verified_map_and_social", "verified_map", "social_lead"]
 
@@ -153,14 +156,17 @@ class AgendaSlot(BaseModel):
     slot_id: str
     day: int
     order: int
-    start_time: str  # "07:30"
-    end_time: str    # "08:45"
-    label: str       # "Ăn sáng ấm bụng"
+    start_time: str  # "04:55"
+    end_time: str    # "06:30"
+    leave_prev_at: str = ""   # e.g. "04:30" (exact time to depart from hotel / previous stop)
+    stay_duration_min: int = 75
+    label: str       # "Săn mây sớm"
     category: SlotCategory
     time_of_day: TimeOfDay
     primary: PlaceCandidate
     why_picked: str
     insider_tip: str = ""
+    what_next_note: str = ""  # e.g. "Xong lúc 06:30: chạy thẳng 12 phút xuống Túi Mơ To uống cà phê nóng!"
     recommended_combo: MenuComboSuggestion | None = None
     backups: list[BackupOption] = Field(default_factory=list)
     route_to_next: RouteLeg | None = None
@@ -194,6 +200,8 @@ class TripRequest(BaseModel):
     destination: str = Field(..., min_length=2, max_length=120)
     days: int = Field(default=2, ge=1, le=5)
     group_size: int = Field(default=2, ge=1, le=12)
+    start_mode: StartScheduleMode = "standard"
+    start_time: str = "07:30"  # HH:MM e.g. "04:30", "05:00", "07:30", "09:30"
     vibes: list[str] = Field(
         default_factory=lambda: ["hot_tiktok", "cozy_cafe", "local_food"]
     )
@@ -217,6 +225,8 @@ class TripAgenda(BaseModel):
     center: GeoCenter
     island_theme: IslandTheme = "sunny_street"
     group_size: int = 2
+    start_mode: StartScheduleMode = "standard"
+    start_time: str = "07:30"
     cafe_style: CafeStyle = "both"
     cuisine_prefs: list[str] = Field(default_factory=list)
     stay_style: StayStyle = "homestay"

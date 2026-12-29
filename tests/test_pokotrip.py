@@ -95,6 +95,8 @@ async def test_orchestrator_offline_creates_verified_linear_trip(tmp_path: Path)
         destination="Đà Lạt",
         days=2,
         group_size=4,
+        start_mode="cloud_hunting",
+        start_time="04:30",
         cafe_style="view",
         cuisine_prefs=["local", "bbq_seafood"],
         stay_style="homestay",
@@ -105,6 +107,14 @@ async def test_orchestrator_offline_creates_verified_linear_trip(tmp_path: Path)
 
     assert trip.destination == "Đà Lạt"
     assert trip.group_size == 4
+    assert trip.days[0].slots[0].category == "cloud_hunting"
+    assert trip.days[0].slots[0].leave_prev_at == "04:30"
+    assert trip.days[0].slots[0].time_of_day == "dawn"
+    assert trip.days[0].slots[0].what_next_note != ""
+    # Ensure every slot's start time moves strictly forward without overlapping the previous slot
+    for d in trip.days:
+        for i in range(1, len(d.slots)):
+            assert d.slots[i].start_time >= d.slots[i - 1].end_time
     assert trip.practical_guide is not None
     assert len(trip.practical_guide.stay_options) >= 2
     assert "2 xe máy" in trip.practical_guide.rental_guide.recommended_vehicle

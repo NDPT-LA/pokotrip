@@ -1,4 +1,5 @@
 export type SlotCategory =
+  | "cloud_hunting"
   | "breakfast"
   | "coffee"
   | "activity"
@@ -8,7 +9,8 @@ export type SlotCategory =
   | "dinner"
   | "nightlife";
 
-export type TimeOfDay = "morning" | "midday" | "afternoon" | "sunset" | "night";
+export type TimeOfDay = "dawn" | "morning" | "midday" | "afternoon" | "sunset" | "night";
+export type StartScheduleMode = "cloud_hunting" | "sunrise" | "standard" | "late_chill";
 export type TravelMode = "walk" | "scooter" | "taxi";
 export type IslandTheme = "highland_pine" | "sunny_street" | "sakura_town" | "coastal_breeze";
 export type CafeStyle = "view" | "quality" | "both";
@@ -127,12 +129,15 @@ export interface AgendaSlot {
   order: number;
   start_time: string;
   end_time: string;
+  leave_prev_at?: string;
+  stay_duration_min?: number;
   label: string;
   category: SlotCategory;
   time_of_day: TimeOfDay;
   primary: PlaceCandidate;
   why_picked: string;
   insider_tip: string;
+  what_next_note?: string;
   recommended_combo?: MenuComboSuggestion | null;
   backups: BackupOption[];
   route_to_next: RouteLeg | null;
@@ -170,6 +175,8 @@ export interface TripAgenda {
   center: GeoCenter;
   island_theme: IslandTheme;
   group_size?: number;
+  start_mode?: StartScheduleMode;
+  start_time?: string;
   cafe_style?: CafeStyle;
   cuisine_prefs?: string[];
   stay_style?: StayStyle;
@@ -200,6 +207,8 @@ export interface TripRequestPayload {
   destination: string;
   days: number;
   group_size: number;
+  start_mode: StartScheduleMode;
+  start_time: string;
   vibes: string[];
   cafe_style: CafeStyle;
   cuisine_prefs: string[];
@@ -214,6 +223,7 @@ export const CATEGORY_META: Record<
   SlotCategory,
   { emoji: string; label: string; color: string; bg: string }
 > = {
+  cloud_hunting: { emoji: "☁️", label: "Săn mây", color: "#584C99", bg: "#ECE8FF" },
   breakfast: { emoji: "🥐", label: "Ăn sáng", color: "#B86B27", bg: "#FFF1D6" },
   coffee: { emoji: "☕", label: "Cà phê", color: "#6E4A36", bg: "#F4E5D5" },
   activity: { emoji: "📸", label: "Đi chơi", color: "#367A4B", bg: "#DEF5E3" },

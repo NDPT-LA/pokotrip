@@ -3,7 +3,7 @@
   "title": "Sài Gòn 1 Ngày: Ăn Sập, Cafe Chung Cư & Hoàng Hôn Waterbus",
   "subtitle": "Tuyến đường thẳng gọn từ Q.3 xuôi trung tâm Q.1 ra thẳng Bến Bạch Đằng & Phố Nhật.",
   "destination": "Sài Gòn",
-  "created_at": "2026-12-29T06:15:58.928715+00:00",
+  "created_at": "2026-12-29T06:19:39.398816+00:00",
   "center": {
     "destination": "Sài Gòn",
     "display_name": "Thành phố Hồ Chí Minh, Việt Nam",
@@ -14,6 +14,8 @@
   },
   "island_theme": "sunny_street",
   "group_size": 2,
+  "start_mode": "standard",
+  "start_time": "07:30",
   "cafe_style": "both",
   "cuisine_prefs": [
     "noodle_soup",
@@ -98,7 +100,9 @@
           "day": 1,
           "order": 1,
           "start_time": "07:30",
-          "end_time": "08:30",
+          "end_time": "08:45",
+          "leave_prev_at": "07:20",
+          "stay_duration_min": 75,
           "label": "Ăn sáng Phở Michelin",
           "category": "breakfast",
           "time_of_day": "morning",
@@ -145,6 +149,7 @@
           },
           "why_picked": "Khởi động nhẹ nhàng ở Q.3 bằng tô phở nước dùng đậm đà chuẩn danh sách Michelin Bib Gourmand.",
           "insider_tip": "Gọi thêm đĩa giá trụng và chén hành trần cho chuẩn gu Sài Gòn.",
+          "what_next_note": "Xong lúc 08:45: đi thẳng 22 phút (1.68 km) sang Đường Sách Nguyễn Văn Bình & Bưu Điện Thành Phố (tới lúc 09:15 cho chặng dạo đường sách & bưu điện).",
           "recommended_combo": {
             "title": "Gợi ý gọi bữa sáng (2 người)",
             "items": [
@@ -233,8 +238,10 @@
           "slot_id": "sg_d1_s2",
           "day": 1,
           "order": 2,
-          "start_time": "09:00",
-          "end_time": "10:15",
+          "start_time": "09:15",
+          "end_time": "10:30",
+          "leave_prev_at": "08:48",
+          "stay_duration_min": 75,
           "label": "Dạo Đường Sách & Bưu Điện",
           "category": "activity",
           "time_of_day": "morning",
@@ -281,6 +288,7 @@
           },
           "why_picked": "Xuôi từ Pasteur xuống trung tâm Q.1 chỉ 5 phút, buổi sáng đường sách mát rượi và cực nhiều góc cute.",
           "insider_tip": "Ghé quầy bưu thiếp vẽ tay làm kỷ niệm siêu dễ thương.",
+          "what_next_note": "Xong lúc 10:30: đi thẳng 12 phút (0.91 km) sang Okkio Caffe Xuân Thủy / Lê Lợi (tới lúc 10:50 cho chặng cà phê sáng cầu thang xoắn).",
           "recommended_combo": null,
           "backups": [
             {
@@ -359,8 +367,10 @@
           "slot_id": "sg_d1_s3",
           "day": 1,
           "order": 3,
-          "start_time": "10:30",
-          "end_time": "11:45",
+          "start_time": "10:50",
+          "end_time": "12:05",
+          "leave_prev_at": "10:33",
+          "stay_duration_min": 75,
           "label": "Cà phê sáng cầu thang xoắn",
           "category": "coffee",
           "time_of_day": "midday",
@@ -409,6 +419,7 @@
           },
           "why_picked": "Đi thẳng xuống trục Lê Lợi, thưởng thức cà phê trứng béo mịn và check-in góc cầu thang xoắn viral TikTok.",
           "insider_tip": "Chọn bàn sát ban công tầng trên nhìn xuống đại lộ Lê Lợi rất đẹp.",
+          "what_next_note": "Xong lúc 12:05: đi thẳng 6 phút (0.44 km) sang Cơm Tấm Ba Ghiền / Bếp Mẹ Ỉn (tới lúc 12:20 cho chặng ăn trưa bếp mẹ ỉn).",
           "recommended_combo": {
             "title": "Combo chill quán cho 2 người",
             "items": [
@@ -497,8 +508,10 @@
           "slot_id": "sg_d1_s4",
           "day": 1,
           "order": 4,
-          "start_time": "12:00",
-          "end_time": "13:30",
+          "start_time": "12:20",
+          "end_time": "13:35",
+          "leave_prev_at": "12:09",
+          "stay_duration_min": 75,
           "label": "Ăn trưa Bếp Mẹ Ỉn",
           "category": "lunch",
           "time_of_day": "midday",
@@ -547,6 +560,7 @@
           },
           "why_picked": "Đi bộ 4 phút từ Okkio qua con hẻm nhỏ xinh cạnh chợ Bến Thành, cơm Việt chuẩn vị siêu đưa cơm.",
           "insider_tip": "Món bánh xèo giòn và cơm chiên trái thơm là best-seller.",
+          "what_next_note": "Xong lúc 13:35: đi thẳng 11 phút (0.8 km) sang Katinat / Sori Cafe & More (Chung cư Tôn Thất Đạm) (tới lúc 14:15 cho chặng cafe chung cư cũ chill chiều).",
           "recommended_combo": {
             "title": "Combo ăn ngon cho 2 người",
             "items": [
@@ -635,8 +649,10 @@
           "slot_id": "sg_d1_s5",
           "day": 1,
           "order": 5,
-          "start_time": "14:30",
-          "end_time": "16:15",
+          "start_time": "14:15",
+          "end_time": "15:30",
+          "leave_prev_at": "13:59",
+          "stay_duration_min": 75,
           "label": "Cafe chung cư cũ chill chiều",
           "category": "afternoon_cafe",
           "time_of_day": "afternoon",
@@ -685,6 +701,7 @@
           },
           "why_picked": "Tiếp tục đi về phía Đông tới chung cư Tôn Thất Đạm tránh nắng đầu giờ chiều, nạp matcha mát lạnh.",
           "insider_tip": "Nằm sát bờ sông nên 16h30 bước ra Bến Bạch Đằng chỉ mất 4 phút đi bộ.",
+          "what_next_note": "Xong lúc 15:30: có ~60p trống để về phòng nghỉ/thay đồ nhẹ, rồi 16:18 xuất phát (7 phút (0.5 km)) sang Công Viên Bến Bạch Đằng & Waterbus Hoàng Hôn!",
           "recommended_combo": {
             "title": "Combo chill quán cho 2 người",
             "items": [
@@ -773,8 +790,10 @@
           "slot_id": "sg_d1_s6",
           "day": 1,
           "order": 6,
-          "start_time": "16:45",
-          "end_time": "18:15",
+          "start_time": "16:30",
+          "end_time": "17:45",
+          "leave_prev_at": "16:18",
+          "stay_duration_min": 75,
           "label": "Hoàng hôn Waterbus 15k",
           "category": "sunset",
           "time_of_day": "sunset",
@@ -821,6 +840,7 @@
           },
           "why_picked": "Trend 15k cực hot trên TikTok: ngồi tàu buýt sông đón gió mát và ngắm hoàng hôn tím hồng sau Landmark 81.",
           "insider_tip": "Đặt vé Waterbus online từ sáng để chắc suất chuyến 17h00.",
+          "what_next_note": "Xong lúc 17:45: đi thẳng 12 phút (0.87 km) sang Ốc Đào Nguyễn Trãi / Quán Bụi Ngô Văn Năm (tới lúc 18:15 cho chặng ăn tối cơm nhà ấm cúng).",
           "recommended_combo": null,
           "backups": [
             {
@@ -901,11 +921,13 @@
           "slot_id": "sg_d1_s7",
           "day": 1,
           "order": 7,
-          "start_time": "18:45",
-          "end_time": "20:15",
+          "start_time": "18:15",
+          "end_time": "19:30",
+          "leave_prev_at": "17:58",
+          "stay_duration_min": 75,
           "label": "Ăn tối cơm nhà ấm cúng",
           "category": "dinner",
-          "time_of_day": "night",
+          "time_of_day": "sunset",
           "primary": {
             "place_id": "sg_d1",
             "name": "Ốc Đào Nguyễn Trãi / Quán Bụi Ngô Văn Năm",
@@ -952,6 +974,7 @@
           },
           "why_picked": "Từ Bến Bạch Đằng rẽ thẳng vào Ngô Văn Năm, thưởng thức bữa tối cơm Việt tinh tế trong căn nhà gỗ ấm áp.",
           "insider_tip": "Gỏi bưởi tôm thịt và thịt kho trứng ở đây được chấm 4.6★ Google Maps.",
+          "what_next_note": "Xong lúc 19:30: có ~60p trống để về phòng nghỉ/thay đồ nhẹ, rồi 20:23 xuất phát (2 phút (0.18 km)) sang Phố Nhật Lê Thánh Tôn & Izakaya / Kem Matcha!",
           "recommended_combo": {
             "title": "Combo lẩu/nướng chuẩn cho 2 người",
             "items": [
@@ -1043,7 +1066,9 @@
           "day": 1,
           "order": 8,
           "start_time": "20:30",
-          "end_time": "22:00",
+          "end_time": "21:45",
+          "leave_prev_at": "20:23",
+          "stay_duration_min": 75,
           "label": "Dạo Phố Nhật & Kem Matcha",
           "category": "nightlife",
           "time_of_day": "night",
@@ -1093,6 +1118,7 @@
           },
           "why_picked": "Đi bộ 2 phút từ Quán Bụi sang hẻm đèn lồng 15B Lê Thánh Tôn ăn kem matcha hoặc nhâm nhi highball chốt ngày!",
           "insider_tip": "Hẻm đẹp nhất sau 20h30 khi đèn lồng đỏ bật sáng đồng loạt.",
+          "what_next_note": "Kết thúc ngày lúc 21:45: thong thả về phòng nghỉ ngơi nạp pin cho hành trình kế tiếp!",
           "recommended_combo": {
             "title": "Gợi ý gọi món Nhật (2 người)",
             "items": [
@@ -1161,7 +1187,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:15:58.928707+00:00",
+      "timestamp": "2026-12-29T06:19:39.398744+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1170,7 +1196,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:15:58.928709+00:00",
+      "timestamp": "2026-12-29T06:19:39.398746+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1179,7 +1205,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:15:58.928711+00:00",
+      "timestamp": "2026-12-29T06:19:39.398748+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1188,7 +1214,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:15:58.928712+00:00",
+      "timestamp": "2026-12-29T06:19:39.398812+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1197,7 +1223,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:15:58.928713+00:00",
+      "timestamp": "2026-12-29T06:19:39.398814+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

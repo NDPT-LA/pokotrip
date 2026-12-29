@@ -34,38 +34,78 @@ class SlotTemplate:
     end_time: str
     label: str
     time_of_day: TimeOfDay
+    stay_duration_min: int = 75
 
 
 PACE_TEMPLATES: dict[str, list[SlotTemplate]] = {
     "chill": [
-        SlotTemplate("breakfast", ("coffee", "lunch"), "08:00", "09:15", "Ăn sáng thư thả", "morning"),
-        SlotTemplate("coffee", ("afternoon_cafe",), "09:30", "11:00", "Cà phê sáng chill", "morning"),
-        SlotTemplate("lunch", ("breakfast", "dinner"), "12:00", "13:30", "Ăn trưa đặc sản", "midday"),
-        SlotTemplate("afternoon_cafe", ("coffee", "activity"), "15:00", "16:30", "Trà chiều / Sống ảo", "afternoon"),
-        SlotTemplate("sunset", ("activity", "afternoon_cafe"), "17:00", "18:30", "Ngắm hoàng hôn & đi dạo", "sunset"),
-        SlotTemplate("dinner", ("lunch", "nightlife"), "19:00", "21:00", "Ăn tối ấm cúng", "night"),
+        SlotTemplate("breakfast", ("coffee", "lunch"), "08:00", "09:10", "Ăn sáng thư thả", "morning", 65),
+        SlotTemplate("coffee", ("afternoon_cafe",), "09:30", "11:00", "Cà phê sáng chill", "morning", 80),
+        SlotTemplate("lunch", ("breakfast", "dinner"), "12:00", "13:30", "Ăn trưa đặc sản", "midday", 80),
+        SlotTemplate("afternoon_cafe", ("coffee", "activity"), "15:00", "16:30", "Trà chiều / Sống ảo", "afternoon", 80),
+        SlotTemplate("sunset", ("activity", "afternoon_cafe"), "17:00", "18:20", "Ngắm hoàng hôn & đi dạo", "sunset", 75),
+        SlotTemplate("dinner", ("lunch", "nightlife"), "19:00", "20:45", "Ăn tối ấm cúng", "night", 95),
     ],
     "balanced": [
-        SlotTemplate("breakfast", ("coffee", "lunch"), "07:30", "08:45", "Ăn sáng nạp năng lượng", "morning"),
-        SlotTemplate("coffee", ("afternoon_cafe",), "09:00", "10:15", "Cà phê sáng bắt trend", "morning"),
-        SlotTemplate("activity", ("sunset", "afternoon_cafe"), "10:30", "12:00", "Dạo chơi & Check-in", "midday"),
-        SlotTemplate("lunch", ("dinner", "breakfast"), "12:15", "13:45", "Ăn trưa quán ruột", "midday"),
-        SlotTemplate("afternoon_cafe", ("coffee", "activity"), "14:30", "16:00", "Cà phê chiều / Đổi gió", "afternoon"),
-        SlotTemplate("sunset", ("activity", "nightlife"), "16:45", "18:15", "Săn hoàng hôn cực phẩm", "sunset"),
-        SlotTemplate("dinner", ("lunch", "nightlife"), "18:45", "20:30", "Ăn tối no nê", "night"),
-        SlotTemplate("nightlife", ("afternoon_cafe", "dinner"), "21:00", "22:30", "Dạo đêm / Chill nhẹ", "night"),
+        SlotTemplate("breakfast", ("coffee", "lunch"), "07:30", "08:35", "Ăn sáng nạp năng lượng", "morning", 60),
+        SlotTemplate("coffee", ("afternoon_cafe",), "08:50", "10:05", "Cà phê sáng bắt trend", "morning", 70),
+        SlotTemplate("activity", ("sunset", "afternoon_cafe"), "10:20", "11:40", "Dạo chơi & Check-in", "midday", 75),
+        SlotTemplate("lunch", ("dinner", "breakfast"), "12:00", "13:20", "Ăn trưa quán ruột", "midday", 75),
+        SlotTemplate("afternoon_cafe", ("coffee", "activity"), "14:30", "15:50", "Cà phê chiều / Đổi gió", "afternoon", 75),
+        SlotTemplate("sunset", ("activity", "nightlife"), "16:30", "18:00", "Săn hoàng hôn cực phẩm", "sunset", 80),
+        SlotTemplate("dinner", ("lunch", "nightlife"), "18:30", "20:15", "Ăn tối no nê", "night", 95),
+        SlotTemplate("nightlife", ("afternoon_cafe", "dinner"), "20:45", "22:00", "Dạo đêm / Chill nhẹ", "night", 75),
     ],
     "packed": [
-        SlotTemplate("breakfast", ("coffee", "lunch"), "07:00", "08:00", "Ăn sáng sớm", "morning"),
-        SlotTemplate("coffee", ("afternoon_cafe",), "08:15", "09:30", "Cà phê sáng sống ảo", "morning"),
-        SlotTemplate("activity", ("sunset",), "09:45", "11:30", "Tham quan điểm hot", "midday"),
-        SlotTemplate("lunch", ("dinner", "breakfast"), "11:45", "13:15", "Ăn trưa đặc sản", "midday"),
-        SlotTemplate("afternoon_cafe", ("coffee",), "13:45", "15:15", "Cafe / Dessert hot TikTok", "afternoon"),
-        SlotTemplate("sunset", ("activity",), "16:00", "17:45", "Check-in giờ vàng", "sunset"),
-        SlotTemplate("dinner", ("lunch",), "18:30", "20:15", "Bữa tối xịn sò", "night"),
-        SlotTemplate("nightlife", ("dinner", "afternoon_cafe"), "20:45", "22:30", "Chợ đêm / Quán chill tối", "night"),
+        SlotTemplate("breakfast", ("coffee", "lunch"), "07:00", "07:55", "Ăn sáng sớm", "morning", 55),
+        SlotTemplate("coffee", ("afternoon_cafe",), "08:10", "09:20", "Cà phê sáng sống ảo", "morning", 65),
+        SlotTemplate("activity", ("sunset",), "09:35", "11:10", "Tham quan điểm hot", "midday", 90),
+        SlotTemplate("lunch", ("dinner", "breakfast"), "11:30", "12:50", "Ăn trưa đặc sản", "midday", 75),
+        SlotTemplate("afternoon_cafe", ("coffee",), "13:30", "15:00", "Cafe / Dessert hot TikTok", "afternoon", 80),
+        SlotTemplate("sunset", ("activity",), "16:00", "17:45", "Check-in giờ vàng", "sunset", 90),
+        SlotTemplate("dinner", ("lunch",), "18:15", "20:00", "Bữa tối xịn sò", "night", 95),
+        SlotTemplate("nightlife", ("dinner", "afternoon_cafe"), "20:30", "22:15", "Chợ đêm / Quán chill tối", "night", 90),
     ],
 }
+
+
+def build_day_templates(request: TripRequest, day_idx: int) -> list[SlotTemplate]:
+    """Select time-aware daily slots (including 04:30 cloud hunting, 05:00 sunrise, or 09:30 late brunch)."""
+    base = list(PACE_TEMPLATES.get(request.pace, PACE_TEMPLATES["balanced"]))
+    if day_idx == 1 and request.start_mode == "cloud_hunting":
+        return [
+            SlotTemplate("cloud_hunting", ("sunset", "activity"), "04:55", "06:30", "Săn mây sáng sớm", "dawn", 95),
+            SlotTemplate("coffee", ("afternoon_cafe",), "06:45", "07:55", "Cà phê nóng sưởi ấm sau săn mây", "morning", 70),
+            SlotTemplate("breakfast", ("lunch",), "08:10", "09:10", "Ăn sáng ấm bụng", "morning", 60),
+            SlotTemplate("activity", ("afternoon_cafe",), "09:45", "11:15", "Check-in nhẹ / Ghé điểm gần trục", "midday", 80),
+            SlotTemplate("lunch", ("dinner", "breakfast"), "11:45", "13:15", "Ăn trưa đặc sản", "midday", 80),
+            SlotTemplate("afternoon_cafe", ("coffee",), "14:45", "16:10", "Trà chiều chill sau giấc nghỉ trưa", "afternoon", 80),
+            SlotTemplate("sunset", ("activity",), "16:40", "18:05", "Ngắm hoàng hôn giờ vàng", "sunset", 80),
+            SlotTemplate("dinner", ("lunch",), "18:35", "20:15", "Ăn tối ấm nóng", "night", 95),
+            SlotTemplate("nightlife", ("afternoon_cafe",), "20:45", "22:00", "Dạo đêm / Chill nhẹ", "night", 70),
+        ]
+    if day_idx == 1 and request.start_mode == "sunrise":
+        return [
+            SlotTemplate("cloud_hunting", ("sunset", "activity"), "05:15", "06:30", "Đón bình minh sáng sớm", "dawn", 75),
+            SlotTemplate("breakfast", ("lunch",), "06:45", "07:45", "Ăn sáng sớm cực ngon", "morning", 60),
+            SlotTemplate("coffee", ("afternoon_cafe",), "08:05", "09:25", "Cà phê sáng ngắm nắng lên", "morning", 75),
+            SlotTemplate("activity", ("afternoon_cafe",), "09:45", "11:15", "Dạo chơi & Check-in", "midday", 80),
+            SlotTemplate("lunch", ("dinner",), "11:45", "13:15", "Ăn trưa quán ruột", "midday", 80),
+            SlotTemplate("afternoon_cafe", ("coffee",), "14:45", "16:15", "Cà phê chiều / Đổi gió", "afternoon", 80),
+            SlotTemplate("sunset", ("activity",), "16:45", "18:10", "Ngắm hoàng hôn cực phẩm", "sunset", 80),
+            SlotTemplate("dinner", ("lunch",), "18:45", "20:30", "Ăn tối no nê", "night", 95),
+        ]
+    if request.start_mode == "late_chill":
+        return [
+            SlotTemplate("breakfast", ("coffee", "lunch"), "09:30", "10:40", "Brunch / Ăn sáng muộn", "morning", 70),
+            SlotTemplate("coffee", ("afternoon_cafe",), "11:00", "12:20", "Cà phê chill sống ảo", "midday", 75),
+            SlotTemplate("lunch", ("dinner",), "12:45", "14:05", "Ăn trưa ngon lành", "midday", 75),
+            SlotTemplate("afternoon_cafe", ("activity", "coffee"), "14:45", "16:15", "Trà chiều / Check-in", "afternoon", 80),
+            SlotTemplate("sunset", ("activity",), "16:45", "18:15", "Ngắm hoàng hôn", "sunset", 80),
+            SlotTemplate("dinner", ("lunch",), "18:45", "20:30", "Ăn tối chill", "night", 95),
+            SlotTemplate("nightlife", ("afternoon_cafe",), "21:00", "22:30", "Chill tối / Dạo đêm", "night", 80),
+        ]
+    return base
 
 
 def _backup_reason(primary: PlaceCandidate, alt: PlaceCandidate, idx: int) -> str:
@@ -98,6 +138,8 @@ def _make_why_picked(place: PlaceCandidate, tmpl: SlotTemplate) -> str:
 
 
 def _make_insider_tip(place: PlaceCandidate, tmpl: SlotTemplate) -> str:
+    if tmpl.category == "cloud_hunting":
+        return "Xuất phát đúng 04:30 để tới đồi trước lúc mặt trời ló dạng (05:15–05:45 mây dày và đẹp nhất). Mang áo ấm, găng tay và sạc dự phòng!"
     if tmpl.category in {"coffee", "afternoon_cafe"}:
         return "Nên đi sớm hơn giờ cao điểm 15 phút để chọn góc ánh sáng đẹp nhất."
     if tmpl.category == "breakfast":
@@ -126,7 +168,7 @@ class PlannerAgent(BaseCrewAgent):
             f"Đang sắp lịch {request.days} ngày ở {center.destination} (nhịp {request.pace}, ăn chơi đủ bữa + 2 option thay thế mỗi khung giờ)...",
         )
 
-        templates = PACE_TEMPLATES.get(request.pace, PACE_TEMPLATES["balanced"])
+        templates = build_day_templates(request, 1)
         by_id = {p.place_id: p for p in verified_places}
 
         # Try LLM curation first if any provider key is configured
@@ -328,6 +370,7 @@ class PlannerAgent(BaseCrewAgent):
 
         days: list[DayPlan] = []
         for day_idx in range(1, request.days + 1):
+            day_templates = build_day_templates(request, day_idx)
             slots: list[AgendaSlot] = []
             # Pick a corridor start & end anchor so the whole day sweeps smoothly in one direction
             day_start, day_end = self._pick_day_corridor(
@@ -335,9 +378,9 @@ class PlannerAgent(BaseCrewAgent):
             )
             anchor: PlaceCandidate | None = None
             prev_anchor: PlaceCandidate | None = None
-            total_slots = max(len(templates) - 1, 1)
+            total_slots = max(len(day_templates) - 1, 1)
 
-            for order_idx, tmpl in enumerate(templates):
+            for order_idx, tmpl in enumerate(day_templates):
                 progress = order_idx / total_slots  # 0.0 (start of corridor) -> 1.0 (end of corridor)
                 target_lat = day_start[0] + (day_end[0] - day_start[0]) * progress
                 target_lon = day_start[1] + (day_end[1] - day_start[1]) * progress
@@ -372,6 +415,7 @@ class PlannerAgent(BaseCrewAgent):
                         order=order_idx + 1,
                         start_time=tmpl.start_time,
                         end_time=tmpl.end_time,
+                        stay_duration_min=tmpl.stay_duration_min,
                         label=tmpl.label,
                         category=tmpl.category,
                         time_of_day=tmpl.time_of_day,

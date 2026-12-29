@@ -111,7 +111,13 @@ class TripOrchestrator:
 
         llm = LLMProviderChain(self.settings)
         days = await planner.run(request, center, verified, llm)
-        days = await navigator.run(days, request.transport, self.settings, use_live_osrm=use_live_network)
+        days = await navigator.run(
+            days,
+            request.transport,
+            self.settings,
+            use_live_osrm=use_live_network,
+            day1_start_time=request.start_time,
+        )
 
         practical_guide = build_practical_guide(request, center, days, osm_stays=osm_stays)
         theme = _pick_island_theme(request.destination, center)
@@ -123,6 +129,8 @@ class TripOrchestrator:
             center=center,
             island_theme=theme,
             group_size=request.group_size,
+            start_mode=request.start_mode,
+            start_time=request.start_time,
             cafe_style=request.cafe_style,
             cuisine_prefs=request.cuisine_prefs,
             stay_style=request.stay_style,
