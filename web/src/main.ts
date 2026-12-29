@@ -74,7 +74,7 @@ let islandScene: CozyIslandScene | null = null;
 function mountShell(): void {
   const root = document.getElementById("app")!;
   root.innerHTML = `
-    <div class="layout">
+    <div id="layout-root" class="layout mobile-split">
       <aside class="nook-panel">
         <header class="nook-header">
           <div class="brand-row">
@@ -132,6 +132,13 @@ function mountShell(): void {
           <div id="sac-footer" class="sac-footer"></div>
         </div>
       </section>
+
+      <!-- Mobile-only bottom view switcher (visible <= 740px) -->
+      <nav class="mobile-view-bar" aria-label="Chuyển chế độ xem trên điện thoại">
+        <button type="button" class="mobile-view-btn" data-mobile-view="mobile-agenda">📋 Lịch trình</button>
+        <button type="button" class="mobile-view-btn active" data-mobile-view="mobile-split">🌗 Chia đôi</button>
+        <button type="button" class="mobile-view-btn" data-mobile-view="mobile-map">🗺️ Toàn bản đồ</button>
+      </nav>
     </div>
 
     <!-- Modal: Create New Trip with 5 Agents -->
@@ -385,6 +392,21 @@ function bindGlobalControls(): void {
 
   document.getElementById("btn-prev-stop")!.addEventListener("click", () => stepSlot(-1));
   document.getElementById("btn-next-stop")!.addEventListener("click", () => stepSlot(1));
+
+  // Mobile bottom view switcher (Agenda full / Split / Map full)
+  const layoutRoot = document.getElementById("layout-root")!;
+  document.querySelectorAll<HTMLButtonElement>(".mobile-view-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const view = btn.dataset.mobileView ?? "mobile-split";
+      layoutRoot.classList.remove("mobile-agenda", "mobile-split", "mobile-map");
+      layoutRoot.classList.add(view);
+      document.querySelectorAll(".mobile-view-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      if (view !== "mobile-agenda") {
+        realMap.invalidateSize();
+      }
+      audio.playPop(600);
+    });
+  });
 
   // Collapsible Stop Action Card (starts compact on narrower/shorter panes so map stays 90% open!)
   const sacEl = document.getElementById("stop-action-card")!;

@@ -1424,12 +1424,12 @@ body,
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(54, 42, 31, 0.45);
+  background: rgba(54, 42, 31, 0.48);
   backdrop-filter: blur(5px);
   display: none;
   place-items: center;
-  z-index: 50;
-  padding: 16px;
+  z-index: 2000;
+  padding: 14px;
 }
 
 .modal-backdrop.open {
@@ -1640,28 +1640,171 @@ body,
   margin-bottom: 12px;
 }
 
+/* Mobile-only bottom view bar (hidden on desktop/tablet > 740px) */
+.mobile-view-bar {
+  display: none;
+}
+
 /* ==================== RESPONSIVE ==================== */
 @media (max-width: 1180px) {
   .layout {
-    grid-template-columns: 365px 1fr;
+    grid-template-columns: 360px 1fr;
   }
 }
 
 @media (max-width: 740px) {
+  html,
+  body,
+  #app {
+    height: 100dvh;
+  }
+
   .layout {
     grid-template-columns: 1fr;
-    grid-template-rows: 50vh 50vh;
+    grid-template-rows: 44% 1fr 52px;
+    height: 100dvh;
   }
+
+  .layout.mobile-map {
+    grid-template-rows: 1fr 0px 52px;
+  }
+  .layout.mobile-map .nook-panel {
+    display: none;
+  }
+
+  .layout.mobile-agenda {
+    grid-template-rows: 0px 1fr 52px;
+  }
+  .layout.mobile-agenda .stage-wrapper {
+    display: none;
+  }
+
+  .stage-wrapper {
+    order: 1;
+  }
+
   .nook-panel {
     order: 2;
     border-right: none;
     border-top: 3px solid var(--border-soft);
+    box-shadow: 0 -4px 18px rgba(110, 82, 61, 0.1);
   }
-  .stage-wrapper {
-    order: 1;
+
+  .nook-header {
+    padding: 10px 12px 8px;
+  }
+  .brand-badge {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+  .brand-title h1 {
+    font-size: 18px;
+  }
+  .brand-title small {
+    display: none;
+  }
+  .trip-switcher {
+    margin-top: 8px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+  .day-controls {
+    padding: 8px 12px;
+    gap: 6px;
+  }
+  .day-meta-banner {
+    padding: 7px 9px;
+    font-size: 11.5px;
+  }
+  .day-meta-banner > span {
+    display: none;
+  }
+  .timeline-scroll {
+    padding: 10px 12px 18px;
+  }
+
+  /* Compact map HUD & card on phone screens */
+  .stage-hud-top {
+    top: 8px;
+    right: 8px;
+    left: 52px;
+    gap: 4px;
+  }
+  .hud-pill {
+    font-size: 11px;
+    padding: 5px 8px;
+  }
+  .mode-switch-btn {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+  .map-host .leaflet-control-zoom {
+    margin-top: 8px !important;
+    margin-left: 8px !important;
   }
   .stop-action-card {
     bottom: 8px;
-    width: calc(100% - 18px);
+    width: calc(100% - 16px);
+    padding: 7px 10px;
+    border-radius: 16px;
+  }
+  .sac-title-col h3 {
+    font-size: 13.5px;
+  }
+  .sac-step-btn {
+    font-size: 11.5px;
+    padding: 4px 8px;
+  }
+  .sac-btn-link {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
+  /* Native-style mobile bottom bar */
+  .mobile-view-bar {
+    order: 3;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    padding: 6px 10px;
+    background: #fffdf6;
+    border-top: 2px solid var(--border-soft);
+    z-index: 800;
+  }
+  .mobile-view-btn {
+    border: 2px solid transparent;
+    background: #f6efe0;
+    color: var(--wood);
+    font-family: var(--font-display);
+    font-size: 12.5px;
+    border-radius: 12px;
+    cursor: pointer;
+    padding: 6px 4px;
+  }
+  .mobile-view-btn.active {
+    background: var(--leaf-green);
+    border-color: var(--leaf-deep);
+    color: #fff;
+    box-shadow: 0 2px 0 var(--leaf-deep);
+  }
+}
+
+@media (max-width: 560px) {
+  .modal-card {
+    padding: 14px 14px;
+    border-radius: 22px;
+    max-height: 94dvh;
+  }
+  .modal-head h2 {
+    font-size: 17px;
+  }
+  .form-row-3 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .form-row-3 > .form-group:last-child {
+    grid-column: 1 / -1;
   }
 }
