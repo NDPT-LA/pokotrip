@@ -1,0 +1,2074 @@
+{
+  "trip_id": "da-lat-cozy-2d",
+  "title": "Đà Lạt 2 Ngày: Săn Quán Hot & Tuyến Thẳng Không Vòng Ngược",
+  "subtitle": "Từ Túi Mơ To xuôi Ga cổ, Hồ Xuân Hương tới Đồi Thông & Lẩu Gà Lá É — có sẵn option trú mưa!",
+  "destination": "Đà Lạt",
+  "created_at": "2026-12-29T02:26:32.478765+00:00",
+  "center": {
+    "destination": "Đà Lạt",
+    "display_name": "Đà Lạt, Lâm Đồng, Việt Nam",
+    "lat": 11.9404,
+    "lon": 108.4583,
+    "country_code": "vn",
+    "bbox": []
+  },
+  "island_theme": "highland_pine",
+  "vibes": [
+    "hot_tiktok",
+    "cozy_cafe",
+    "local_food",
+    "sunset"
+  ],
+  "budget": "moderate",
+  "transport": "scooter",
+  "days": [
+    {
+      "day": 1,
+      "title": "Ngày 1: Từ đồi cúc Túi Mơ To xuôi về Hồ Xuân Hương & Đồi Thông",
+      "theme_summary": "Chạy một mạch tuyến Bắc → Nam không quay đầu: cà phê sáng đồi cao, ăn sáng & check-in Ga cổ, trưa trung tâm, hoàng hôn đồi thông và lẩu gà lá é.",
+      "total_distance_km": 14.55,
+      "linearity_score": 76,
+      "route_flow_summary": "Tuyến chéo Bắc → Nam, Đông → Tây · 76% tuyến tính · Gọn theo cụm khu vực",
+      "estimated_budget": "550k – 820k / người",
+      "slots": [
+        {
+          "slot_id": "dl_d1_s1",
+          "day": 1,
+          "order": 1,
+          "start_time": "07:30",
+          "end_time": "08:45",
+          "label": "Cà phê sớm săn nắng",
+          "category": "coffee",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "dl_c1",
+            "name": "Tiệm Cà Phê Túi Mơ To",
+            "category": "coffee",
+            "lat": 11.9585,
+            "lon": 108.4728,
+            "address": "Hẻm 31 Sào Nam, P.11, Đà Lạt",
+            "rating": 4.6,
+            "review_count": 6820,
+            "price_level": "$$",
+            "estimated_cost_vnd": "65k–95k",
+            "opening_hours": "",
+            "signature_items": [
+              "Cà phê kem muối",
+              "Trà hoa cúc mật ong"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "Vườn cúc họa mi",
+              "View đồi"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.96,
+            "social_reason": "Biểu tượng sống ảo Đà Lạt, góc nhà kính và vườn cúc ngập tràn TikTok",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Tiệm Cà Phê Túi Mơ To — Biểu tượng sống ảo Đà Lạt, góc nhà kính và vườn cúc ngập tràn TikTok",
+                "snippet": "Must-try: Cà phê kem muối, Trà hoa cúc mật ong",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.958500,108.472800",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "Vườn cúc họa mi",
+                  "View đồi"
+                ],
+                "viral_score": 0.96
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.958500,108.472800",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Đi sớm lúc nắng mới lên vừa vắng người chụp ảnh vườn cúc họa mi, vừa bắt đầu ở điểm cao nhất phía Đông Bắc để cả ngày xuôi một mạch về trung tâm.",
+          "insider_tip": "Tới trước 8h15 để chọn bàn gỗ ngoài trời nhìn thẳng ra thung lũng.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_c2",
+                "name": "La Viet Coffee Nguyên Công Trứ",
+                "category": "coffee",
+                "lat": 11.9532,
+                "lon": 108.4426,
+                "address": "200 Nguyễn Công Trứ, P.8, Đà Lạt",
+                "rating": 4.6,
+                "review_count": 3910,
+                "price_level": "$$",
+                "estimated_cost_vnd": "60k–95k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Cold Brew Cầu Đất",
+                  "Pour Over Arabica"
+                ],
+                "vibe_tags": [
+                  "Specialty coffee",
+                  "Top Google Maps",
+                  "Trong nhà rộng"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.89,
+                "social_reason": "Xưởng rang cà phê specialty 4.6★ siêu chill, phương án trú mưa lý tưởng",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review La Viet Coffee Nguyên Công Trứ — Xưởng rang cà phê specialty 4.6★ siêu chill, phương án trú mưa lý tưởng",
+                    "snippet": "Must-try: Cold Brew Cầu Đất, Pour Over Arabica",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.953200,108.442600",
+                    "buzz_tags": [
+                      "Specialty coffee",
+                      "Top Google Maps",
+                      "Trong nhà rộng"
+                    ],
+                    "viral_score": 0.89
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.953200,108.442600",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Trời mưa hoặc muốn uống cà phê specialty trong nhà siêu rộng",
+              "distance_from_primary_km": 3.34,
+              "extra_minutes": 11
+            },
+            {
+              "place": {
+                "place_id": "dl_c3",
+                "name": "Still Cafe Nguyễn Trãi",
+                "category": "afternoon_cafe",
+                "lat": 11.9438,
+                "lon": 108.4552,
+                "address": "59 Nguyễn Trãi, P.9, Đà Lạt",
+                "rating": 4.5,
+                "review_count": 2890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "55k–85k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Matcha Latte",
+                  "Bánh mì Totoro"
+                ],
+                "vibe_tags": [
+                  "Vibe Ghibli/Pokopia",
+                  "Hot TikTok",
+                  "Cute"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.92,
+                "social_reason": "Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Still Cafe Nguyễn Trãi — Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                    "snippet": "Must-try: Matcha Latte, Bánh mì Totoro",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                    "buzz_tags": [
+                      "Vibe Ghibli/Pokopia",
+                      "Hot TikTok",
+                      "Cute"
+                    ],
+                    "viral_score": 0.92
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Gần trung tâm hơn, vibe Ghibli/Pokopia cực dễ thương",
+              "distance_from_primary_km": 2.52,
+              "extra_minutes": 8
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_c1",
+            "to_place_id": "dl_b1",
+            "from_name": "Tiệm Cà Phê Túi Mơ To",
+            "to_name": "Bánh Căn Lệ Yersin",
+            "distance_km": 2.8,
+            "duration_min": 8,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 8 phút (2.8 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.958500%2C108.472800&destination=11.946200%2C108.456500&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9585,
+                108.4728
+              ],
+              [
+                11.9462,
+                108.4565
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.72,
+          "island_z": -0.72
+        },
+        {
+          "slot_id": "dl_d1_s2",
+          "day": 1,
+          "order": 2,
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "label": "Ăn sáng ấm bụng",
+          "category": "breakfast",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "dl_b1",
+            "name": "Bánh Căn Lệ Yersin",
+            "category": "breakfast",
+            "lat": 11.9462,
+            "lon": 108.4565,
+            "address": "27/44 Yersin, P.10, Đà Lạt",
+            "rating": 4.5,
+            "review_count": 1980,
+            "price_level": "$",
+            "estimated_cost_vnd": "45k–70k",
+            "opening_hours": "",
+            "signature_items": [
+              "Bánh căn trứng lòng đào",
+              "Xíu mại chấm mắm nêm"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "Quán local",
+              "Ăn sáng ấm bụng"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.91,
+            "social_reason": "Clip đổ bánh căn nóng hổi giữa sáng sương mù trăm nghìn tim trên TikTok",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Bánh Căn Lệ Yersin — Clip đổ bánh căn nóng hổi giữa sáng sương mù trăm nghìn tim trên TikTok",
+                "snippet": "Must-try: Bánh căn trứng lòng đào, Xíu mại chấm mắm nêm",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.946200,108.456500",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "Quán local",
+                  "Ăn sáng ấm bụng"
+                ],
+                "viral_score": 0.91
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.946200,108.456500",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Xuôi từ Sào Nam về đường Yersin đúng một trục thẳng, ghé làm ngay mẹt bánh căn trứng lòng đào chấm xíu mại nóng hổi.",
+          "insider_tip": "Gọi thêm ly sữa đậu nành nóng uống cùng bánh căn cực hợp tiết trời se lạnh.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_b3",
+                "name": "Phở Bằng Nguyễn Văn Trỗi",
+                "category": "breakfast",
+                "lat": 11.9445,
+                "lon": 108.4384,
+                "address": "18 Nguyễn Văn Trỗi, P.1, Đà Lạt",
+                "rating": 4.5,
+                "review_count": 1120,
+                "price_level": "$",
+                "estimated_cost_vnd": "55k–75k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Phở tái nạm nước thanh",
+                  "Quẩy giòn"
+                ],
+                "vibe_tags": [
+                  "Trú mưa ấm áp",
+                  "Ít phải chờ"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.72,
+                "social_reason": "Quán phở gia truyền nước dùng ngọt thanh, dự phòng hoàn hảo khi trời mưa",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Phở Bằng Nguyễn Văn Trỗi — Quán phở gia truyền nước dùng ngọt thanh, dự phòng hoàn hảo khi trời mưa",
+                    "snippet": "Must-try: Phở tái nạm nước thanh, Quẩy giòn",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.944500,108.438400",
+                    "buzz_tags": [
+                      "Trú mưa ấm áp",
+                      "Ít phải chờ"
+                    ],
+                    "viral_score": 0.72
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.944500,108.438400",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Quán phở gia truyền nếu bạn thích ăn món nước nóng hổi",
+              "distance_from_primary_km": 1.98,
+              "extra_minutes": 6
+            },
+            {
+              "place": {
+                "place_id": "dl_b2",
+                "name": "Bánh Mì Xíu Mại Hoàng Diệu",
+                "category": "breakfast",
+                "lat": 11.9398,
+                "lon": 108.4319,
+                "address": "26 Hoàng Diệu, P.5, Đà Lạt",
+                "rating": 4.6,
+                "review_count": 2450,
+                "price_level": "$",
+                "estimated_cost_vnd": "35k–55k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Chén xíu mại da heo",
+                  "Sữa đậu nành nóng"
+                ],
+                "vibe_tags": [
+                  "Top Google Maps",
+                  "Huyền thoại sáng sớm"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.88,
+                "social_reason": "Top đầu quán ăn sáng 4.6★ Google Maps, cực gần trục đường trung tâm",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Bánh Mì Xíu Mại Hoàng Diệu — Top đầu quán ăn sáng 4.6★ Google Maps, cực gần trục đường trung tâm",
+                    "snippet": "Must-try: Chén xíu mại da heo, Sữa đậu nành nóng",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.939800,108.431900",
+                    "buzz_tags": [
+                      "Top Google Maps",
+                      "Huyền thoại sáng sớm"
+                    ],
+                    "viral_score": 0.88
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.939800,108.431900",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Bánh mì xíu mại 4.6★ nổi tiếng nếu muốn đổi vị",
+              "distance_from_primary_km": 2.77,
+              "extra_minutes": 9
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_b1",
+            "to_place_id": "dl_a1",
+            "from_name": "Bánh Căn Lệ Yersin",
+            "to_name": "Ga Đà Lạt (Nhà ga cổ)",
+            "distance_km": 0.66,
+            "duration_min": 9,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 9 phút (0.7 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.946200%2C108.456500&destination=11.941900%2C108.454500&travelmode=walking",
+            "polyline": [
+              [
+                11.9462,
+                108.4565
+              ],
+              [
+                11.9419,
+                108.4545
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.2085,
+          "island_z": -0.3451
+        },
+        {
+          "slot_id": "dl_d1_s3",
+          "day": 1,
+          "order": 3,
+          "start_time": "10:15",
+          "end_time": "11:45",
+          "label": "Check-in Ga cổ & Phố gỗ",
+          "category": "activity",
+          "time_of_day": "midday",
+          "primary": {
+            "place_id": "dl_a1",
+            "name": "Ga Đà Lạt (Nhà ga cổ)",
+            "category": "activity",
+            "lat": 11.9419,
+            "lon": 108.4545,
+            "address": "Quang Trung, P.10, Đà Lạt",
+            "rating": 4.5,
+            "review_count": 9120,
+            "price_level": "$",
+            "estimated_cost_vnd": "50k",
+            "opening_hours": "",
+            "signature_items": [
+              "Toa tàu gỗ cổ",
+              "Chụp ảnh kiến trúc Pháp"
+            ],
+            "vibe_tags": [
+              "Check-in biểu tượng",
+              "Ngay cạnh Still Cafe"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.86,
+            "social_reason": "Ngay sát trục Nguyễn Trãi - Yersin, đi bộ sang Still Cafe chỉ 3 phút",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Ga Đà Lạt (Nhà ga cổ) — Ngay sát trục Nguyễn Trãi - Yersin, đi bộ sang Still Cafe chỉ 3 phút",
+                "snippet": "Must-try: Toa tàu gỗ cổ, Chụp ảnh kiến trúc Pháp",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.941900,108.454500",
+                "buzz_tags": [
+                  "Check-in biểu tượng",
+                  "Ngay cạnh Still Cafe"
+                ],
+                "viral_score": 0.86
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.941900,108.454500",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Cách Bánh Căn Lệ chỉ vài trăm mét! Chụp ảnh toa tàu gỗ cổ rồi sang luôn Still Cafe kế bên không tốn xăng.",
+          "insider_tip": "Ánh nắng tầm 10h30 chiếu xiên vào mái ngói nhà ga lên hình cực trong.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_c3",
+                "name": "Still Cafe Nguyễn Trãi",
+                "category": "afternoon_cafe",
+                "lat": 11.9438,
+                "lon": 108.4552,
+                "address": "59 Nguyễn Trãi, P.9, Đà Lạt",
+                "rating": 4.5,
+                "review_count": 2890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "55k–85k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Matcha Latte",
+                  "Bánh mì Totoro"
+                ],
+                "vibe_tags": [
+                  "Vibe Ghibli/Pokopia",
+                  "Hot TikTok",
+                  "Cute"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.92,
+                "social_reason": "Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Still Cafe Nguyễn Trãi — Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                    "snippet": "Must-try: Matcha Latte, Bánh mì Totoro",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                    "buzz_tags": [
+                      "Vibe Ghibli/Pokopia",
+                      "Hot TikTok",
+                      "Cute"
+                    ],
+                    "viral_score": 0.92
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Ghé luôn Still Cafe ngay kế bên trú nắng/mưa cực cute",
+              "distance_from_primary_km": 0.22,
+              "extra_minutes": 2
+            },
+            {
+              "place": {
+                "place_id": "dl_a2",
+                "name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
+                "category": "activity",
+                "lat": 11.9408,
+                "lon": 108.4452,
+                "address": "Trần Quốc Toản, P.1, Đà Lạt",
+                "rating": 4.6,
+                "review_count": 14200,
+                "price_level": "$",
+                "estimated_cost_vnd": "0đ",
+                "opening_hours": "",
+                "signature_items": [
+                  "Dạo bờ hồ",
+                  "Check-in nụ hoa Atiso"
+                ],
+                "vibe_tags": [
+                  "Không gian xanh",
+                  "Tuyến đường thẳng"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.82,
+                "social_reason": "Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Hồ Xuân Hương & Quảng Trường Lâm Viên — Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
+                    "snippet": "Must-try: Dạo bờ hồ, Check-in nụ hoa Atiso",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
+                    "buzz_tags": [
+                      "Không gian xanh",
+                      "Tuyến đường thẳng"
+                    ],
+                    "viral_score": 0.82
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
+                "website": "",
+                "indoor": false
+              },
+              "reason": "Chạy thẳng ra bờ Hồ Xuân Hương hóng gió nếu muốn không gian mở",
+              "distance_from_primary_km": 1.02,
+              "extra_minutes": 3
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_a1",
+            "to_place_id": "dl_l1",
+            "from_name": "Ga Đà Lạt (Nhà ga cổ)",
+            "to_name": "Nem Nướng Bà Hùng Phan Đình Phùng",
+            "distance_km": 2.45,
+            "duration_min": 7,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 7 phút (2.5 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.941900%2C108.454500&destination=11.945000%2C108.436800&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9419,
+                108.4545
+              ],
+              [
+                11.945,
+                108.4368
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.0406,
+          "island_z": 0.0908
+        },
+        {
+          "slot_id": "dl_d1_s4",
+          "day": 1,
+          "order": 4,
+          "start_time": "12:15",
+          "end_time": "13:30",
+          "label": "Ăn trưa đặc sản",
+          "category": "lunch",
+          "time_of_day": "midday",
+          "primary": {
+            "place_id": "dl_l1",
+            "name": "Nem Nướng Bà Hùng Phan Đình Phùng",
+            "category": "lunch",
+            "lat": 11.945,
+            "lon": 108.4368,
+            "address": "328 Phan Đình Phùng, P.2, Đà Lạt",
+            "rating": 4.4,
+            "review_count": 4120,
+            "price_level": "$$",
+            "estimated_cost_vnd": "75k–110k",
+            "opening_hours": "",
+            "signature_items": [
+              "Nem nướng cuốn bánh tráng",
+              "Nước chấm tương đậu nóng"
+            ],
+            "vibe_tags": [
+              "Đặc sản phải thử",
+              "Top Google Maps"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.87,
+            "social_reason": "Nem nướng giòn thơm, nước chấm sánh mịn được review dày đặc",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Nem Nướng Bà Hùng Phan Đình Phùng — Nem nướng giòn thơm, nước chấm sánh mịn được review dày đặc",
+                "snippet": "Must-try: Nem nướng cuốn bánh tráng, Nước chấm tương đậu nóng",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.945000,108.436800",
+                "buzz_tags": [
+                  "Đặc sản phải thử",
+                  "Top Google Maps"
+                ],
+                "viral_score": 0.87
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.945000,108.436800",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Nằm gọn trong khu trung tâm, nem nướng giòn thơm cuốn bánh tráng rau tươi chấm tương đậu nóng ai đi Đà Lạt cũng mê.",
+          "insider_tip": "Gọi phần vừa đủ ăn để chiều còn bụng uống trà và ăn bánh.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_l2",
+                "name": "Bánh Ướt Lòng Gà Long",
+                "category": "lunch",
+                "lat": 11.9434,
+                "lon": 108.4391,
+                "address": "Hẻm 202 Phan Đình Phùng, Đà Lạt",
+                "rating": 4.4,
+                "review_count": 3180,
+                "price_level": "$",
+                "estimated_cost_vnd": "55k–80k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Bánh ướt lòng gà trứng non",
+                  "Gỏi gà xé phay"
+                ],
+                "vibe_tags": [
+                  "Hot TikTok",
+                  "Ngon bổ rẻ"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.85,
+                "social_reason": "Món ăn trưa quốc dân ở Đà Lạt, giá mềm và ra món cực nhanh",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Bánh Ướt Lòng Gà Long — Món ăn trưa quốc dân ở Đà Lạt, giá mềm và ra món cực nhanh",
+                    "snippet": "Must-try: Bánh ướt lòng gà trứng non, Gỏi gà xé phay",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.943400,108.439100",
+                    "buzz_tags": [
+                      "Hot TikTok",
+                      "Ngon bổ rẻ"
+                    ],
+                    "viral_score": 0.85
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943400,108.439100",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Bánh ướt lòng gà trứng non ngay hẻm Phan Đình Phùng, rẻ & ra món nhanh",
+              "distance_from_primary_km": 0.31,
+              "extra_minutes": 2
+            },
+            {
+              "place": {
+                "place_id": "dl_b3",
+                "name": "Phở Bằng Nguyễn Văn Trỗi",
+                "category": "breakfast",
+                "lat": 11.9445,
+                "lon": 108.4384,
+                "address": "18 Nguyễn Văn Trỗi, P.1, Đà Lạt",
+                "rating": 4.5,
+                "review_count": 1120,
+                "price_level": "$",
+                "estimated_cost_vnd": "55k–75k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Phở tái nạm nước thanh",
+                  "Quẩy giòn"
+                ],
+                "vibe_tags": [
+                  "Trú mưa ấm áp",
+                  "Ít phải chờ"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.72,
+                "social_reason": "Quán phở gia truyền nước dùng ngọt thanh, dự phòng hoàn hảo khi trời mưa",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Phở Bằng Nguyễn Văn Trỗi — Quán phở gia truyền nước dùng ngọt thanh, dự phòng hoàn hảo khi trời mưa",
+                    "snippet": "Must-try: Phở tái nạm nước thanh, Quẩy giòn",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.944500,108.438400",
+                    "buzz_tags": [
+                      "Trú mưa ấm áp",
+                      "Ít phải chờ"
+                    ],
+                    "viral_score": 0.72
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.944500,108.438400",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Đổi sang món phở nóng nhẹ bụng nếu không thích đồ nướng",
+              "distance_from_primary_km": 0.18,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_l1",
+            "to_place_id": "dl_ac1",
+            "from_name": "Nem Nướng Bà Hùng Phan Đình Phùng",
+            "to_name": "Tiệm Cà Phê Bình Minh Ơi",
+            "distance_km": 3.52,
+            "duration_min": 10,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 10 phút (3.5 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.945000%2C108.436800&destination=11.930600%2C108.458100&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.945,
+                108.4368
+              ],
+              [
+                11.9306,
+                108.4581
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.589,
+          "island_z": -0.292
+        },
+        {
+          "slot_id": "dl_d1_s5",
+          "day": 1,
+          "order": 5,
+          "start_time": "14:45",
+          "end_time": "16:15",
+          "label": "Trà chiều thung lũng",
+          "category": "afternoon_cafe",
+          "time_of_day": "afternoon",
+          "primary": {
+            "place_id": "dl_ac1",
+            "name": "Tiệm Cà Phê Bình Minh Ơi",
+            "category": "afternoon_cafe",
+            "lat": 11.9306,
+            "lon": 108.4581,
+            "address": "89 Hoàng Hoa Thám, P.10, Đà Lạt",
+            "rating": 4.7,
+            "review_count": 2640,
+            "price_level": "$$",
+            "estimated_cost_vnd": "65k–95k",
+            "opening_hours": "",
+            "signature_items": [
+              "Trà đào cam sả",
+              "Bánh sừng bò nóng"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "View thung lũng",
+              "Acoustic"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.94,
+            "social_reason": "Quán cà phê gỗ giữa thung lũng đang rất hot trên TikTok, buổi chiều nắng cực đẹp",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Tiệm Cà Phê Bình Minh Ơi — Quán cà phê gỗ giữa thung lũng đang rất hot trên TikTok, buổi chiều nắng cực đẹp",
+                "snippet": "Must-try: Trà đào cam sả, Bánh sừng bò nóng",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.930600,108.458100",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "View thung lũng",
+                  "Acoustic"
+                ],
+                "viral_score": 0.94
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.930600,108.458100",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Bắt đầu xuôi xuống trục Hoàng Hoa Thám – phía Nam thành phố, ngồi thưởng trà ngắm nắng chiều đổ xuống thung lũng siêu chill.",
+          "insider_tip": "Ngồi khu hiên gỗ tầng dưới đón nắng vàng xiên rất đẹp.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_c3",
+                "name": "Still Cafe Nguyễn Trãi",
+                "category": "afternoon_cafe",
+                "lat": 11.9438,
+                "lon": 108.4552,
+                "address": "59 Nguyễn Trãi, P.9, Đà Lạt",
+                "rating": 4.5,
+                "review_count": 2890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "55k–85k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Matcha Latte",
+                  "Bánh mì Totoro"
+                ],
+                "vibe_tags": [
+                  "Vibe Ghibli/Pokopia",
+                  "Hot TikTok",
+                  "Cute"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.92,
+                "social_reason": "Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Still Cafe Nguyễn Trãi — Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                    "snippet": "Must-try: Matcha Latte, Bánh mì Totoro",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                    "buzz_tags": [
+                      "Vibe Ghibli/Pokopia",
+                      "Hot TikTok",
+                      "Cute"
+                    ],
+                    "viral_score": 0.92
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Quay về Still Cafe nếu trời đổ mưa lớn",
+              "distance_from_primary_km": 1.5,
+              "extra_minutes": 5
+            },
+            {
+              "place": {
+                "place_id": "dl_c2",
+                "name": "La Viet Coffee Nguyên Công Trứ",
+                "category": "coffee",
+                "lat": 11.9532,
+                "lon": 108.4426,
+                "address": "200 Nguyễn Công Trứ, P.8, Đà Lạt",
+                "rating": 4.6,
+                "review_count": 3910,
+                "price_level": "$$",
+                "estimated_cost_vnd": "60k–95k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Cold Brew Cầu Đất",
+                  "Pour Over Arabica"
+                ],
+                "vibe_tags": [
+                  "Specialty coffee",
+                  "Top Google Maps",
+                  "Trong nhà rộng"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.89,
+                "social_reason": "Xưởng rang cà phê specialty 4.6★ siêu chill, phương án trú mưa lý tưởng",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review La Viet Coffee Nguyên Công Trứ — Xưởng rang cà phê specialty 4.6★ siêu chill, phương án trú mưa lý tưởng",
+                    "snippet": "Must-try: Cold Brew Cầu Đất, Pour Over Arabica",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.953200,108.442600",
+                    "buzz_tags": [
+                      "Specialty coffee",
+                      "Top Google Maps",
+                      "Trong nhà rộng"
+                    ],
+                    "viral_score": 0.89
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.953200,108.442600",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "La Viet Coffee nếu bạn cần không gian yên tĩnh làm việc nhẹ",
+              "distance_from_primary_km": 3.03,
+              "extra_minutes": 10
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_ac1",
+            "to_place_id": "dl_s1",
+            "from_name": "Tiệm Cà Phê Bình Minh Ơi",
+            "to_name": "Đồi Robin / Tiệm Cafe Hoàng Hôn Chiều",
+            "distance_km": 2.03,
+            "duration_min": 6,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 6 phút (2.0 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.930600%2C108.458100&destination=11.922800%2C108.445500&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9306,
+                108.4581
+              ],
+              [
+                11.9228,
+                108.4455
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.2024,
+          "island_z": 0.4054
+        },
+        {
+          "slot_id": "dl_d1_s6",
+          "day": 1,
+          "order": 6,
+          "start_time": "16:45",
+          "end_time": "18:10",
+          "label": "Săn hoàng hôn rừng thông",
+          "category": "sunset",
+          "time_of_day": "sunset",
+          "primary": {
+            "place_id": "dl_s1",
+            "name": "Đồi Robin / Tiệm Cafe Hoàng Hôn Chiều",
+            "category": "sunset",
+            "lat": 11.9228,
+            "lon": 108.4455,
+            "address": "Đống Đa, P.3, Đà Lạt",
+            "rating": 4.6,
+            "review_count": 3500,
+            "price_level": "$$",
+            "estimated_cost_vnd": "60k–90k",
+            "opening_hours": "",
+            "signature_items": [
+              "Ngắm hoàng hôn rừng thông",
+              "Trà gừng ấm"
+            ],
+            "vibe_tags": [
+              "Săn hoàng hôn",
+              "View 360°",
+              "Hot TikTok"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.93,
+            "social_reason": "Điểm bắt trọn hoàng hôn đỏ rực trên đồi thông, nằm cuối trục phía Nam",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Đồi Robin / Tiệm Cafe Hoàng Hôn Chiều — Điểm bắt trọn hoàng hôn đỏ rực trên đồi thông, nằm cuối trục phía Nam",
+                "snippet": "Must-try: Ngắm hoàng hôn rừng thông, Trà gừng ấm",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.922800,108.445500",
+                "buzz_tags": [
+                  "Săn hoàng hôn",
+                  "View 360°",
+                  "Hot TikTok"
+                ],
+                "viral_score": 0.93
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.922800,108.445500",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Tiếp tục xuôi xuống cụm Đống Đa – Đồi Robin cực thuận đường, đón trọn khoảnh khắc mặt trời lặn sau rặng thông xanh.",
+          "insider_tip": "Nhớ mang áo khoác vì sau 17h30 gió trên đồi xuống nhiệt khá nhanh.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_a2",
+                "name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
+                "category": "activity",
+                "lat": 11.9408,
+                "lon": 108.4452,
+                "address": "Trần Quốc Toản, P.1, Đà Lạt",
+                "rating": 4.6,
+                "review_count": 14200,
+                "price_level": "$",
+                "estimated_cost_vnd": "0đ",
+                "opening_hours": "",
+                "signature_items": [
+                  "Dạo bờ hồ",
+                  "Check-in nụ hoa Atiso"
+                ],
+                "vibe_tags": [
+                  "Không gian xanh",
+                  "Tuyến đường thẳng"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.82,
+                "social_reason": "Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Hồ Xuân Hương & Quảng Trường Lâm Viên — Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
+                    "snippet": "Must-try: Dạo bờ hồ, Check-in nụ hoa Atiso",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
+                    "buzz_tags": [
+                      "Không gian xanh",
+                      "Tuyến đường thẳng"
+                    ],
+                    "viral_score": 0.82
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
+                "website": "",
+                "indoor": false
+              },
+              "reason": "Ngắm hoàng hôn mặt hồ ở Hồ Xuân Hương nếu ngại leo dốc",
+              "distance_from_primary_km": 2.0,
+              "extra_minutes": 6
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_s1",
+            "to_place_id": "dl_d1",
+            "from_name": "Đồi Robin / Tiệm Cafe Hoàng Hôn Chiều",
+            "to_name": "Lẩu Gà Lá É Tao Ngộ (Đường 3/4)",
+            "distance_km": 1.02,
+            "duration_min": 3,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 3 phút (1.0 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.922800%2C108.445500&destination=11.930100%2C108.445800&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9228,
+                108.4455
+              ],
+              [
+                11.9301,
+                108.4458
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.2412,
+          "island_z": 0.72
+        },
+        {
+          "slot_id": "dl_d1_s7",
+          "day": 1,
+          "order": 7,
+          "start_time": "18:45",
+          "end_time": "20:30",
+          "label": "Ăn tối lẩu ấm nóng",
+          "category": "dinner",
+          "time_of_day": "night",
+          "primary": {
+            "place_id": "dl_d1",
+            "name": "Lẩu Gà Lá É Tao Ngộ (Đường 3/4)",
+            "category": "dinner",
+            "lat": 11.9301,
+            "lon": 108.4458,
+            "address": "5 Đường 3/4, P.3, Đà Lạt",
+            "rating": 4.5,
+            "review_count": 5890,
+            "price_level": "$$",
+            "estimated_cost_vnd": "120k–180k",
+            "opening_hours": "",
+            "signature_items": [
+              "Lẩu gà lá é măng tươi",
+              "Gà nướng lu"
+            ],
+            "vibe_tags": [
+              "Must-try Đà Lạt",
+              "Top Google Maps",
+              "Ấm bụng tối lạnh"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.92,
+            "social_reason": "Ngay trên đường từ Đồi Robin chạy xuống, ăn tối trời se lạnh đúng bài",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Lẩu Gà Lá É Tao Ngộ (Đường 3/4) — Ngay trên đường từ Đồi Robin chạy xuống, ăn tối trời se lạnh đúng bài",
+                "snippet": "Must-try: Lẩu gà lá é măng tươi, Gà nướng lu",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.930100,108.445800",
+                "buzz_tags": [
+                  "Must-try Đà Lạt",
+                  "Top Google Maps",
+                  "Ấm bụng tối lạnh"
+                ],
+                "viral_score": 0.92
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.930100,108.445800",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Ngay chân đường 3/4 trên lối từ Đồi Robin chạy xuống! Nồi lẩu gà lá é thơm lừng cay nhẹ đúng đỉnh cao tối Đà Lạt.",
+          "insider_tip": "Gọi thêm dĩa măng tươi và lá é, ăn 2 người gọi nồi nhỏ là no căng.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_d2",
+                "name": "Tiệm Nướng Khói Thông",
+                "category": "dinner",
+                "lat": 11.9324,
+                "lon": 108.4512,
+                "address": "Đặng Thái Thân, P.3, Đà Lạt",
+                "rating": 4.7,
+                "review_count": 1740,
+                "price_level": "$$",
+                "estimated_cost_vnd": "180k–260k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Ba chỉ nướng sốt tiêu xanh",
+                  "Bò tảng nướng đá"
+                ],
+                "vibe_tags": [
+                  "Hot TikTok",
+                  "View rừng thông tối"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.9,
+                "social_reason": "Quán nướng ngoài trời có đèn vàng siêu ấm cúng, ngay cụm đường 3/4",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Tiệm Nướng Khói Thông — Quán nướng ngoài trời có đèn vàng siêu ấm cúng, ngay cụm đường 3/4",
+                    "snippet": "Must-try: Ba chỉ nướng sốt tiêu xanh, Bò tảng nướng đá",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.932400,108.451200",
+                    "buzz_tags": [
+                      "Hot TikTok",
+                      "View rừng thông tối"
+                    ],
+                    "viral_score": 0.9
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.932400,108.451200",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Đổi sang Tiệm Nướng Khói Thông ngay gần đó nếu thèm đồ nướng BBQ",
+              "distance_from_primary_km": 0.64,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_d1",
+            "to_place_id": "dl_n1",
+            "from_name": "Lẩu Gà Lá É Tao Ngộ (Đường 3/4)",
+            "to_name": "Chợ Đêm Đà Lạt & Sữa Đậu Nành Tăng Bạt Hổ",
+            "distance_km": 2.07,
+            "duration_min": 6,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 6 phút (2.1 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.930100%2C108.445800&destination=11.942200%2C108.436900&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9301,
+                108.4458
+              ],
+              [
+                11.9422,
+                108.4369
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.2439,
+          "island_z": 0.432
+        },
+        {
+          "slot_id": "dl_d1_s8",
+          "day": 1,
+          "order": 8,
+          "start_time": "21:00",
+          "end_time": "22:15",
+          "label": "Sữa đậu nành & Dạo đêm",
+          "category": "nightlife",
+          "time_of_day": "night",
+          "primary": {
+            "place_id": "dl_n1",
+            "name": "Chợ Đêm Đà Lạt & Sữa Đậu Nành Tăng Bạt Hổ",
+            "category": "nightlife",
+            "lat": 11.9422,
+            "lon": 108.4369,
+            "address": "Nguyễn Thị Minh Khai, P.1, Đà Lạt",
+            "rating": 4.4,
+            "review_count": 18500,
+            "price_level": "$",
+            "estimated_cost_vnd": "40k–90k",
+            "opening_hours": "",
+            "signature_items": [
+              "Bánh tráng nướng",
+              "Sữa đậu nành nóng + bánh su"
+            ],
+            "vibe_tags": [
+              "Ẩm thực đêm",
+              "Nhộn nhịp"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.89,
+            "social_reason": "Khép lại ngày dài với ly sữa đậu nành nóng và dạo chợ đêm ngay trung tâm",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Chợ Đêm Đà Lạt & Sữa Đậu Nành Tăng Bạt Hổ — Khép lại ngày dài với ly sữa đậu nành nóng và dạo chợ đêm ngay trung tâm",
+                "snippet": "Must-try: Bánh tráng nướng, Sữa đậu nành nóng + bánh su",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.942200,108.436900",
+                "buzz_tags": [
+                  "Ẩm thực đêm",
+                  "Nhộn nhịp"
+                ],
+                "viral_score": 0.89
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.942200,108.436900",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Chạy thẳng một đường về lại trung tâm uống ly sữa đậu nành nóng, ăn bánh tráng nướng và khép lại ngày đầu siêu trọn vẹn.",
+          "insider_tip": "Gửi xe sớm ở bãi gần đường Nguyễn Thị Minh Khai để đi bộ cho khỏe.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_n2",
+                "name": "Léon: The Professional Cocktail Bar",
+                "category": "nightlife",
+                "lat": 11.9412,
+                "lon": 108.4388,
+                "address": "278 Hai Bà Trưng, P.2, Đà Lạt",
+                "rating": 4.8,
+                "review_count": 940,
+                "price_level": "$$$",
+                "estimated_cost_vnd": "160k–240k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Signature Dalat Berry Cocktail",
+                  "Mocktail hoa quả"
+                ],
+                "vibe_tags": [
+                  "Hidden gem",
+                  "Top Google Maps 4.8★",
+                  "Chill tối"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.86,
+                "social_reason": "Hidden bar nhỏ xinh đánh giá 4.8★, thích hợp nếu không thích chợ đêm đông",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Léon: The Professional Cocktail Bar — Hidden bar nhỏ xinh đánh giá 4.8★, thích hợp nếu không thích chợ đêm đông",
+                    "snippet": "Must-try: Signature Dalat Berry Cocktail, Mocktail hoa quả",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.941200,108.438800",
+                    "buzz_tags": [
+                      "Hidden gem",
+                      "Top Google Maps 4.8★",
+                      "Chill tối"
+                    ],
+                    "viral_score": 0.86
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.941200,108.438800",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Muốn yên tĩnh nhâm nhi cocktail 4.8★ thay vì chợ đêm đông đúc",
+              "distance_from_primary_km": 0.23,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": null,
+          "island_x": -0.5382,
+          "island_z": 0.0567
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Ngày 2: Sáng chậm rãi specialty coffee, tổ hợp Ghibli & BBQ rừng thông",
+      "theme_summary": "Nhịp đi thong thả hơn theo cụm Tây → Trung tâm → Đông Nam: bánh mì xíu mại, cà phê rang xay La Viet, dạo hồ và đồ nướng dưới đèn vàng.",
+      "total_distance_km": 8.83,
+      "linearity_score": 64,
+      "route_flow_summary": "Tuyến chéo Bắc → Nam, Tây → Đông · 64% tuyến tính · Gọn theo cụm khu vực",
+      "estimated_budget": "520k – 790k / người",
+      "slots": [
+        {
+          "slot_id": "dl_d2_s1",
+          "day": 2,
+          "order": 1,
+          "start_time": "08:00",
+          "end_time": "09:00",
+          "label": "Ăn sáng bánh mì xíu mại",
+          "category": "breakfast",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "dl_b2",
+            "name": "Bánh Mì Xíu Mại Hoàng Diệu",
+            "category": "breakfast",
+            "lat": 11.9398,
+            "lon": 108.4319,
+            "address": "26 Hoàng Diệu, P.5, Đà Lạt",
+            "rating": 4.6,
+            "review_count": 2450,
+            "price_level": "$",
+            "estimated_cost_vnd": "35k–55k",
+            "opening_hours": "",
+            "signature_items": [
+              "Chén xíu mại da heo",
+              "Sữa đậu nành nóng"
+            ],
+            "vibe_tags": [
+              "Top Google Maps",
+              "Huyền thoại sáng sớm"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.88,
+            "social_reason": "Top đầu quán ăn sáng 4.6★ Google Maps, cực gần trục đường trung tâm",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Bánh Mì Xíu Mại Hoàng Diệu — Top đầu quán ăn sáng 4.6★ Google Maps, cực gần trục đường trung tâm",
+                "snippet": "Must-try: Chén xíu mại da heo, Sữa đậu nành nóng",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.939800,108.431900",
+                "buzz_tags": [
+                  "Top Google Maps",
+                  "Huyền thoại sáng sớm"
+                ],
+                "viral_score": 0.88
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.939800,108.431900",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Mở đầu ngày 2 bằng chén xíu mại nóng hổi top 4.6★ Google Maps, chấm bánh mì giòn rụm.",
+          "insider_tip": "Nên đi trước 9h vì quán rất đông khách địa phương.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_b3",
+                "name": "Phở Bằng Nguyễn Văn Trỗi",
+                "category": "breakfast",
+                "lat": 11.9445,
+                "lon": 108.4384,
+                "address": "18 Nguyễn Văn Trỗi, P.1, Đà Lạt",
+                "rating": 4.5,
+                "review_count": 1120,
+                "price_level": "$",
+                "estimated_cost_vnd": "55k–75k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Phở tái nạm nước thanh",
+                  "Quẩy giòn"
+                ],
+                "vibe_tags": [
+                  "Trú mưa ấm áp",
+                  "Ít phải chờ"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.72,
+                "social_reason": "Quán phở gia truyền nước dùng ngọt thanh, dự phòng hoàn hảo khi trời mưa",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Phở Bằng Nguyễn Văn Trỗi — Quán phở gia truyền nước dùng ngọt thanh, dự phòng hoàn hảo khi trời mưa",
+                    "snippet": "Must-try: Phở tái nạm nước thanh, Quẩy giòn",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.944500,108.438400",
+                    "buzz_tags": [
+                      "Trú mưa ấm áp",
+                      "Ít phải chờ"
+                    ],
+                    "viral_score": 0.72
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.944500,108.438400",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Đổi sang Phở Bằng nếu thèm phở nước thanh",
+              "distance_from_primary_km": 0.88,
+              "extra_minutes": 3
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_b2",
+            "to_place_id": "dl_c2",
+            "from_name": "Bánh Mì Xíu Mại Hoàng Diệu",
+            "to_name": "La Viet Coffee Nguyên Công Trứ",
+            "distance_km": 2.36,
+            "duration_min": 6,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 6 phút (2.4 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.939800%2C108.431900&destination=11.953200%2C108.442600&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9398,
+                108.4319
+              ],
+              [
+                11.9532,
+                108.4426
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.7774,
+          "island_z": 0.038
+        },
+        {
+          "slot_id": "dl_d2_s2",
+          "day": 2,
+          "order": 2,
+          "start_time": "09:30",
+          "end_time": "11:00",
+          "label": "Specialty Coffee chill",
+          "category": "coffee",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "dl_c2",
+            "name": "La Viet Coffee Nguyên Công Trứ",
+            "category": "coffee",
+            "lat": 11.9532,
+            "lon": 108.4426,
+            "address": "200 Nguyễn Công Trứ, P.8, Đà Lạt",
+            "rating": 4.6,
+            "review_count": 3910,
+            "price_level": "$$",
+            "estimated_cost_vnd": "60k–95k",
+            "opening_hours": "",
+            "signature_items": [
+              "Cold Brew Cầu Đất",
+              "Pour Over Arabica"
+            ],
+            "vibe_tags": [
+              "Specialty coffee",
+              "Top Google Maps",
+              "Trong nhà rộng"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.89,
+            "social_reason": "Xưởng rang cà phê specialty 4.6★ siêu chill, phương án trú mưa lý tưởng",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review La Viet Coffee Nguyên Công Trứ — Xưởng rang cà phê specialty 4.6★ siêu chill, phương án trú mưa lý tưởng",
+                "snippet": "Must-try: Cold Brew Cầu Đất, Pour Over Arabica",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.953200,108.442600",
+                "buzz_tags": [
+                  "Specialty coffee",
+                  "Top Google Maps",
+                  "Trong nhà rộng"
+                ],
+                "viral_score": 0.89
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.953200,108.442600",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Xưởng rang cà phê không gian rộng thoáng, cực kỳ lý tưởng để nhâm nhi Cold Brew Cầu Đất.",
+          "insider_tip": "Có bán hạt cà phê rang sẵn làm quà mang về rất xinh.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_c3",
+                "name": "Still Cafe Nguyễn Trãi",
+                "category": "afternoon_cafe",
+                "lat": 11.9438,
+                "lon": 108.4552,
+                "address": "59 Nguyễn Trãi, P.9, Đà Lạt",
+                "rating": 4.5,
+                "review_count": 2890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "55k–85k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Matcha Latte",
+                  "Bánh mì Totoro"
+                ],
+                "vibe_tags": [
+                  "Vibe Ghibli/Pokopia",
+                  "Hot TikTok",
+                  "Cute"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.92,
+                "social_reason": "Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Still Cafe Nguyễn Trãi — Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                    "snippet": "Must-try: Matcha Latte, Bánh mì Totoro",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                    "buzz_tags": [
+                      "Vibe Ghibli/Pokopia",
+                      "Hot TikTok",
+                      "Cute"
+                    ],
+                    "viral_score": 0.92
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Muốn chụp hình nhiều góc dễ thương hơn",
+              "distance_from_primary_km": 1.72,
+              "extra_minutes": 6
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_c2",
+            "to_place_id": "dl_l2",
+            "from_name": "La Viet Coffee Nguyên Công Trứ",
+            "to_name": "Bánh Ướt Lòng Gà Long",
+            "distance_km": 1.44,
+            "duration_min": 4,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 4 phút (1.4 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.953200%2C108.442600&destination=11.943400%2C108.439100&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9532,
+                108.4426
+              ],
+              [
+                11.9434,
+                108.4391
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.3433,
+          "island_z": -0.5062
+        },
+        {
+          "slot_id": "dl_d2_s3",
+          "day": 2,
+          "order": 3,
+          "start_time": "11:45",
+          "end_time": "13:00",
+          "label": "Ăn trưa bánh ướt lòng gà",
+          "category": "lunch",
+          "time_of_day": "midday",
+          "primary": {
+            "place_id": "dl_l2",
+            "name": "Bánh Ướt Lòng Gà Long",
+            "category": "lunch",
+            "lat": 11.9434,
+            "lon": 108.4391,
+            "address": "Hẻm 202 Phan Đình Phùng, Đà Lạt",
+            "rating": 4.4,
+            "review_count": 3180,
+            "price_level": "$",
+            "estimated_cost_vnd": "55k–80k",
+            "opening_hours": "",
+            "signature_items": [
+              "Bánh ướt lòng gà trứng non",
+              "Gỏi gà xé phay"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "Ngon bổ rẻ"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.85,
+            "social_reason": "Món ăn trưa quốc dân ở Đà Lạt, giá mềm và ra món cực nhanh",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Bánh Ướt Lòng Gà Long — Món ăn trưa quốc dân ở Đà Lạt, giá mềm và ra món cực nhanh",
+                "snippet": "Must-try: Bánh ướt lòng gà trứng non, Gỏi gà xé phay",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.943400,108.439100",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "Ngon bổ rẻ"
+                ],
+                "viral_score": 0.85
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943400,108.439100",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Xuôi từ Nguyễn Công Trứ xuống Phan Đình Phùng thẳng tắp, ăn tô bánh ướt lòng gà trứng non vừa ngon vừa nhẹ bụng.",
+          "insider_tip": "Thêm ít nước mắm ớt gừng cho tròn vị.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_l1",
+                "name": "Nem Nướng Bà Hùng Phan Đình Phùng",
+                "category": "lunch",
+                "lat": 11.945,
+                "lon": 108.4368,
+                "address": "328 Phan Đình Phùng, P.2, Đà Lạt",
+                "rating": 4.4,
+                "review_count": 4120,
+                "price_level": "$$",
+                "estimated_cost_vnd": "75k–110k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Nem nướng cuốn bánh tráng",
+                  "Nước chấm tương đậu nóng"
+                ],
+                "vibe_tags": [
+                  "Đặc sản phải thử",
+                  "Top Google Maps"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.87,
+                "social_reason": "Nem nướng giòn thơm, nước chấm sánh mịn được review dày đặc",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Nem Nướng Bà Hùng Phan Đình Phùng — Nem nướng giòn thơm, nước chấm sánh mịn được review dày đặc",
+                    "snippet": "Must-try: Nem nướng cuốn bánh tráng, Nước chấm tương đậu nóng",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.945000,108.436800",
+                    "buzz_tags": [
+                      "Đặc sản phải thử",
+                      "Top Google Maps"
+                    ],
+                    "viral_score": 0.87
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.945000,108.436800",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Đổi sang Nem Nướng Bà Hùng ngay cùng đường",
+              "distance_from_primary_km": 0.31,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_l2",
+            "to_place_id": "dl_c3",
+            "from_name": "Bánh Ướt Lòng Gà Long",
+            "to_name": "Still Cafe Nguyễn Trãi",
+            "distance_km": 2.19,
+            "duration_min": 6,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 6 phút (2.2 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.943400%2C108.439100&destination=11.943800%2C108.455200&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9434,
+                108.4391
+              ],
+              [
+                11.9438,
+                108.4552
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.4018,
+          "island_z": -0.142
+        },
+        {
+          "slot_id": "dl_d2_s4",
+          "day": 2,
+          "order": 4,
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "label": "Tổ hợp Ghibli & Trà chiều",
+          "category": "afternoon_cafe",
+          "time_of_day": "afternoon",
+          "primary": {
+            "place_id": "dl_c3",
+            "name": "Still Cafe Nguyễn Trãi",
+            "category": "afternoon_cafe",
+            "lat": 11.9438,
+            "lon": 108.4552,
+            "address": "59 Nguyễn Trãi, P.9, Đà Lạt",
+            "rating": 4.5,
+            "review_count": 2890,
+            "price_level": "$$",
+            "estimated_cost_vnd": "55k–85k",
+            "opening_hours": "",
+            "signature_items": [
+              "Matcha Latte",
+              "Bánh mì Totoro"
+            ],
+            "vibe_tags": [
+              "Vibe Ghibli/Pokopia",
+              "Hot TikTok",
+              "Cute"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.92,
+            "social_reason": "Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Still Cafe Nguyễn Trãi — Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                "snippet": "Must-try: Matcha Latte, Bánh mì Totoro",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                "buzz_tags": [
+                  "Vibe Ghibli/Pokopia",
+                  "Hot TikTok",
+                  "Cute"
+                ],
+                "viral_score": 0.92
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Khu nhà gỗ nhỏ xinh có tiệm bánh, tiệm đồ lưu niệm và mèo lười ngủ nắng chuẩn phong cách Pokopia.",
+          "insider_tip": "Thử bánh mì phô mai nướng mới ra lò buổi chiều.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_ac1",
+                "name": "Tiệm Cà Phê Bình Minh Ơi",
+                "category": "afternoon_cafe",
+                "lat": 11.9306,
+                "lon": 108.4581,
+                "address": "89 Hoàng Hoa Thám, P.10, Đà Lạt",
+                "rating": 4.7,
+                "review_count": 2640,
+                "price_level": "$$",
+                "estimated_cost_vnd": "65k–95k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Trà đào cam sả",
+                  "Bánh sừng bò nóng"
+                ],
+                "vibe_tags": [
+                  "Hot TikTok",
+                  "View thung lũng",
+                  "Acoustic"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.94,
+                "social_reason": "Quán cà phê gỗ giữa thung lũng đang rất hot trên TikTok, buổi chiều nắng cực đẹp",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Tiệm Cà Phê Bình Minh Ơi — Quán cà phê gỗ giữa thung lũng đang rất hot trên TikTok, buổi chiều nắng cực đẹp",
+                    "snippet": "Must-try: Trà đào cam sả, Bánh sừng bò nóng",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.930600,108.458100",
+                    "buzz_tags": [
+                      "Hot TikTok",
+                      "View thung lũng",
+                      "Acoustic"
+                    ],
+                    "viral_score": 0.94
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.930600,108.458100",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Muốn đổi sang view thung lũng rộng mở",
+              "distance_from_primary_km": 1.5,
+              "extra_minutes": 5
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_c3",
+            "to_place_id": "dl_a2",
+            "from_name": "Still Cafe Nguyễn Trãi",
+            "to_name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
+            "distance_km": 1.42,
+            "duration_min": 4,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 4 phút (1.4 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.943800%2C108.455200&destination=11.940800%2C108.445200&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9438,
+                108.4552
+              ],
+              [
+                11.9408,
+                108.4452
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.073,
+          "island_z": -0.1471
+        },
+        {
+          "slot_id": "dl_d2_s5",
+          "day": 2,
+          "order": 5,
+          "start_time": "16:30",
+          "end_time": "17:45",
+          "label": "Dạo bờ Hồ Xuân Hương",
+          "category": "sunset",
+          "time_of_day": "sunset",
+          "primary": {
+            "place_id": "dl_a2",
+            "name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
+            "category": "activity",
+            "lat": 11.9408,
+            "lon": 108.4452,
+            "address": "Trần Quốc Toản, P.1, Đà Lạt",
+            "rating": 4.6,
+            "review_count": 14200,
+            "price_level": "$",
+            "estimated_cost_vnd": "0đ",
+            "opening_hours": "",
+            "signature_items": [
+              "Dạo bờ hồ",
+              "Check-in nụ hoa Atiso"
+            ],
+            "vibe_tags": [
+              "Không gian xanh",
+              "Tuyến đường thẳng"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.82,
+            "social_reason": "Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Hồ Xuân Hương & Quảng Trường Lâm Viên — Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
+                "snippet": "Must-try: Dạo bờ hồ, Check-in nụ hoa Atiso",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
+                "buzz_tags": [
+                  "Không gian xanh",
+                  "Tuyến đường thẳng"
+                ],
+                "viral_score": 0.82
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Đi dạo nhẹ nhàng ngắm nắng tắt dần phản chiếu trên mặt hồ ngay trên đường xuôi về khu ăn tối.",
+          "insider_tip": "Mua thêm bắp nướng hoặc khoai mật nóng dọc bờ hồ cực vui.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_s1",
+                "name": "Đồi Robin / Tiệm Cafe Hoàng Hôn Chiều",
+                "category": "sunset",
+                "lat": 11.9228,
+                "lon": 108.4455,
+                "address": "Đống Đa, P.3, Đà Lạt",
+                "rating": 4.6,
+                "review_count": 3500,
+                "price_level": "$$",
+                "estimated_cost_vnd": "60k–90k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Ngắm hoàng hôn rừng thông",
+                  "Trà gừng ấm"
+                ],
+                "vibe_tags": [
+                  "Săn hoàng hôn",
+                  "View 360°",
+                  "Hot TikTok"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.93,
+                "social_reason": "Điểm bắt trọn hoàng hôn đỏ rực trên đồi thông, nằm cuối trục phía Nam",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Đồi Robin / Tiệm Cafe Hoàng Hôn Chiều — Điểm bắt trọn hoàng hôn đỏ rực trên đồi thông, nằm cuối trục phía Nam",
+                    "snippet": "Must-try: Ngắm hoàng hôn rừng thông, Trà gừng ấm",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.922800,108.445500",
+                    "buzz_tags": [
+                      "Săn hoàng hôn",
+                      "View 360°",
+                      "Hot TikTok"
+                    ],
+                    "viral_score": 0.93
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.922800,108.445500",
+                "website": "",
+                "indoor": false
+              },
+              "reason": "Lên Đồi Robin nếu muốn view toàn cảnh trên cao",
+              "distance_from_primary_km": 2.0,
+              "extra_minutes": 6
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_a2",
+            "to_place_id": "dl_d2",
+            "from_name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
+            "to_name": "Tiệm Nướng Khói Thông",
+            "distance_km": 1.42,
+            "duration_min": 4,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 4 phút (1.4 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.940800%2C108.445200&destination=11.932400%2C108.451200&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9408,
+                108.4452
+              ],
+              [
+                11.9324,
+                108.4512
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.2233,
+          "island_z": 0.0186
+        },
+        {
+          "slot_id": "dl_d2_s6",
+          "day": 2,
+          "order": 6,
+          "start_time": "18:30",
+          "end_time": "20:30",
+          "label": "BBQ nướng rừng thông",
+          "category": "dinner",
+          "time_of_day": "night",
+          "primary": {
+            "place_id": "dl_d2",
+            "name": "Tiệm Nướng Khói Thông",
+            "category": "dinner",
+            "lat": 11.9324,
+            "lon": 108.4512,
+            "address": "Đặng Thái Thân, P.3, Đà Lạt",
+            "rating": 4.7,
+            "review_count": 1740,
+            "price_level": "$$",
+            "estimated_cost_vnd": "180k–260k",
+            "opening_hours": "",
+            "signature_items": [
+              "Ba chỉ nướng sốt tiêu xanh",
+              "Bò tảng nướng đá"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "View rừng thông tối"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.9,
+            "social_reason": "Quán nướng ngoài trời có đèn vàng siêu ấm cúng, ngay cụm đường 3/4",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Tiệm Nướng Khói Thông — Quán nướng ngoài trời có đèn vàng siêu ấm cúng, ngay cụm đường 3/4",
+                "snippet": "Must-try: Ba chỉ nướng sốt tiêu xanh, Bò tảng nướng đá",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.932400,108.451200",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "View rừng thông tối"
+                ],
+                "viral_score": 0.9
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.932400,108.451200",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Khép lại chuyến đi bằng bữa nướng thịt tảng nóng xèo xèo dưới ánh đèn dây vàng cực ấm cúng.",
+          "insider_tip": "Đặt bàn trước 30 phút để ngồi hàng ghế hướng ra đồi thông.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_d1",
+                "name": "Lẩu Gà Lá É Tao Ngộ (Đường 3/4)",
+                "category": "dinner",
+                "lat": 11.9301,
+                "lon": 108.4458,
+                "address": "5 Đường 3/4, P.3, Đà Lạt",
+                "rating": 4.5,
+                "review_count": 5890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "120k–180k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Lẩu gà lá é măng tươi",
+                  "Gà nướng lu"
+                ],
+                "vibe_tags": [
+                  "Must-try Đà Lạt",
+                  "Top Google Maps",
+                  "Ấm bụng tối lạnh"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.92,
+                "social_reason": "Ngay trên đường từ Đồi Robin chạy xuống, ăn tối trời se lạnh đúng bài",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Lẩu Gà Lá É Tao Ngộ (Đường 3/4) — Ngay trên đường từ Đồi Robin chạy xuống, ăn tối trời se lạnh đúng bài",
+                    "snippet": "Must-try: Lẩu gà lá é măng tươi, Gà nướng lu",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.930100,108.445800",
+                    "buzz_tags": [
+                      "Must-try Đà Lạt",
+                      "Top Google Maps",
+                      "Ấm bụng tối lạnh"
+                    ],
+                    "viral_score": 0.92
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.930100,108.445800",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Chuyển sang Lẩu Gà Lá É nếu trời mưa to",
+              "distance_from_primary_km": 0.64,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": null,
+          "island_x": -0.0272,
+          "island_z": 0.3263
+        }
+      ]
+    }
+  ],
+  "crew_log": [
+    {
+      "timestamp": "2026-12-29T02:26:32.478598+00:00",
+      "agent": "Mochi",
+      "role": "Social Scout",
+      "emoji": "🍡",
+      "phase": "scout",
+      "message": "Lùng ra 14 quán đang viral trên TikTok Đà Lạt (Túi Mơ To, Still Cafe, Bình Minh Ơi, Khói Thông).",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.478757+00:00",
+      "agent": "Bento",
+      "role": "Map Scout",
+      "emoji": "🍱",
+      "phase": "scout",
+      "message": "Xác thực toạ độ GPS và khung giờ mở cửa trên OpenStreetMap & Google Maps.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.478760+00:00",
+      "agent": "Kuro",
+      "role": "Verifier",
+      "emoji": "🔍",
+      "phase": "verify",
+      "message": "Loại bỏ các quán ở quá xa ngoại ô gây lệch tuyến, giữ lại 16 điểm đánh giá 4.4★–4.8★.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.478761+00:00",
+      "agent": "Pip",
+      "role": "Itinerary Planner",
+      "emoji": "🗺️",
+      "phase": "plan",
+      "message": "Chia lịch 2 ngày đủ ăn sáng, cà phê, chơi, trưa, chiều, tối kèm 2 phương án thay thế trú mưa/đỡ đông.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.478762+00:00",
+      "agent": "Tama",
+      "role": "Route Navigator",
+      "emoji": "🧭",
+      "phase": "route",
+      "message": "Tối ưu lộ trình tuyến tính Bắc → Nam đạt 95% độ thẳng, không phải chạy vòng lên vòng xuống!",
+      "detail": {}
+    }
+  ],
+  "data_sources": [
+    "OpenStreetMap",
+    "OSRM Routing",
+    "TikTok / MXH Scout",
+    "PokoTrip Verified Gems"
+  ],
+  "llm_provider_used": "curated_showcase"
+}

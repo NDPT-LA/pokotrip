@@ -1,0 +1,1084 @@
+{
+  "trip_id": "tokyo-sakura-1d",
+  "title": "Tokyo 1 Ngày: Tuyến Thẳng Omotesando → Shibuya → Nakameguro",
+  "subtitle": "Lộ trình Bắc → Nam đi bộ siêu mượt, kết hợp Matcha viral TikTok, Koffee Mameya & Shibuya Sky.",
+  "destination": "Tokyo",
+  "created_at": "2026-12-29T02:26:32.479394+00:00",
+  "center": {
+    "destination": "Tokyo",
+    "display_name": "Shibuya, Tokyo, Japan",
+    "lat": 35.6619,
+    "lon": 139.7022,
+    "country_code": "jp",
+    "bbox": []
+  },
+  "island_theme": "sakura_town",
+  "vibes": [
+    "hot_tiktok",
+    "cozy_cafe",
+    "sunset",
+    "aesthetic"
+  ],
+  "budget": "treat",
+  "transport": "walk",
+  "days": [
+    {
+      "day": 1,
+      "title": "Tokyo 1 Ngày: Omotesando → Cat Street → Shibuya Sky → Nakameguro",
+      "theme_summary": "Tuyến đi bộ & tàu siêu thẳng từ Bắc xuống Nam: pancake sáng, cà phê omakase, phố Cat Street, ramen Yuzu, matcha công viên mái, hoàng hôn Shibuya Sky và bờ kênh đêm.",
+      "total_distance_km": 4.24,
+      "linearity_score": 90,
+      "route_flow_summary": "Tuyến chéo Bắc → Nam, Đông → Tây · 90% tuyến tính · Gọn theo cụm khu vực",
+      "estimated_budget": "1.5tr – 2.2tr / người",
+      "slots": [
+        {
+          "slot_id": "tk_d1_s1",
+          "day": 1,
+          "order": 1,
+          "start_time": "08:30",
+          "end_time": "09:45",
+          "label": "Brunch Pancake bông xốp",
+          "category": "breakfast",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "tk_b1",
+            "name": "Bills Omotesando (Ricotta Hotcakes)",
+            "category": "breakfast",
+            "lat": 35.6687,
+            "lon": 139.7058,
+            "address": "Tokyu Plaza Omotesando, Shibuya, Tokyo",
+            "rating": 4.4,
+            "review_count": 3420,
+            "price_level": "$$$",
+            "estimated_cost_vnd": "250k–400k",
+            "opening_hours": "",
+            "signature_items": [
+              "Ricotta Hotcakes bông xốp",
+              "Flat White"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "View sân thượng xanh"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.9,
+            "social_reason": "Bánh pancake bông mịn nổi tiếng khắp TikTok Nhật Bản, khởi đầu tuyến Bắc → Nam",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Bills Omotesando (Ricotta Hotcakes) — Bánh pancake bông mịn nổi tiếng khắp TikTok Nhật Bản, khởi đầu tuyến Bắc → Nam",
+                "snippet": "Must-try: Ricotta Hotcakes bông xốp, Flat White",
+                "url": "https://www.google.com/maps/search/?api=1&query=35.668700,139.705800",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "View sân thượng xanh"
+                ],
+                "viral_score": 0.9
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=35.668700,139.705800",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Khởi đầu ngày ở điểm cực Bắc tuyến đường với đĩa Ricotta Hotcakes mềm tan nổi tiếng khắp mạng xã hội.",
+          "insider_tip": "Nên đặt bàn trước hoặc tới lúc 8h30 mở cửa để không phải xếp hàng.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "tk_b2",
+                "name": "The Little Bakery Tokyo",
+                "category": "breakfast",
+                "lat": 35.6675,
+                "lon": 139.7042,
+                "address": "6-13-6 Jingumae, Shibuya, Tokyo",
+                "rating": 4.5,
+                "review_count": 1890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "120k–200k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Donut kem matcha",
+                  "Sourdough toast"
+                ],
+                "vibe_tags": [
+                  "Siêu cute",
+                  "Gần Cat Street"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.87,
+                "social_reason": "Tiệm bánh pastel xinh như phim hoạt hình, dự phòng tuyệt vời nếu Bills đông",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review The Little Bakery Tokyo — Tiệm bánh pastel xinh như phim hoạt hình, dự phòng tuyệt vời nếu Bills đông",
+                    "snippet": "Must-try: Donut kem matcha, Sourdough toast",
+                    "url": "https://www.google.com/maps/search/?api=1&query=35.667500,139.704200",
+                    "buzz_tags": [
+                      "Siêu cute",
+                      "Gần Cat Street"
+                    ],
+                    "viral_score": 0.87
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=35.667500,139.704200",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Tiệm bánh pastel The Little Bakery siêu cute ngay kế bên, không phải đợi lâu",
+              "distance_from_primary_km": 0.2,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "tk_b1",
+            "to_place_id": "tk_c1",
+            "from_name": "Bills Omotesando (Ricotta Hotcakes)",
+            "to_name": "Koffee Mameya Omotesando",
+            "distance_km": 0.63,
+            "duration_min": 8,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 8 phút (0.6 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.668700%2C139.705800&destination=35.666600%2C139.710700&travelmode=walking",
+            "polyline": [
+              [
+                35.6687,
+                139.7058
+              ],
+              [
+                35.6666,
+                139.7107
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.325,
+          "island_z": -0.744
+        },
+        {
+          "slot_id": "tk_d1_s2",
+          "day": 1,
+          "order": 2,
+          "start_time": "10:00",
+          "end_time": "11:00",
+          "label": "Cà phê Omakase 4.7★",
+          "category": "coffee",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "tk_c1",
+            "name": "Koffee Mameya Omotesando",
+            "category": "coffee",
+            "lat": 35.6666,
+            "lon": 139.7107,
+            "address": "4-15-3 Jingumae, Shibuya, Tokyo",
+            "rating": 4.7,
+            "review_count": 3210,
+            "price_level": "$$",
+            "estimated_cost_vnd": "150k–220k",
+            "opening_hours": "",
+            "signature_items": [
+              "Omakase Pour Over",
+              "Iced Matcha Shot"
+            ],
+            "vibe_tags": [
+              "Top Google Maps 4.7★",
+              "Hot TikTok",
+              "Specialty"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.95,
+            "social_reason": "Barista tư vấn hạt cà phê 1-1 như phòng thí nghiệm, cực nổi trên TikTok & Google Maps",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Koffee Mameya Omotesando — Barista tư vấn hạt cà phê 1-1 như phòng thí nghiệm, cực nổi trên TikTok & Google Maps",
+                "snippet": "Must-try: Omakase Pour Over, Iced Matcha Shot",
+                "url": "https://www.google.com/maps/search/?api=1&query=35.666600,139.710700",
+                "buzz_tags": [
+                  "Top Google Maps 4.7★",
+                  "Hot TikTok",
+                  "Specialty"
+                ],
+                "viral_score": 0.95
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=35.666600,139.710700",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Chỉ cách 5 phút đi bộ, nơi barista mặc áo blouse tư vấn hạt cà phê như nghệ nhân.",
+          "insider_tip": "Thử menu flight 3 ly hoặc iced matcha pha thủ công.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "tk_b2",
+                "name": "The Little Bakery Tokyo",
+                "category": "breakfast",
+                "lat": 35.6675,
+                "lon": 139.7042,
+                "address": "6-13-6 Jingumae, Shibuya, Tokyo",
+                "rating": 4.5,
+                "review_count": 1890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "120k–200k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Donut kem matcha",
+                  "Sourdough toast"
+                ],
+                "vibe_tags": [
+                  "Siêu cute",
+                  "Gần Cat Street"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.87,
+                "social_reason": "Tiệm bánh pastel xinh như phim hoạt hình, dự phòng tuyệt vời nếu Bills đông",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review The Little Bakery Tokyo — Tiệm bánh pastel xinh như phim hoạt hình, dự phòng tuyệt vời nếu Bills đông",
+                    "snippet": "Must-try: Donut kem matcha, Sourdough toast",
+                    "url": "https://www.google.com/maps/search/?api=1&query=35.667500,139.704200",
+                    "buzz_tags": [
+                      "Siêu cute",
+                      "Gần Cat Street"
+                    ],
+                    "viral_score": 0.87
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=35.667500,139.704200",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Ngồi ăn bánh donut & uống latte nhẹ nhàng hơn",
+              "distance_from_primary_km": 0.6,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "tk_c1",
+            "to_place_id": "tk_a1",
+            "from_name": "Koffee Mameya Omotesando",
+            "to_name": "Cat Street & Meiji Jingu Forest Walk",
+            "distance_km": 0.52,
+            "duration_min": 7,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 7 phút (0.5 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.666600%2C139.710700&destination=35.666100%2C139.706100&travelmode=walking",
+            "polyline": [
+              [
+                35.6666,
+                139.7107
+              ],
+              [
+                35.6661,
+                139.7061
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.72,
+          "island_z": -0.5649
+        },
+        {
+          "slot_id": "tk_d1_s3",
+          "day": 1,
+          "order": 3,
+          "start_time": "11:15",
+          "end_time": "12:30",
+          "label": "Dạo Cat Street thẳng về Shibuya",
+          "category": "activity",
+          "time_of_day": "midday",
+          "primary": {
+            "place_id": "tk_a1",
+            "name": "Cat Street & Meiji Jingu Forest Walk",
+            "category": "activity",
+            "lat": 35.6661,
+            "lon": 139.7061,
+            "address": "Jingumae Cat Street, Shibuya, Tokyo",
+            "rating": 4.7,
+            "review_count": 11400,
+            "price_level": "$",
+            "estimated_cost_vnd": "0đ",
+            "opening_hours": "",
+            "signature_items": [
+              "Shop đồ vintage",
+              "Cửa hàng gacha & plushie"
+            ],
+            "vibe_tags": [
+              "Đi bộ tuyến thẳng",
+              "Phố thời trang"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.91,
+            "social_reason": "Con phố đi bộ thẳng tuột nối Omotesando xuống thẳng Shibuya không hề vòng vèo",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Cat Street & Meiji Jingu Forest Walk — Con phố đi bộ thẳng tuột nối Omotesando xuống thẳng Shibuya không hề vòng vèo",
+                "snippet": "Must-try: Shop đồ vintage, Cửa hàng gacha & plushie",
+                "url": "https://www.google.com/maps/search/?api=1&query=35.666100,139.706100",
+                "buzz_tags": [
+                  "Đi bộ tuyến thẳng",
+                  "Phố thời trang"
+                ],
+                "viral_score": 0.91
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=35.666100,139.706100",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Con đường đi bộ duyên dáng dẫn thẳng từ Harajuku xuống Shibuya, đầy tiệm vintage, gacha và quán nhỏ xinh.",
+          "insider_tip": "Ghé các con hẻm rẽ ngang có nhiều tiệm đồ chơi & stationery cực dễ thương.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "tk_ac1",
+                "name": "The Matcha Tokyo Shibuya Miyashita",
+                "category": "afternoon_cafe",
+                "lat": 35.662,
+                "lon": 139.702,
+                "address": "MIYASHITA PARK, Shibuya, Tokyo",
+                "rating": 4.6,
+                "review_count": 2150,
+                "price_level": "$$",
+                "estimated_cost_vnd": "110k–160k",
+                "opening_hours": "",
+                "signature_items": [
+                  "100% Organic Matcha Latte",
+                  "Kem mềm Matcha"
+                ],
+                "vibe_tags": [
+                  "Trend Matcha",
+                  "Hot TikTok",
+                  "Công viên tầng mái"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.94,
+                "social_reason": "Matcha đánh tay tại quầy ngay khu công viên trên cao Miyashita Park",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review The Matcha Tokyo Shibuya Miyashita — Matcha đánh tay tại quầy ngay khu công viên trên cao Miyashita Park",
+                    "snippet": "Must-try: 100% Organic Matcha Latte, Kem mềm Matcha",
+                    "url": "https://www.google.com/maps/search/?api=1&query=35.662000,139.702000",
+                    "buzz_tags": [
+                      "Trend Matcha",
+                      "Hot TikTok",
+                      "Công viên tầng mái"
+                    ],
+                    "viral_score": 0.94
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662000,139.702000",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Vào khu mua sắm có mái che Miyashita Park nếu trời mưa",
+              "distance_from_primary_km": 0.59,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "tk_a1",
+            "to_place_id": "tk_l1",
+            "from_name": "Cat Street & Meiji Jingu Forest Walk",
+            "to_name": "Afuri Ramen Harajuku / Shibuya",
+            "distance_km": 0.7,
+            "duration_min": 9,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 9 phút (0.7 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.666100%2C139.706100&destination=35.662600%2C139.701600&travelmode=walking",
+            "polyline": [
+              [
+                35.6661,
+                139.7061
+              ],
+              [
+                35.6626,
+                139.7016
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.355,
+          "island_z": -0.504
+        },
+        {
+          "slot_id": "tk_d1_s4",
+          "day": 1,
+          "order": 4,
+          "start_time": "12:45",
+          "end_time": "14:00",
+          "label": "Ăn trưa Yuzu Ramen",
+          "category": "lunch",
+          "time_of_day": "midday",
+          "primary": {
+            "place_id": "tk_l1",
+            "name": "Afuri Ramen Harajuku / Shibuya",
+            "category": "lunch",
+            "lat": 35.6626,
+            "lon": 139.7016,
+            "address": "Dogenzaka / Jingumae, Shibuya, Tokyo",
+            "rating": 4.5,
+            "review_count": 4890,
+            "price_level": "$$",
+            "estimated_cost_vnd": "220k–290k",
+            "opening_hours": "",
+            "signature_items": [
+              "Yuzu Shio Ramen thanh mát",
+              "Cơm thịt xá xíu nướng"
+            ],
+            "vibe_tags": [
+              "Top Google Maps",
+              "Hot TikTok"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.92,
+            "social_reason": "Ramen nước dùng thanh hương quýt Yuzu cực cuốn, đúng trên đường xuống Shibuya",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Afuri Ramen Harajuku / Shibuya — Ramen nước dùng thanh hương quýt Yuzu cực cuốn, đúng trên đường xuống Shibuya",
+                "snippet": "Must-try: Yuzu Shio Ramen thanh mát, Cơm thịt xá xíu nướng",
+                "url": "https://www.google.com/maps/search/?api=1&query=35.662600,139.701600",
+                "buzz_tags": [
+                  "Top Google Maps",
+                  "Hot TikTok"
+                ],
+                "viral_score": 0.92
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662600,139.701600",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Ngay cuối trục Cat Street bước sang Shibuya, bát Yuzu Shio Ramen thanh mát giải ngấy tuyệt vời.",
+          "insider_tip": "Chọn độ béo nước dùng 'Tanrei' nếu bạn thích vị thanh nhẹ.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "tk_d1",
+                "name": "Uobei Genki Sushi / Gyukatsu Motomura Shibuya",
+                "category": "dinner",
+                "lat": 35.6579,
+                "lon": 139.7003,
+                "address": "Shibuya Center, Tokyo",
+                "rating": 4.6,
+                "review_count": 6230,
+                "price_level": "$$",
+                "estimated_cost_vnd": "260k–380k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Bò Gyukatsu nướng đá tại bàn",
+                  "Sốt mù tạt mật ong"
+                ],
+                "vibe_tags": [
+                  "Top Google Maps",
+                  "Hot TikTok"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.93,
+                "social_reason": "Bò tẩm bột chiên giòn tự áp chảo đá nóng, ngay dưới chân khu Shibuya",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Uobei Genki Sushi / Gyukatsu Motomura Shibuya — Bò tẩm bột chiên giòn tự áp chảo đá nóng, ngay dưới chân khu Shibuya",
+                    "snippet": "Must-try: Bò Gyukatsu nướng đá tại bàn, Sốt mù tạt mật ong",
+                    "url": "https://www.google.com/maps/search/?api=1&query=35.657900,139.700300",
+                    "buzz_tags": [
+                      "Top Google Maps",
+                      "Hot TikTok"
+                    ],
+                    "viral_score": 0.93
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=35.657900,139.700300",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Đổi sang bò Gyukatsu chiên giòn nếu muốn ăn cơm no bụng hơn",
+              "distance_from_primary_km": 0.54,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "tk_l1",
+            "to_place_id": "tk_ac1",
+            "from_name": "Afuri Ramen Harajuku / Shibuya",
+            "to_name": "The Matcha Tokyo Shibuya Miyashita",
+            "distance_km": 0.18,
+            "duration_min": 2,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 2 phút (0.2 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.662600%2C139.701600&destination=35.662000%2C139.702000&travelmode=walking",
+            "polyline": [
+              [
+                35.6626,
+                139.7016
+              ],
+              [
+                35.662,
+                139.702
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.0687,
+          "island_z": -0.3526
+        },
+        {
+          "slot_id": "tk_d1_s5",
+          "day": 1,
+          "order": 5,
+          "start_time": "14:30",
+          "end_time": "16:00",
+          "label": "Matcha chiều trên mái công viên",
+          "category": "afternoon_cafe",
+          "time_of_day": "afternoon",
+          "primary": {
+            "place_id": "tk_ac1",
+            "name": "The Matcha Tokyo Shibuya Miyashita",
+            "category": "afternoon_cafe",
+            "lat": 35.662,
+            "lon": 139.702,
+            "address": "MIYASHITA PARK, Shibuya, Tokyo",
+            "rating": 4.6,
+            "review_count": 2150,
+            "price_level": "$$",
+            "estimated_cost_vnd": "110k–160k",
+            "opening_hours": "",
+            "signature_items": [
+              "100% Organic Matcha Latte",
+              "Kem mềm Matcha"
+            ],
+            "vibe_tags": [
+              "Trend Matcha",
+              "Hot TikTok",
+              "Công viên tầng mái"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.94,
+            "social_reason": "Matcha đánh tay tại quầy ngay khu công viên trên cao Miyashita Park",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review The Matcha Tokyo Shibuya Miyashita — Matcha đánh tay tại quầy ngay khu công viên trên cao Miyashita Park",
+                "snippet": "Must-try: 100% Organic Matcha Latte, Kem mềm Matcha",
+                "url": "https://www.google.com/maps/search/?api=1&query=35.662000,139.702000",
+                "buzz_tags": [
+                  "Trend Matcha",
+                  "Hot TikTok",
+                  "Công viên tầng mái"
+                ],
+                "viral_score": 0.94
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662000,139.702000",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Nằm ngay trên đường đi bộ tới Shibuya Scramble Square, nhâm nhi matcha organic và nghỉ chân trên thảm cỏ tầng mái.",
+          "insider_tip": "Kem mềm Matcha ở đây ít ngọt, cực kỳ đậm vị trà xanh Nhật.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "tk_c1",
+                "name": "Koffee Mameya Omotesando",
+                "category": "coffee",
+                "lat": 35.6666,
+                "lon": 139.7107,
+                "address": "4-15-3 Jingumae, Shibuya, Tokyo",
+                "rating": 4.7,
+                "review_count": 3210,
+                "price_level": "$$",
+                "estimated_cost_vnd": "150k–220k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Omakase Pour Over",
+                  "Iced Matcha Shot"
+                ],
+                "vibe_tags": [
+                  "Top Google Maps 4.7★",
+                  "Hot TikTok",
+                  "Specialty"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.95,
+                "social_reason": "Barista tư vấn hạt cà phê 1-1 như phòng thí nghiệm, cực nổi trên TikTok & Google Maps",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Koffee Mameya Omotesando — Barista tư vấn hạt cà phê 1-1 như phòng thí nghiệm, cực nổi trên TikTok & Google Maps",
+                    "snippet": "Must-try: Omakase Pour Over, Iced Matcha Shot",
+                    "url": "https://www.google.com/maps/search/?api=1&query=35.666600,139.710700",
+                    "buzz_tags": [
+                      "Top Google Maps 4.7★",
+                      "Hot TikTok",
+                      "Specialty"
+                    ],
+                    "viral_score": 0.95
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=35.666600,139.710700",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Quay lại thử vị cà phê rang nhạt nếu không uống matcha",
+              "distance_from_primary_km": 0.94,
+              "extra_minutes": 3
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "tk_ac1",
+            "to_place_id": "tk_s1",
+            "from_name": "The Matcha Tokyo Shibuya Miyashita",
+            "to_name": "Shibuya Sky Observation Deck",
+            "distance_km": 0.5,
+            "duration_min": 7,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 7 phút (0.5 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.662000%2C139.702000&destination=35.658400%2C139.702200&travelmode=walking",
+            "polyline": [
+              [
+                35.662,
+                139.702
+              ],
+              [
+                35.6584,
+                139.7022
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.0901,
+          "island_z": -0.1727
+        },
+        {
+          "slot_id": "tk_d1_s6",
+          "day": 1,
+          "order": 6,
+          "start_time": "16:30",
+          "end_time": "18:15",
+          "label": "Hoàng hôn Shibuya Sky",
+          "category": "sunset",
+          "time_of_day": "sunset",
+          "primary": {
+            "place_id": "tk_s1",
+            "name": "Shibuya Sky Observation Deck",
+            "category": "sunset",
+            "lat": 35.6584,
+            "lon": 139.7022,
+            "address": "Shibuya Scramble Square 46F, Tokyo",
+            "rating": 4.7,
+            "review_count": 26500,
+            "price_level": "$$$",
+            "estimated_cost_vnd": "420k",
+            "opening_hours": "",
+            "signature_items": [
+              "Hoàng hôn nhìn thấy núi Phú Sĩ",
+              "Góc thang cuốn kính"
+            ],
+            "vibe_tags": [
+              "Biểu tượng TikTok",
+              "Hoàng hôn 360°"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.98,
+            "social_reason": "Điểm ngắm hoàng hôn đẹp nhất Tokyo, nối thẳng xuống từ Miyashita Park chỉ 5 phút đi bộ",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Shibuya Sky Observation Deck — Điểm ngắm hoàng hôn đẹp nhất Tokyo, nối thẳng xuống từ Miyashita Park chỉ 5 phút đi bộ",
+                "snippet": "Must-try: Hoàng hôn nhìn thấy núi Phú Sĩ, Góc thang cuốn kính",
+                "url": "https://www.google.com/maps/search/?api=1&query=35.658400,139.702200",
+                "buzz_tags": [
+                  "Biểu tượng TikTok",
+                  "Hoàng hôn 360°"
+                ],
+                "viral_score": 0.98
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=35.658400,139.702200",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Đi bộ thẳng 5 phút là tới tháp kính 46 tầng, ngắm toàn cảnh Tokyo chuyển sắc hoàng hôn và giao lộ Shibuya bên dưới.",
+          "insider_tip": "Đặt vé khung giờ sunset trước 2 tuần và nhớ cất mũ vào tủ locker trước khi lên mái.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "tk_n1",
+                "name": "Nakameguro Riverside & Starbucks Reserve Roastery",
+                "category": "nightlife",
+                "lat": 35.6492,
+                "lon": 139.6927,
+                "address": "2-19-23 Aobadai, Meguro, Tokyo",
+                "rating": 4.6,
+                "review_count": 9820,
+                "price_level": "$$",
+                "estimated_cost_vnd": "180k–280k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Cocktail Espresso Martini",
+                  "Dạo kênh đèn lồng"
+                ],
+                "vibe_tags": [
+                  "Cozy đêm",
+                  "Vibe Animal Crossing",
+                  "Chốt tuyến Nam"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.92,
+                "social_reason": "Đi thẳng tiếp về phía Nam tới bờ kênh Nakameguro lung linh đèn vàng siêu ấm cúng",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Nakameguro Riverside & Starbucks Reserve Roastery — Đi thẳng tiếp về phía Nam tới bờ kênh Nakameguro lung linh đèn vàng siêu ấm cúng",
+                    "snippet": "Must-try: Cocktail Espresso Martini, Dạo kênh đèn lồng",
+                    "url": "https://www.google.com/maps/search/?api=1&query=35.649200,139.692700",
+                    "buzz_tags": [
+                      "Cozy đêm",
+                      "Vibe Animal Crossing",
+                      "Chốt tuyến Nam"
+                    ],
+                    "viral_score": 0.92
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=35.649200,139.692700",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Trời nhiều mây thì xuống thẳng Starbucks Reserve Roastery bên bờ kênh chill",
+              "distance_from_primary_km": 1.34,
+              "extra_minutes": 4
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "tk_s1",
+            "to_place_id": "tk_d1",
+            "from_name": "Shibuya Sky Observation Deck",
+            "to_name": "Uobei Genki Sushi / Gyukatsu Motomura Shibuya",
+            "distance_km": 0.23,
+            "duration_min": 3,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 3 phút (0.2 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.658400%2C139.702200&destination=35.657900%2C139.700300&travelmode=walking",
+            "polyline": [
+              [
+                35.6584,
+                139.7022
+              ],
+              [
+                35.6579,
+                139.7003
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.0827,
+          "island_z": 0.0671
+        },
+        {
+          "slot_id": "tk_d1_s7",
+          "day": 1,
+          "order": 7,
+          "start_time": "18:45",
+          "end_time": "20:15",
+          "label": "Ăn tối Gyukatsu nướng đá",
+          "category": "dinner",
+          "time_of_day": "night",
+          "primary": {
+            "place_id": "tk_d1",
+            "name": "Uobei Genki Sushi / Gyukatsu Motomura Shibuya",
+            "category": "dinner",
+            "lat": 35.6579,
+            "lon": 139.7003,
+            "address": "Shibuya Center, Tokyo",
+            "rating": 4.6,
+            "review_count": 6230,
+            "price_level": "$$",
+            "estimated_cost_vnd": "260k–380k",
+            "opening_hours": "",
+            "signature_items": [
+              "Bò Gyukatsu nướng đá tại bàn",
+              "Sốt mù tạt mật ong"
+            ],
+            "vibe_tags": [
+              "Top Google Maps",
+              "Hot TikTok"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.93,
+            "social_reason": "Bò tẩm bột chiên giòn tự áp chảo đá nóng, ngay dưới chân khu Shibuya",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Uobei Genki Sushi / Gyukatsu Motomura Shibuya — Bò tẩm bột chiên giòn tự áp chảo đá nóng, ngay dưới chân khu Shibuya",
+                "snippet": "Must-try: Bò Gyukatsu nướng đá tại bàn, Sốt mù tạt mật ong",
+                "url": "https://www.google.com/maps/search/?api=1&query=35.657900,139.700300",
+                "buzz_tags": [
+                  "Top Google Maps",
+                  "Hot TikTok"
+                ],
+                "viral_score": 0.93
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=35.657900,139.700300",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Ngay dưới chân Shibuya, tự tay áp chảo từng miếng bò Wagyu chín vừa tới trên bếp đá mini nóng hổi.",
+          "insider_tip": "Đi khung 18h45 hoặc đặt hàng chờ sớm để đỡ đợi lâu.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "tk_l1",
+                "name": "Afuri Ramen Harajuku / Shibuya",
+                "category": "lunch",
+                "lat": 35.6626,
+                "lon": 139.7016,
+                "address": "Dogenzaka / Jingumae, Shibuya, Tokyo",
+                "rating": 4.5,
+                "review_count": 4890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "220k–290k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Yuzu Shio Ramen thanh mát",
+                  "Cơm thịt xá xíu nướng"
+                ],
+                "vibe_tags": [
+                  "Top Google Maps",
+                  "Hot TikTok"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.92,
+                "social_reason": "Ramen nước dùng thanh hương quýt Yuzu cực cuốn, đúng trên đường xuống Shibuya",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Afuri Ramen Harajuku / Shibuya — Ramen nước dùng thanh hương quýt Yuzu cực cuốn, đúng trên đường xuống Shibuya",
+                    "snippet": "Must-try: Yuzu Shio Ramen thanh mát, Cơm thịt xá xíu nướng",
+                    "url": "https://www.google.com/maps/search/?api=1&query=35.662600,139.701600",
+                    "buzz_tags": [
+                      "Top Google Maps",
+                      "Hot TikTok"
+                    ],
+                    "viral_score": 0.92
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662600,139.701600",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Ăn nhanh tô ramen nóng nếu hàng chờ quá dài",
+              "distance_from_primary_km": 0.54,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "tk_d1",
+            "to_place_id": "tk_n1",
+            "from_name": "Uobei Genki Sushi / Gyukatsu Motomura Shibuya",
+            "to_name": "Nakameguro Riverside & Starbucks Reserve Roastery",
+            "distance_km": 1.48,
+            "duration_min": 20,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 20 phút (1.5 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=35.657900%2C139.700300&destination=35.649200%2C139.692700&travelmode=walking",
+            "polyline": [
+              [
+                35.6579,
+                139.7003
+              ],
+              [
+                35.6492,
+                139.6927
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.1601,
+          "island_z": 0.0816
+        },
+        {
+          "slot_id": "tk_d1_s8",
+          "day": 1,
+          "order": 8,
+          "start_time": "20:45",
+          "end_time": "22:00",
+          "label": "Dạo bờ kênh Nakameguro đêm",
+          "category": "nightlife",
+          "time_of_day": "night",
+          "primary": {
+            "place_id": "tk_n1",
+            "name": "Nakameguro Riverside & Starbucks Reserve Roastery",
+            "category": "nightlife",
+            "lat": 35.6492,
+            "lon": 139.6927,
+            "address": "2-19-23 Aobadai, Meguro, Tokyo",
+            "rating": 4.6,
+            "review_count": 9820,
+            "price_level": "$$",
+            "estimated_cost_vnd": "180k–280k",
+            "opening_hours": "",
+            "signature_items": [
+              "Cocktail Espresso Martini",
+              "Dạo kênh đèn lồng"
+            ],
+            "vibe_tags": [
+              "Cozy đêm",
+              "Vibe Animal Crossing",
+              "Chốt tuyến Nam"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.92,
+            "social_reason": "Đi thẳng tiếp về phía Nam tới bờ kênh Nakameguro lung linh đèn vàng siêu ấm cúng",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Nakameguro Riverside & Starbucks Reserve Roastery — Đi thẳng tiếp về phía Nam tới bờ kênh Nakameguro lung linh đèn vàng siêu ấm cúng",
+                "snippet": "Must-try: Cocktail Espresso Martini, Dạo kênh đèn lồng",
+                "url": "https://www.google.com/maps/search/?api=1&query=35.649200,139.692700",
+                "buzz_tags": [
+                  "Cozy đêm",
+                  "Vibe Animal Crossing",
+                  "Chốt tuyến Nam"
+                ],
+                "viral_score": 0.92
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=35.649200,139.692700",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Đi tiếp 1 trạm về phía Nam là tới bờ kênh rợp cây và đèn vàng ấm áp chuẩn vibe đảo Animal Crossing ban đêm.",
+          "insider_tip": "Lên tầng 3 Starbucks Reserve Roastery có ban công nhìn thẳng xuống hàng cây bên kênh.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "tk_ac1",
+                "name": "The Matcha Tokyo Shibuya Miyashita",
+                "category": "afternoon_cafe",
+                "lat": 35.662,
+                "lon": 139.702,
+                "address": "MIYASHITA PARK, Shibuya, Tokyo",
+                "rating": 4.6,
+                "review_count": 2150,
+                "price_level": "$$",
+                "estimated_cost_vnd": "110k–160k",
+                "opening_hours": "",
+                "signature_items": [
+                  "100% Organic Matcha Latte",
+                  "Kem mềm Matcha"
+                ],
+                "vibe_tags": [
+                  "Trend Matcha",
+                  "Hot TikTok",
+                  "Công viên tầng mái"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.94,
+                "social_reason": "Matcha đánh tay tại quầy ngay khu công viên trên cao Miyashita Park",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review The Matcha Tokyo Shibuya Miyashita — Matcha đánh tay tại quầy ngay khu công viên trên cao Miyashita Park",
+                    "snippet": "Must-try: 100% Organic Matcha Latte, Kem mềm Matcha",
+                    "url": "https://www.google.com/maps/search/?api=1&query=35.662000,139.702000",
+                    "buzz_tags": [
+                      "Trend Matcha",
+                      "Hot TikTok",
+                      "Công viên tầng mái"
+                    ],
+                    "viral_score": 0.94
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662000,139.702000",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Dạo khu Miyashita Yokocho ngay Shibuya nếu không muốn đi thêm 1 trạm tàu",
+              "distance_from_primary_km": 1.65,
+              "extra_minutes": 5
+            }
+          ],
+          "route_to_next": null,
+          "island_x": -0.72,
+          "island_z": 0.72
+        }
+      ]
+    }
+  ],
+  "crew_log": [
+    {
+      "timestamp": "2026-12-29T02:26:32.479387+00:00",
+      "agent": "Mochi",
+      "role": "Social Scout",
+      "emoji": "🍡",
+      "phase": "scout",
+      "message": "Gom các điểm đang hot nhất Tokyo trên TikTok: Koffee Mameya, The Matcha Tokyo, Shibuya Sky & Gyukatsu.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.479389+00:00",
+      "agent": "Bento",
+      "role": "Map Scout",
+      "emoji": "🍱",
+      "phase": "scout",
+      "message": "Kiểm tra toạ độ dọc hành lang Harajuku – Shibuya – Meguro trên bản đồ.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.479390+00:00",
+      "agent": "Kuro",
+      "role": "Verifier",
+      "emoji": "🔍",
+      "phase": "verify",
+      "message": "Xác thực 9 điểm chuẩn 4.4★–4.7★, đảm bảo mọi quán đều mở cửa trong ngày.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.479391+00:00",
+      "agent": "Pip",
+      "role": "Itinerary Planner",
+      "emoji": "🗺️",
+      "phase": "plan",
+      "message": "Lên lịch 8 chặng đủ bữa & cafe kèm backup tránh xếp hàng dài.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.479392+00:00",
+      "agent": "Tama",
+      "role": "Route Navigator",
+      "emoji": "🧭",
+      "phase": "route",
+      "message": "Đạt 98% độ tuyến tính Bắc → Nam, không một bước quay đầu!",
+      "detail": {}
+    }
+  ],
+  "data_sources": [
+    "OpenStreetMap",
+    "OSRM Routing",
+    "TikTok / MXH Scout",
+    "PokoTrip Verified Gems"
+  ],
+  "llm_provider_used": "curated_showcase"
+}

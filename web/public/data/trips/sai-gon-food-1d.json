@@ -1,0 +1,1086 @@
+{
+  "trip_id": "sai-gon-food-1d",
+  "title": "Sài Gòn 1 Ngày: Ăn Sập, Cafe Chung Cư & Hoàng Hôn Waterbus",
+  "subtitle": "Tuyến đường thẳng gọn từ Q.3 xuôi trung tâm Q.1 ra thẳng Bến Bạch Đằng & Phố Nhật.",
+  "destination": "Sài Gòn",
+  "created_at": "2026-12-29T02:26:32.479168+00:00",
+  "center": {
+    "destination": "Sài Gòn",
+    "display_name": "Thành phố Hồ Chí Minh, Việt Nam",
+    "lat": 10.7769,
+    "lon": 106.7009,
+    "country_code": "vn",
+    "bbox": []
+  },
+  "island_theme": "sunny_street",
+  "vibes": [
+    "hot_tiktok",
+    "local_food",
+    "cozy_cafe",
+    "nightlife"
+  ],
+  "budget": "moderate",
+  "transport": "walk",
+  "days": [
+    {
+      "day": 1,
+      "title": "Sài Gòn 1 Ngày: Tuyến Tây → Đông ra Sông Sài Gòn & Phố Nhật",
+      "theme_summary": "Xuất phát từ Phở Hòa Q.3, lướt qua đường sách, cà phê cầu thang xoắn, ăn trưa Michelin, ngắm hoàng hôn Waterbus 15k và chốt tối ở Phố Nhật — toàn bộ đi xuôi 1 chiều!",
+      "total_distance_km": 5.38,
+      "linearity_score": 84,
+      "route_flow_summary": "Tuyến chéo Bắc → Nam, Tây → Đông · 84% tuyến tính · Gọn theo cụm khu vực",
+      "estimated_budget": "500k – 850k / người",
+      "slots": [
+        {
+          "slot_id": "sg_d1_s1",
+          "day": 1,
+          "order": 1,
+          "start_time": "07:30",
+          "end_time": "08:30",
+          "label": "Ăn sáng Phở Michelin",
+          "category": "breakfast",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "sg_b1",
+            "name": "Phở Hòa Pasteur",
+            "category": "breakfast",
+            "lat": 10.7852,
+            "lon": 106.6889,
+            "address": "260C Pasteur, P.8, Q.3, TP.HCM",
+            "rating": 4.4,
+            "review_count": 7120,
+            "price_level": "$$",
+            "estimated_cost_vnd": "75k–95k",
+            "opening_hours": "",
+            "signature_items": [
+              "Phở tái nạm gầu",
+              "Bánh quẩy & trà đá"
+            ],
+            "vibe_tags": [
+              "Michelin Bib Gourmand",
+              "Top Google Maps"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.88,
+            "social_reason": "Tiệm phở trứ danh quận 3, điểm xuất phát hoàn hảo đầu tuyến Tây → Đông",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Phở Hòa Pasteur — Tiệm phở trứ danh quận 3, điểm xuất phát hoàn hảo đầu tuyến Tây → Đông",
+                "snippet": "Must-try: Phở tái nạm gầu, Bánh quẩy & trà đá",
+                "url": "https://www.google.com/maps/search/?api=1&query=10.785200,106.688900",
+                "buzz_tags": [
+                  "Michelin Bib Gourmand",
+                  "Top Google Maps"
+                ],
+                "viral_score": 0.88
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=10.785200,106.688900",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Khởi động nhẹ nhàng ở Q.3 bằng tô phở nước dùng đậm đà chuẩn danh sách Michelin Bib Gourmand.",
+          "insider_tip": "Gọi thêm đĩa giá trụng và chén hành trần cho chuẩn gu Sài Gòn.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "sg_b2",
+                "name": "Bánh Mì Huynh Hoa",
+                "category": "breakfast",
+                "lat": 10.7712,
+                "lon": 106.6924,
+                "address": "26 Lê Thị Riêng, Q.1, TP.HCM",
+                "rating": 4.5,
+                "review_count": 8400,
+                "price_level": "$",
+                "estimated_cost_vnd": "68k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Bánh mì ổ đầy ụ pate bơ",
+                  "Chả lụa jambon"
+                ],
+                "vibe_tags": [
+                  "Hot TikTok",
+                  "Ổ bánh mì khổng lồ"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.93,
+                "social_reason": "Bánh mì ngập nhân viral toàn cầu, tiện ghé mua ăn sáng gọn lẹ",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Bánh Mì Huynh Hoa — Bánh mì ngập nhân viral toàn cầu, tiện ghé mua ăn sáng gọn lẹ",
+                    "snippet": "Must-try: Bánh mì ổ đầy ụ pate bơ, Chả lụa jambon",
+                    "url": "https://www.google.com/maps/search/?api=1&query=10.771200,106.692400",
+                    "buzz_tags": [
+                      "Hot TikTok",
+                      "Ổ bánh mì khổng lồ"
+                    ],
+                    "viral_score": 0.93
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=10.771200,106.692400",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Thích ăn nhanh mang đi: Bánh Mì Huynh Hoa ngập nhân siêu hot",
+              "distance_from_primary_km": 1.6,
+              "extra_minutes": 5
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "sg_b1",
+            "to_place_id": "sg_a1",
+            "from_name": "Phở Hòa Pasteur",
+            "to_name": "Đường Sách Nguyễn Văn Bình & Bưu Điện Thành Phố",
+            "distance_km": 1.68,
+            "duration_min": 22,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 22 phút (1.7 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=10.785200%2C106.688900&destination=10.779800%2C106.699900&travelmode=walking",
+            "polyline": [
+              [
+                10.7852,
+                106.6889
+              ],
+              [
+                10.7798,
+                106.6999
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.72,
+          "island_z": -0.72
+        },
+        {
+          "slot_id": "sg_d1_s2",
+          "day": 1,
+          "order": 2,
+          "start_time": "09:00",
+          "end_time": "10:15",
+          "label": "Dạo Đường Sách & Bưu Điện",
+          "category": "activity",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "sg_a1",
+            "name": "Đường Sách Nguyễn Văn Bình & Bưu Điện Thành Phố",
+            "category": "activity",
+            "lat": 10.7798,
+            "lon": 106.6999,
+            "address": "Nguyễn Văn Bình, Bến Nghé, Q.1",
+            "rating": 4.7,
+            "review_count": 15200,
+            "price_level": "$",
+            "estimated_cost_vnd": "0đ",
+            "opening_hours": "",
+            "signature_items": [
+              "Dạo tiệm sách indie",
+              "Gửi bưu thiếp cổ"
+            ],
+            "vibe_tags": [
+              "Bóng mát cây xanh",
+              "Đi bộ cực thích"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.86,
+            "social_reason": "Chỉ cách Okkio vài phút di chuyển, rợp bóng cây và đầy góc chụp ảnh cute",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Đường Sách Nguyễn Văn Bình & Bưu Điện Thành Phố — Chỉ cách Okkio vài phút di chuyển, rợp bóng cây và đầy góc chụp ảnh cute",
+                "snippet": "Must-try: Dạo tiệm sách indie, Gửi bưu thiếp cổ",
+                "url": "https://www.google.com/maps/search/?api=1&query=10.779800,106.699900",
+                "buzz_tags": [
+                  "Bóng mát cây xanh",
+                  "Đi bộ cực thích"
+                ],
+                "viral_score": 0.86
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=10.779800,106.699900",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Xuôi từ Pasteur xuống trung tâm Q.1 chỉ 5 phút, buổi sáng đường sách mát rượi và cực nhiều góc cute.",
+          "insider_tip": "Ghé quầy bưu thiếp vẽ tay làm kỷ niệm siêu dễ thương.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "sg_c2",
+                "name": "Little Hanoi Egg Coffee Yersin",
+                "category": "coffee",
+                "lat": 10.7689,
+                "lon": 106.6968,
+                "address": "119/5 Yersin, Q.1, TP.HCM",
+                "rating": 4.8,
+                "review_count": 4320,
+                "price_level": "$$",
+                "estimated_cost_vnd": "55k–85k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Cà phê trứng truyền thống",
+                  "Bánh mì bơ mật ong"
+                ],
+                "vibe_tags": [
+                  "Top Google Maps 4.8★",
+                  "Hidden hẻm"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.91,
+                "social_reason": "Đạt 4.8★ trên Google Maps, không gian gỗ ấm áp yên tĩnh nếu Okkio đông",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Little Hanoi Egg Coffee Yersin — Đạt 4.8★ trên Google Maps, không gian gỗ ấm áp yên tĩnh nếu Okkio đông",
+                    "snippet": "Must-try: Cà phê trứng truyền thống, Bánh mì bơ mật ong",
+                    "url": "https://www.google.com/maps/search/?api=1&query=10.768900,106.696800",
+                    "buzz_tags": [
+                      "Top Google Maps 4.8★",
+                      "Hidden hẻm"
+                    ],
+                    "viral_score": 0.91
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=10.768900,106.696800",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Trời nắng gắt hoặc mưa thì chui thẳng vào quán cafe trứng 4.8★",
+              "distance_from_primary_km": 1.26,
+              "extra_minutes": 4
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "sg_a1",
+            "to_place_id": "sg_c1",
+            "from_name": "Đường Sách Nguyễn Văn Bình & Bưu Điện Thành Phố",
+            "to_name": "Okkio Caffe Xuân Thủy / Lê Lợi",
+            "distance_km": 0.91,
+            "duration_min": 12,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 12 phút (0.9 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=10.779800%2C106.699900&destination=10.773400%2C106.701400&travelmode=walking",
+            "polyline": [
+              [
+                10.7798,
+                106.6999
+              ],
+              [
+                10.7734,
+                106.7014
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.16,
+          "island_z": -0.1524
+        },
+        {
+          "slot_id": "sg_d1_s3",
+          "day": 1,
+          "order": 3,
+          "start_time": "10:30",
+          "end_time": "11:45",
+          "label": "Cà phê sáng cầu thang xoắn",
+          "category": "coffee",
+          "time_of_day": "midday",
+          "primary": {
+            "place_id": "sg_c1",
+            "name": "Okkio Caffe Xuân Thủy / Lê Lợi",
+            "category": "coffee",
+            "lat": 10.7734,
+            "lon": 106.7014,
+            "address": "120–122 Lê Lợi, Q.1, TP.HCM",
+            "rating": 4.6,
+            "review_count": 2190,
+            "price_level": "$$",
+            "estimated_cost_vnd": "75k–115k",
+            "opening_hours": "",
+            "signature_items": [
+              "Egg Coffee béo mịn",
+              "Cold Brew cam quế"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "Cầu thang xoắn retro",
+              "Specialty"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.94,
+            "social_reason": "Góc cầu thang xoắn & cửa kính Sài Gòn cực nghệ, điểm sáng mạng xã hội",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Okkio Caffe Xuân Thủy / Lê Lợi — Góc cầu thang xoắn & cửa kính Sài Gòn cực nghệ, điểm sáng mạng xã hội",
+                "snippet": "Must-try: Egg Coffee béo mịn, Cold Brew cam quế",
+                "url": "https://www.google.com/maps/search/?api=1&query=10.773400,106.701400",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "Cầu thang xoắn retro",
+                  "Specialty"
+                ],
+                "viral_score": 0.94
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=10.773400,106.701400",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Đi thẳng xuống trục Lê Lợi, thưởng thức cà phê trứng béo mịn và check-in góc cầu thang xoắn viral TikTok.",
+          "insider_tip": "Chọn bàn sát ban công tầng trên nhìn xuống đại lộ Lê Lợi rất đẹp.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "sg_c2",
+                "name": "Little Hanoi Egg Coffee Yersin",
+                "category": "coffee",
+                "lat": 10.7689,
+                "lon": 106.6968,
+                "address": "119/5 Yersin, Q.1, TP.HCM",
+                "rating": 4.8,
+                "review_count": 4320,
+                "price_level": "$$",
+                "estimated_cost_vnd": "55k–85k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Cà phê trứng truyền thống",
+                  "Bánh mì bơ mật ong"
+                ],
+                "vibe_tags": [
+                  "Top Google Maps 4.8★",
+                  "Hidden hẻm"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.91,
+                "social_reason": "Đạt 4.8★ trên Google Maps, không gian gỗ ấm áp yên tĩnh nếu Okkio đông",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Little Hanoi Egg Coffee Yersin — Đạt 4.8★ trên Google Maps, không gian gỗ ấm áp yên tĩnh nếu Okkio đông",
+                    "snippet": "Must-try: Cà phê trứng truyền thống, Bánh mì bơ mật ong",
+                    "url": "https://www.google.com/maps/search/?api=1&query=10.768900,106.696800",
+                    "buzz_tags": [
+                      "Top Google Maps 4.8★",
+                      "Hidden hẻm"
+                    ],
+                    "viral_score": 0.91
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=10.768900,106.696800",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Quán chính kín bàn thì ghé Little Hanoi Egg Coffee 4.8★ ngay gần",
+              "distance_from_primary_km": 0.71,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "sg_c1",
+            "to_place_id": "sg_l1",
+            "from_name": "Okkio Caffe Xuân Thủy / Lê Lợi",
+            "to_name": "Cơm Tấm Ba Ghiền / Bếp Mẹ Ỉn",
+            "distance_km": 0.44,
+            "duration_min": 6,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 6 phút (0.4 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=10.773400%2C106.701400&destination=10.772800%2C106.698200&travelmode=walking",
+            "polyline": [
+              [
+                10.7734,
+                106.7014
+              ],
+              [
+                10.7728,
+                106.6982
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.28,
+          "island_z": 0.5203
+        },
+        {
+          "slot_id": "sg_d1_s4",
+          "day": 1,
+          "order": 4,
+          "start_time": "12:00",
+          "end_time": "13:30",
+          "label": "Ăn trưa Bếp Mẹ Ỉn",
+          "category": "lunch",
+          "time_of_day": "midday",
+          "primary": {
+            "place_id": "sg_l1",
+            "name": "Cơm Tấm Ba Ghiền / Bếp Mẹ Ỉn",
+            "category": "lunch",
+            "lat": 10.7728,
+            "lon": 106.6982,
+            "address": "136/9 Lê Thánh Tôn, Q.1, TP.HCM",
+            "rating": 4.6,
+            "review_count": 4850,
+            "price_level": "$$",
+            "estimated_cost_vnd": "120k–190k",
+            "opening_hours": "",
+            "signature_items": [
+              "Bánh xèo giòn rụm",
+              "Cơm chiên trái thơm"
+            ],
+            "vibe_tags": [
+              "Michelin Selected",
+              "Top Google Maps",
+              "Hot TikTok"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.92,
+            "social_reason": "Hẻm nhỏ ngay cạnh chợ Bến Thành, đồ Việt chuẩn vị lại trang trí cực xinh",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Cơm Tấm Ba Ghiền / Bếp Mẹ Ỉn — Hẻm nhỏ ngay cạnh chợ Bến Thành, đồ Việt chuẩn vị lại trang trí cực xinh",
+                "snippet": "Must-try: Bánh xèo giòn rụm, Cơm chiên trái thơm",
+                "url": "https://www.google.com/maps/search/?api=1&query=10.772800,106.698200",
+                "buzz_tags": [
+                  "Michelin Selected",
+                  "Top Google Maps",
+                  "Hot TikTok"
+                ],
+                "viral_score": 0.92
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=10.772800,106.698200",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Đi bộ 4 phút từ Okkio qua con hẻm nhỏ xinh cạnh chợ Bến Thành, cơm Việt chuẩn vị siêu đưa cơm.",
+          "insider_tip": "Món bánh xèo giòn và cơm chiên trái thơm là best-seller.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "sg_l2",
+                "name": "Bún Thịt Nướng Kiều Bảo",
+                "category": "lunch",
+                "lat": 10.7745,
+                "lon": 106.6941,
+                "address": "139 Đề Thám, Q.1, TP.HCM",
+                "rating": 4.5,
+                "review_count": 1920,
+                "price_level": "$",
+                "estimated_cost_vnd": "55k–75k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Bún thịt nướng chả giò đầy đủ",
+                  "Trà tắc"
+                ],
+                "vibe_tags": [
+                  "Ngon bổ rẻ",
+                  "Quán local"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.79,
+                "social_reason": "Lựa chọn nhanh gọn, tiết kiệm hơn hẳn ngay trung tâm Q.1",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Bún Thịt Nướng Kiều Bảo — Lựa chọn nhanh gọn, tiết kiệm hơn hẳn ngay trung tâm Q.1",
+                    "snippet": "Must-try: Bún thịt nướng chả giò đầy đủ, Trà tắc",
+                    "url": "https://www.google.com/maps/search/?api=1&query=10.774500,106.694100",
+                    "buzz_tags": [
+                      "Ngon bổ rẻ",
+                      "Quán local"
+                    ],
+                    "viral_score": 0.79
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=10.774500,106.694100",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Lựa chọn ngon-bổ-rẻ dưới 70k: Bún Thịt Nướng Kiều Bảo",
+              "distance_from_primary_km": 0.49,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "sg_l1",
+            "to_place_id": "sg_ac1",
+            "from_name": "Cơm Tấm Ba Ghiền / Bếp Mẹ Ỉn",
+            "to_name": "Katinat / Sori Cafe & More (Chung cư Tôn Thất Đạm)",
+            "distance_km": 0.8,
+            "duration_min": 11,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 11 phút (0.8 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=10.772800%2C106.698200&destination=10.771500%2C106.703900&travelmode=walking",
+            "polyline": [
+              [
+                10.7728,
+                106.6982
+              ],
+              [
+                10.7715,
+                106.7039
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.024,
+          "island_z": 0.5834
+        },
+        {
+          "slot_id": "sg_d1_s5",
+          "day": 1,
+          "order": 5,
+          "start_time": "14:30",
+          "end_time": "16:15",
+          "label": "Cafe chung cư cũ chill chiều",
+          "category": "afternoon_cafe",
+          "time_of_day": "afternoon",
+          "primary": {
+            "place_id": "sg_ac1",
+            "name": "Katinat / Sori Cafe & More (Chung cư Tôn Thất Đạm)",
+            "category": "afternoon_cafe",
+            "lat": 10.7715,
+            "lon": 106.7039,
+            "address": "14 Tôn Thất Đạm, Q.1, TP.HCM",
+            "rating": 4.6,
+            "review_count": 1680,
+            "price_level": "$$",
+            "estimated_cost_vnd": "70k–110k",
+            "opening_hours": "",
+            "signature_items": [
+              "Matcha kem cheese",
+              "Bánh tiramisu"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "Chung cư cũ",
+              "Chill chiều"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.91,
+            "social_reason": "Nằm ngay trục hướng ra sông Sài Gòn, cực kỳ tiện nối sang Bến Bạch Đằng",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Katinat / Sori Cafe & More (Chung cư Tôn Thất Đạm) — Nằm ngay trục hướng ra sông Sài Gòn, cực kỳ tiện nối sang Bến Bạch Đằng",
+                "snippet": "Must-try: Matcha kem cheese, Bánh tiramisu",
+                "url": "https://www.google.com/maps/search/?api=1&query=10.771500,106.703900",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "Chung cư cũ",
+                  "Chill chiều"
+                ],
+                "viral_score": 0.91
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=10.771500,106.703900",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Tiếp tục đi về phía Đông tới chung cư Tôn Thất Đạm tránh nắng đầu giờ chiều, nạp matcha mát lạnh.",
+          "insider_tip": "Nằm sát bờ sông nên 16h30 bước ra Bến Bạch Đằng chỉ mất 4 phút đi bộ.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "sg_c2",
+                "name": "Little Hanoi Egg Coffee Yersin",
+                "category": "coffee",
+                "lat": 10.7689,
+                "lon": 106.6968,
+                "address": "119/5 Yersin, Q.1, TP.HCM",
+                "rating": 4.8,
+                "review_count": 4320,
+                "price_level": "$$",
+                "estimated_cost_vnd": "55k–85k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Cà phê trứng truyền thống",
+                  "Bánh mì bơ mật ong"
+                ],
+                "vibe_tags": [
+                  "Top Google Maps 4.8★",
+                  "Hidden hẻm"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.91,
+                "social_reason": "Đạt 4.8★ trên Google Maps, không gian gỗ ấm áp yên tĩnh nếu Okkio đông",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Little Hanoi Egg Coffee Yersin — Đạt 4.8★ trên Google Maps, không gian gỗ ấm áp yên tĩnh nếu Okkio đông",
+                    "snippet": "Must-try: Cà phê trứng truyền thống, Bánh mì bơ mật ong",
+                    "url": "https://www.google.com/maps/search/?api=1&query=10.768900,106.696800",
+                    "buzz_tags": [
+                      "Top Google Maps 4.8★",
+                      "Hidden hẻm"
+                    ],
+                    "viral_score": 0.91
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=10.768900,106.696800",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Đổi sang không gian gỗ ấm áp yên tĩnh hơn",
+              "distance_from_primary_km": 0.83,
+              "extra_minutes": 3
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "sg_ac1",
+            "to_place_id": "sg_s1",
+            "from_name": "Katinat / Sori Cafe & More (Chung cư Tôn Thất Đạm)",
+            "to_name": "Công Viên Bến Bạch Đằng & Waterbus Hoàng Hôn",
+            "distance_km": 0.5,
+            "duration_min": 7,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 7 phút (0.5 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=10.771500%2C106.703900&destination=10.773600%2C106.706900&travelmode=walking",
+            "polyline": [
+              [
+                10.7715,
+                106.7039
+              ],
+              [
+                10.7736,
+                106.7069
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.48,
+          "island_z": 0.72
+        },
+        {
+          "slot_id": "sg_d1_s6",
+          "day": 1,
+          "order": 6,
+          "start_time": "16:45",
+          "end_time": "18:15",
+          "label": "Hoàng hôn Waterbus 15k",
+          "category": "sunset",
+          "time_of_day": "sunset",
+          "primary": {
+            "place_id": "sg_s1",
+            "name": "Công Viên Bến Bạch Đằng & Waterbus Hoàng Hôn",
+            "category": "sunset",
+            "lat": 10.7736,
+            "lon": 106.7069,
+            "address": "2 Tôn Đức Thắng, Q.1, TP.HCM",
+            "rating": 4.6,
+            "review_count": 9800,
+            "price_level": "$",
+            "estimated_cost_vnd": "15k–30k",
+            "opening_hours": "",
+            "signature_items": [
+              "Đi Waterbus 15k ngắm Landmark 81",
+              "Hóng gió sông"
+            ],
+            "vibe_tags": [
+              "Hot TikTok 15k",
+              "Hoàng hôn cực phẩm"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.95,
+            "social_reason": "Trend đi Waterbus 15k ngắm hoàng hôn cực hot trên TikTok, thẳng trục ra bờ sông",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Công Viên Bến Bạch Đằng & Waterbus Hoàng Hôn — Trend đi Waterbus 15k ngắm hoàng hôn cực hot trên TikTok, thẳng trục ra bờ sông",
+                "snippet": "Must-try: Đi Waterbus 15k ngắm Landmark 81, Hóng gió sông",
+                "url": "https://www.google.com/maps/search/?api=1&query=10.773600,106.706900",
+                "buzz_tags": [
+                  "Hot TikTok 15k",
+                  "Hoàng hôn cực phẩm"
+                ],
+                "viral_score": 0.95
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=10.773600,106.706900",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Trend 15k cực hot trên TikTok: ngồi tàu buýt sông đón gió mát và ngắm hoàng hôn tím hồng sau Landmark 81.",
+          "insider_tip": "Đặt vé Waterbus online từ sáng để chắc suất chuyến 17h00.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "sg_ac1",
+                "name": "Katinat / Sori Cafe & More (Chung cư Tôn Thất Đạm)",
+                "category": "afternoon_cafe",
+                "lat": 10.7715,
+                "lon": 106.7039,
+                "address": "14 Tôn Thất Đạm, Q.1, TP.HCM",
+                "rating": 4.6,
+                "review_count": 1680,
+                "price_level": "$$",
+                "estimated_cost_vnd": "70k–110k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Matcha kem cheese",
+                  "Bánh tiramisu"
+                ],
+                "vibe_tags": [
+                  "Hot TikTok",
+                  "Chung cư cũ",
+                  "Chill chiều"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.91,
+                "social_reason": "Nằm ngay trục hướng ra sông Sài Gòn, cực kỳ tiện nối sang Bến Bạch Đằng",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Katinat / Sori Cafe & More (Chung cư Tôn Thất Đạm) — Nằm ngay trục hướng ra sông Sài Gòn, cực kỳ tiện nối sang Bến Bạch Đằng",
+                    "snippet": "Must-try: Matcha kem cheese, Bánh tiramisu",
+                    "url": "https://www.google.com/maps/search/?api=1&query=10.771500,106.703900",
+                    "buzz_tags": [
+                      "Hot TikTok",
+                      "Chung cư cũ",
+                      "Chill chiều"
+                    ],
+                    "viral_score": 0.91
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=10.771500,106.703900",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Ngồi cafe trên cao ngắm mưa nếu trời đổ cơn mưa chiều Sài Gòn",
+              "distance_from_primary_km": 0.4,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "sg_s1",
+            "to_place_id": "sg_d1",
+            "from_name": "Công Viên Bến Bạch Đằng & Waterbus Hoàng Hôn",
+            "to_name": "Ốc Đào Nguyễn Trãi / Quán Bụi Ngô Văn Năm",
+            "distance_km": 0.87,
+            "duration_min": 12,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 12 phút (0.9 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=10.773600%2C106.706900&destination=10.779600%2C106.705100&travelmode=walking",
+            "polyline": [
+              [
+                10.7736,
+                106.7069
+              ],
+              [
+                10.7796,
+                106.7051
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.72,
+          "island_z": 0.4993
+        },
+        {
+          "slot_id": "sg_d1_s7",
+          "day": 1,
+          "order": 7,
+          "start_time": "18:45",
+          "end_time": "20:15",
+          "label": "Ăn tối cơm nhà ấm cúng",
+          "category": "dinner",
+          "time_of_day": "night",
+          "primary": {
+            "place_id": "sg_d1",
+            "name": "Ốc Đào Nguyễn Trãi / Quán Bụi Ngô Văn Năm",
+            "category": "dinner",
+            "lat": 10.7796,
+            "lon": 106.7051,
+            "address": "19 Ngô Văn Năm, Bến Nghé, Q.1",
+            "rating": 4.6,
+            "review_count": 5120,
+            "price_level": "$$",
+            "estimated_cost_vnd": "180k–280k",
+            "opening_hours": "",
+            "signature_items": [
+              "Thịt kho trứng cút",
+              "Canh chua cá lóc",
+              "Gỏi bưởi"
+            ],
+            "vibe_tags": [
+              "Top Google Maps",
+              "Ấm cúng",
+              "Ngay gần bờ sông"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.9,
+            "social_reason": "Ngay sát trục Tôn Đức Thắng, không gian nhà gỗ cổ cực chill cho bữa tối",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Ốc Đào Nguyễn Trãi / Quán Bụi Ngô Văn Năm — Ngay sát trục Tôn Đức Thắng, không gian nhà gỗ cổ cực chill cho bữa tối",
+                "snippet": "Must-try: Thịt kho trứng cút, Canh chua cá lóc, Gỏi bưởi",
+                "url": "https://www.google.com/maps/search/?api=1&query=10.779600,106.705100",
+                "buzz_tags": [
+                  "Top Google Maps",
+                  "Ấm cúng",
+                  "Ngay gần bờ sông"
+                ],
+                "viral_score": 0.9
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=10.779600,106.705100",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Từ Bến Bạch Đằng rẽ thẳng vào Ngô Văn Năm, thưởng thức bữa tối cơm Việt tinh tế trong căn nhà gỗ ấm áp.",
+          "insider_tip": "Gỏi bưởi tôm thịt và thịt kho trứng ở đây được chấm 4.6★ Google Maps.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "sg_l1",
+                "name": "Cơm Tấm Ba Ghiền / Bếp Mẹ Ỉn",
+                "category": "lunch",
+                "lat": 10.7728,
+                "lon": 106.6982,
+                "address": "136/9 Lê Thánh Tôn, Q.1, TP.HCM",
+                "rating": 4.6,
+                "review_count": 4850,
+                "price_level": "$$",
+                "estimated_cost_vnd": "120k–190k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Bánh xèo giòn rụm",
+                  "Cơm chiên trái thơm"
+                ],
+                "vibe_tags": [
+                  "Michelin Selected",
+                  "Top Google Maps",
+                  "Hot TikTok"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.92,
+                "social_reason": "Hẻm nhỏ ngay cạnh chợ Bến Thành, đồ Việt chuẩn vị lại trang trí cực xinh",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Cơm Tấm Ba Ghiền / Bếp Mẹ Ỉn — Hẻm nhỏ ngay cạnh chợ Bến Thành, đồ Việt chuẩn vị lại trang trí cực xinh",
+                    "snippet": "Must-try: Bánh xèo giòn rụm, Cơm chiên trái thơm",
+                    "url": "https://www.google.com/maps/search/?api=1&query=10.772800,106.698200",
+                    "buzz_tags": [
+                      "Michelin Selected",
+                      "Top Google Maps",
+                      "Hot TikTok"
+                    ],
+                    "viral_score": 0.92
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=10.772800,106.698200",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Quay lại khu Bến Thành ăn thêm các món ăn vặt đêm",
+              "distance_from_primary_km": 1.07,
+              "extra_minutes": 3
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "sg_d1",
+            "to_place_id": "sg_n1",
+            "from_name": "Ốc Đào Nguyễn Trãi / Quán Bụi Ngô Văn Năm",
+            "to_name": "Phố Nhật Lê Thánh Tôn & Izakaya / Kem Matcha",
+            "distance_km": 0.18,
+            "duration_min": 2,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 2 phút (0.2 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=10.779600%2C106.705100&destination=10.779100%2C106.704200&travelmode=walking",
+            "polyline": [
+              [
+                10.7796,
+                106.7051
+              ],
+              [
+                10.7791,
+                106.7042
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.6393,
+          "island_z": -0.1777
+        },
+        {
+          "slot_id": "sg_d1_s8",
+          "day": 1,
+          "order": 8,
+          "start_time": "20:30",
+          "end_time": "22:00",
+          "label": "Dạo Phố Nhật & Kem Matcha",
+          "category": "nightlife",
+          "time_of_day": "night",
+          "primary": {
+            "place_id": "sg_n1",
+            "name": "Phố Nhật Lê Thánh Tôn & Izakaya / Kem Matcha",
+            "category": "nightlife",
+            "lat": 10.7791,
+            "lon": 106.7042,
+            "address": "Hẻm 15B Lê Thánh Tôn, Q.1, TP.HCM",
+            "rating": 4.6,
+            "review_count": 3600,
+            "price_level": "$$",
+            "estimated_cost_vnd": "120k–220k",
+            "opening_hours": "",
+            "signature_items": [
+              "Ramen đêm",
+              "Kem Matcha Nhật",
+              "Highball"
+            ],
+            "vibe_tags": [
+              "Hot TikTok",
+              "Vibe Tokyo giữa Sài Gòn",
+              "Đi bộ 2 phút"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.93,
+            "social_reason": "Đi bộ từ Quán Bụi sang chỉ 2 phút, hẻm đèn lồng siêu lung linh để chốt ngày!",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Phố Nhật Lê Thánh Tôn & Izakaya / Kem Matcha — Đi bộ từ Quán Bụi sang chỉ 2 phút, hẻm đèn lồng siêu lung linh để chốt ngày!",
+                "snippet": "Must-try: Ramen đêm, Kem Matcha Nhật, Highball",
+                "url": "https://www.google.com/maps/search/?api=1&query=10.779100,106.704200",
+                "buzz_tags": [
+                  "Hot TikTok",
+                  "Vibe Tokyo giữa Sài Gòn",
+                  "Đi bộ 2 phút"
+                ],
+                "viral_score": 0.93
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=10.779100,106.704200",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Đi bộ 2 phút từ Quán Bụi sang hẻm đèn lồng 15B Lê Thánh Tôn ăn kem matcha hoặc nhâm nhi highball chốt ngày!",
+          "insider_tip": "Hẻm đẹp nhất sau 20h30 khi đèn lồng đỏ bật sáng đồng loạt.",
+          "backups": [
+            {
+              "place": {
+                "place_id": "sg_s1",
+                "name": "Công Viên Bến Bạch Đằng & Waterbus Hoàng Hôn",
+                "category": "sunset",
+                "lat": 10.7736,
+                "lon": 106.7069,
+                "address": "2 Tôn Đức Thắng, Q.1, TP.HCM",
+                "rating": 4.6,
+                "review_count": 9800,
+                "price_level": "$",
+                "estimated_cost_vnd": "15k–30k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Đi Waterbus 15k ngắm Landmark 81",
+                  "Hóng gió sông"
+                ],
+                "vibe_tags": [
+                  "Hot TikTok 15k",
+                  "Hoàng hôn cực phẩm"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.95,
+                "social_reason": "Trend đi Waterbus 15k ngắm hoàng hôn cực hot trên TikTok, thẳng trục ra bờ sông",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Công Viên Bến Bạch Đằng & Waterbus Hoàng Hôn — Trend đi Waterbus 15k ngắm hoàng hôn cực hot trên TikTok, thẳng trục ra bờ sông",
+                    "snippet": "Must-try: Đi Waterbus 15k ngắm Landmark 81, Hóng gió sông",
+                    "url": "https://www.google.com/maps/search/?api=1&query=10.773600,106.706900",
+                    "buzz_tags": [
+                      "Hot TikTok 15k",
+                      "Hoàng hôn cực phẩm"
+                    ],
+                    "viral_score": 0.95
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=10.773600,106.706900",
+                "website": "",
+                "indoor": false
+              },
+              "reason": "Ra lại công viên bờ sông ngồi hóng gió đêm siêu thoáng",
+              "distance_from_primary_km": 0.68,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": null,
+          "island_x": 0.4407,
+          "island_z": -0.0325
+        }
+      ]
+    }
+  ],
+  "crew_log": [
+    {
+      "timestamp": "2026-12-29T02:26:32.479161+00:00",
+      "agent": "Mochi",
+      "role": "Social Scout",
+      "emoji": "🍡",
+      "phase": "scout",
+      "message": "Bắt trọn trend Sài Gòn: Waterbus 15k, Okkio cầu thang xoắn, chung cư Tôn Thất Đạm & Phố Nhật.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.479162+00:00",
+      "agent": "Bento",
+      "role": "Map Scout",
+      "emoji": "🍱",
+      "phase": "scout",
+      "message": "Gom toàn bộ điểm ăn uống & cafe đạt 4.4★–4.8★ quanh trục Pasteur – Lê Lợi – Bến Bạch Đằng.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.479164+00:00",
+      "agent": "Kuro",
+      "role": "Verifier",
+      "emoji": "🔍",
+      "phase": "verify",
+      "message": "Loại bỏ quán trùng lặp và giữ lại các quán có lối đi bộ liên hoàn dưới 600m.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.479165+00:00",
+      "agent": "Pip",
+      "role": "Itinerary Planner",
+      "emoji": "🗺️",
+      "phase": "plan",
+      "message": "Xếp 8 chặng trọn vẹn từ sáng tới đêm, kèm phương án trú mưa Sài Gòn từng khung giờ.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T02:26:32.479166+00:00",
+      "agent": "Tama",
+      "role": "Route Navigator",
+      "emoji": "🧭",
+      "phase": "route",
+      "message": "Hoàn thiện tuyến Tây → Đông siêu gọn, 6/7 chặng có thể đi bộ thong thả!",
+      "detail": {}
+    }
+  ],
+  "data_sources": [
+    "OpenStreetMap",
+    "OSRM Routing",
+    "TikTok / MXH Scout",
+    "PokoTrip Verified Gems"
+  ],
+  "llm_provider_used": "curated_showcase"
+}

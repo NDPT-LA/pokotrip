@@ -1,0 +1,175 @@
+"""Strict Pydantic domain models for PokoTrip.
+
+Design principle (provenance by construction):
+Every real place fetched from OpenStreetMap, Google Places, or Social Search is stored
+as a PlaceCandidate with a stable `place_id`, verified coordinates, and real URLs.
+Agents reference candidates by `place_id` so LLMs cannot fabricate coordinates or links.
+"""
+
+from __future__ import annotations
+
+from datetime import datetime, timezone
+from typing import Literal
+from pydantic import BaseModel, Field
+
+
+SlotCategory = Literal[
+    "breakfast",
+    "coffee",
+    "activity",
+    "lunch",
+    "afternoon_cafe",
+    "sunset",
+    "dinner",
+    "nightlife",
+]
+
+TimeOfDay = Literal["morning", "midday", "afternoon", "sunset", "night"]
+
+TrustTier = Literal["verified_map_and_social", "verified_map", "social_lead"]
+
+TravelMode = Literal["walk", "scooter", "taxi"]
+
+IslandTheme = Literal["highland_pine", "sunny_street", "sakura_town", "coastal_breeze"]
+
+
+class GeoCenter(BaseModel):
+    destination: str
+    display_name: str
+    lat: float
+    lon: float
+    country_code: str = "vn"
+    bbox: list[float] = Field(default_factory=list)  # [south, north, west, east]
+
+
+class SocialSignal(BaseModel):
+    platform: Literal["tiktok", "threads", "instagram", "google_maps", "web"] = "tiktok"
+    title: str
+    snippet: str = ""
+    url: str = ""
+    buzz_tags: list[str] = Field(default_factory=list)
+    viral_score: float = Field(default=0.5, ge=0.0, le=1.0)
+
+
+class PlaceCandidate(BaseModel):
+    place_id: str
+    name: str
+    category: SlotCategory
+    lat: float
+    lon: float
+    address: str = ""
+    rating: float | None = Field(default=None, ge=0.0, le=5.0)
+    review_count: int | None = Field(default=None, ge=0)
+    price_level: str = "$$"  # $, $$, $$$
+    estimated_cost_vnd: str = "60k–150k"
+    opening_hours: str = ""
+    signature_items: list[str] = Field(default_factory=list)
+    vibe_tags: list[str] = Field(default_factory=list)
+    source: Literal["osm", "google_places", "social_web", "curated"] = "osm"
+    trust_tier: TrustTier = "verified_map"
+    social_buzz_score: float = Field(default=0.0, ge=0.0, le=1.0)
+    social_reason: str = ""
+    social_signals: list[SocialSignal] = Field(default_factory=list)
+    maps_url: str = ""
+    website: str = ""
+    indoor: bool = True
+
+    def model_post_init(self, __context: object) -> None:
+        if not self.maps_url:
+            q = f"{self.lat:.6f},{self.lon:.6f}"
+            self.maps_url = f"https://www.google.com/maps/search/?api=1&query={q}"
+
+
+class BackupOption(BaseModel):
+    place: PlaceCandidate
+    reason: str  # e.g., "Trời mưa vẫn chill", "Quán chính đông thì ghé đây", "Tiết kiệm hơn"
+    distance_from_primary_km: float = 0.0
+    extra_minutes: int = 0
+
+
+class RouteLeg(BaseModel):
+    from_place_id: str
+    to_place_id: str
+    from_name: str
+    to_name: str
+    distance_km: float
+    duration_min: int
+    mode: TravelMode = "scooter"
+    tip: str = ""
+    directions_url: str = ""
+    polyline: list[list[float]] = Field(default_factory=list)  # [[lat, lon], ...]
+    source: Literal["osrm", "haversine"] = "haversine"
+
+
+class AgendaSlot(BaseModel):
+    slot_id: str
+    day: int
+    order: int
+    start_time: str  # "07:30"
+    end_time: str    # "08:45"
+    label: str       # "Ăn sáng ấm bụng"
+    category: SlotCategory
+    time_of_day: TimeOfDay
+    primary: PlaceCandidate
+    why_picked: str
+    insider_tip: str = ""
+    backups: list[BackupOption] = Field(default_factory=list)
+    route_to_next: RouteLeg | None = None
+    # Normalized 2D island coordinates in [-1, 1] computed from real lat/lon!
+    island_x: float = 0.0
+    island_z: float = 0.0
+
+
+class DayPlan(BaseModel):
+    day: int
+    title: str
+    theme_summary: str
+    total_distance_km: float = 0.0
+    linearity_score: int = 90  # 0-100: how smooth & non-backtracking the route is
+    route_flow_summary: str = "Lộ trình tuyến tính gọn gàng, không vòng ngược"
+    estimated_budget: str = ""
+    slots: list[AgendaSlot] = Field(default_factory=list)
+
+
+class AgentEvent(BaseModel):
+    timestamp: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+    agent: str        # "Mochi", "Bento", "Kuro", "Pip", "Tama"
+    role: str         # "Social Scout", "Map Scout", "Verifier", "Planner", "Navigator"
+    emoji: str = "🐾"
+    phase: str        # "scout", "verify", "plan", "route", "done"
+    message: str
+    detail: dict[str, object] = Field(default_factory=dict)
+
+
+class TripRequest(BaseModel):
+    destination: str = Field(..., min_length=2, max_length=120)
+    days: int = Field(default=2, ge=1, le=5)
+    vibes: list[str] = Field(
+        default_factory=lambda: ["hot_tiktok", "cozy_cafe", "local_food"]
+    )
+    budget: Literal["budget", "moderate", "treat"] = "moderate"
+    pace: Literal["chill", "balanced", "packed"] = "balanced"
+    transport: TravelMode = "scooter"
+
+
+class TripAgenda(BaseModel):
+    trip_id: str
+    title: str
+    subtitle: str
+    destination: str
+    created_at: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+    center: GeoCenter
+    island_theme: IslandTheme = "sunny_street"
+    vibes: list[str] = Field(default_factory=list)
+    budget: str = "moderate"
+    transport: TravelMode = "scooter"
+    days: list[DayPlan] = Field(default_factory=list)
+    crew_log: list[AgentEvent] = Field(default_factory=list)
+    data_sources: list[str] = Field(default_factory=list)
+    llm_provider_used: str = "deterministic"
+
+
+class SwapSlotRequest(BaseModel):
+    day: int
+    slot_id: str
+    backup_place_id: str

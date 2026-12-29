@@ -1,0 +1,512 @@
+"""Pip (Itinerary Planner) — crafts multi-day agenda with breakfast, coffee, food, play & backup options.
+
+Enforces provenance-by-construction: Pip may ONLY select `place_id` values that exist in
+the verified candidate store. If an LLM provider key is configured, Pip asks the LLM to curate
+by `place_id` and write cute Vietnamese commentary; otherwise Pip runs a smart deterministic planner.
+"""
+
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass
+
+from pokotrip.agents.base import BaseCrewAgent
+from pokotrip.llm import LLMProviderChain
+from pokotrip.models import (
+    AgendaSlot,
+    BackupOption,
+    DayPlan,
+    GeoCenter,
+    PlaceCandidate,
+    SlotCategory,
+    TimeOfDay,
+    TripRequest,
+)
+from pokotrip.tools.routing import haversine_km
+
+
+@dataclass(frozen=True)
+class SlotTemplate:
+    category: SlotCategory
+    fallback_categories: tuple[SlotCategory, ...]
+    start_time: str
+    end_time: str
+    label: str
+    time_of_day: TimeOfDay
+
+
+PACE_TEMPLATES: dict[str, list[SlotTemplate]] = {
+    "chill": [
+        SlotTemplate("breakfast", ("coffee", "lunch"), "08:00", "09:15", "Ăn sáng thư thả", "morning"),
+        SlotTemplate("coffee", ("afternoon_cafe",), "09:30", "11:00", "Cà phê sáng chill", "morning"),
+        SlotTemplate("lunch", ("breakfast", "dinner"), "12:00", "13:30", "Ăn trưa đặc sản", "midday"),
+        SlotTemplate("afternoon_cafe", ("coffee", "activity"), "15:00", "16:30", "Trà chiều / Sống ảo", "afternoon"),
+        SlotTemplate("sunset", ("activity", "afternoon_cafe"), "17:00", "18:30", "Ngắm hoàng hôn & đi dạo", "sunset"),
+        SlotTemplate("dinner", ("lunch", "nightlife"), "19:00", "21:00", "Ăn tối ấm cúng", "night"),
+    ],
+    "balanced": [
+        SlotTemplate("breakfast", ("coffee", "lunch"), "07:30", "08:45", "Ăn sáng nạp năng lượng", "morning"),
+        SlotTemplate("coffee", ("afternoon_cafe",), "09:00", "10:15", "Cà phê sáng bắt trend", "morning"),
+        SlotTemplate("activity", ("sunset", "afternoon_cafe"), "10:30", "12:00", "Dạo chơi & Check-in", "midday"),
+        SlotTemplate("lunch", ("dinner", "breakfast"), "12:15", "13:45", "Ăn trưa quán ruột", "midday"),
+        SlotTemplate("afternoon_cafe", ("coffee", "activity"), "14:30", "16:00", "Cà phê chiều / Đổi gió", "afternoon"),
+        SlotTemplate("sunset", ("activity", "nightlife"), "16:45", "18:15", "Săn hoàng hôn cực phẩm", "sunset"),
+        SlotTemplate("dinner", ("lunch", "nightlife"), "18:45", "20:30", "Ăn tối no nê", "night"),
+        SlotTemplate("nightlife", ("afternoon_cafe", "dinner"), "21:00", "22:30", "Dạo đêm / Chill nhẹ", "night"),
+    ],
+    "packed": [
+        SlotTemplate("breakfast", ("coffee", "lunch"), "07:00", "08:00", "Ăn sáng sớm", "morning"),
+        SlotTemplate("coffee", ("afternoon_cafe",), "08:15", "09:30", "Cà phê sáng sống ảo", "morning"),
+        SlotTemplate("activity", ("sunset",), "09:45", "11:30", "Tham quan điểm hot", "midday"),
+        SlotTemplate("lunch", ("dinner", "breakfast"), "11:45", "13:15", "Ăn trưa đặc sản", "midday"),
+        SlotTemplate("afternoon_cafe", ("coffee",), "13:45", "15:15", "Cafe / Dessert hot TikTok", "afternoon"),
+        SlotTemplate("sunset", ("activity",), "16:00", "17:45", "Check-in giờ vàng", "sunset"),
+        SlotTemplate("dinner", ("lunch",), "18:30", "20:15", "Bữa tối xịn sò", "night"),
+        SlotTemplate("nightlife", ("dinner", "afternoon_cafe"), "20:45", "22:30", "Chợ đêm / Quán chill tối", "night"),
+    ],
+}
+
+
+def _backup_reason(primary: PlaceCandidate, alt: PlaceCandidate, idx: int) -> str:
+    if not primary.indoor and alt.indoor:
+        return "Phương án trú mưa siêu chill (có không gian trong nhà)"
+    if alt.price_level == "$" and primary.price_level != "$":
+        return "Lựa chọn ngon-bổ-rẻ hơn ngay gần đó"
+    if alt.social_buzz_score >= 0.7:
+        return "Quán hot không kém nếu quán chính quá đông"
+    if idx == 0:
+        return "Dự phòng siêu gần nếu quán chính hết bàn hoặc nghỉ đột xuất"
+    return "Đổi vibe nhẹ nhàng hơn nhưng vẫn đúng tuyến đường"
+
+
+def _make_why_picked(place: PlaceCandidate, tmpl: SlotTemplate) -> str:
+    parts: list[str] = []
+    if place.social_reason:
+        parts.append(place.social_reason)
+    elif place.trust_tier == "verified_map_and_social":
+        parts.append("Vừa có toạ độ chuẩn trên bản đồ vừa được dân mạng khen nức nở")
+    else:
+        parts.append(f"Điểm dừng {tmpl.label.lower()} được đánh giá cao ở khu vực trung tâm")
+
+    if place.rating:
+        rev = f" ({place.review_count}+ review)" if place.review_count else ""
+        parts.append(f"Đánh giá {place.rating:.1f}★{rev}")
+    if place.signature_items:
+        parts.append(f"Nên thử: {', '.join(place.signature_items[:2])}")
+    return ". ".join(parts) + "."
+
+
+def _make_insider_tip(place: PlaceCandidate, tmpl: SlotTemplate) -> str:
+    if tmpl.category in {"coffee", "afternoon_cafe"}:
+        return "Nên đi sớm hơn giờ cao điểm 15 phút để chọn góc ánh sáng đẹp nhất."
+    if tmpl.category == "breakfast":
+        return "Các quán ăn sáng nổi tiếng thường hết món signature sớm, đi trước 9h là đẹp nhất!"
+    if tmpl.category == "sunset":
+        return "Canh tới trước hoàng hôn 25–30 phút để chọn view thoáng và bắt trọn giờ vàng."
+    if tmpl.category in {"lunch", "dinner"}:
+        return "Nếu đi nhóm đông từ 3–4 người, nên xem trước menu hoặc gọi giữ bàn."
+    return "Lưu sẵn pin Google Maps để bấm chỉ đường một chạm khi tới nơi."
+
+
+class PlannerAgent(BaseCrewAgent):
+    name = "Pip"
+    role = "Itinerary Planner"
+    emoji = "🗺️"
+
+    async def run(
+        self,
+        request: TripRequest,
+        center: GeoCenter,
+        verified_places: list[PlaceCandidate],
+        llm: LLMProviderChain,
+    ) -> list[DayPlan]:
+        await self.say(
+            "plan",
+            f"Đang sắp lịch {request.days} ngày ở {center.destination} (nhịp {request.pace}, ăn chơi đủ bữa + 2 option thay thế mỗi khung giờ)...",
+        )
+
+        templates = PACE_TEMPLATES.get(request.pace, PACE_TEMPLATES["balanced"])
+        by_id = {p.place_id: p for p in verified_places}
+
+        # Try LLM curation first if any provider key is configured
+        llm_plan = await self._try_llm_plan(request, center, verified_places, templates, llm)
+        if llm_plan:
+            days = self._materialize_llm_plan(llm_plan, by_id, verified_places, templates, request.days)
+            if days:
+                await self.say(
+                    "plan",
+                    f"Hoàn tất lịch trình {len(days)} ngày bằng {llm.last_provider.upper()} với 100% địa điểm đã xác thực ID!",
+                    {"provider": llm.last_provider},
+                )
+                return days
+
+        days = self._build_deterministic_plan(request, center, verified_places, templates)
+        await self.say(
+            "plan",
+            f"Đã xếp xong {len(days)} ngày đi chơi gọn gàng, kèm quán thay thế thông minh cho từng khung giờ!",
+            {"provider": "deterministic"},
+        )
+        return days
+
+    async def _try_llm_plan(
+        self,
+        request: TripRequest,
+        center: GeoCenter,
+        candidates: list[PlaceCandidate],
+        templates: list[SlotTemplate],
+        llm: LLMProviderChain,
+    ) -> dict | None:
+        if not candidates or not llm.settings.active_llm_providers():
+            return None
+
+        compact_places = [
+            {
+                "id": p.place_id,
+                "name": p.name,
+                "cat": p.category,
+                "rating": p.rating,
+                "buzz": round(p.social_buzz_score, 2),
+                "vibes": p.vibe_tags[:3],
+                "cost": p.estimated_cost_vnd,
+                "indoor": p.indoor,
+            }
+            for p in candidates[:45]
+        ]
+        slot_spec = [
+            {"order": idx + 1, "category": t.category, "time": f"{t.start_time}-{t.end_time}", "label": t.label}
+            for idx, t in enumerate(templates)
+        ]
+
+        system_prompt = (
+            "You are Pip, a cozy Vietnamese travel planner agent (Animal Crossing / Pokopia tone). "
+            "CRITICAL RULE: You MUST ONLY choose place IDs from the provided `candidates` list. "
+            "Never invent place names or IDs. Reply ONLY with valid JSON."
+        )
+        user_prompt = json.dumps(
+            {
+                "destination": center.destination,
+                "days": request.days,
+                "vibes": request.vibes,
+                "budget": request.budget,
+                "slots_per_day": slot_spec,
+                "candidates": compact_places,
+                "output_schema": {
+                    "days": [
+                        {
+                            "day": 1,
+                            "title": "Short cute Vietnamese day title",
+                            "theme_summary": "1 sentence cozy Vietnamese summary",
+                            "slots": [
+                                {
+                                    "order": 1,
+                                    "primary_id": "exact_id_from_candidates",
+                                    "why_picked": "Cute, specific Vietnamese reason (1-2 sentences)",
+                                    "insider_tip": "Helpful practical Vietnamese tip",
+                                    "backups": [
+                                        {"place_id": "exact_id", "reason": "Why this backup is great"}
+                                    ],
+                                }
+                            ],
+                        }
+                    ]
+                },
+            },
+            ensure_ascii=False,
+        )
+        return await llm.complete_json(system_prompt, user_prompt)
+
+    def _materialize_llm_plan(
+        self,
+        raw: dict,
+        by_id: dict[str, PlaceCandidate],
+        all_places: list[PlaceCandidate],
+        templates: list[SlotTemplate],
+        num_days: int,
+    ) -> list[DayPlan]:
+        raw_days = raw.get("days")
+        if not isinstance(raw_days, list) or not raw_days:
+            return []
+
+        used_primary: set[str] = set()
+        result_days: list[DayPlan] = []
+
+        for day_idx in range(1, num_days + 1):
+            rday = raw_days[day_idx - 1] if day_idx - 1 < len(raw_days) else {}
+            rslots = rday.get("slots") if isinstance(rday, dict) else []
+            slots: list[AgendaSlot] = []
+
+            for order_idx, tmpl in enumerate(templates):
+                rslot = rslots[order_idx] if isinstance(rslots, list) and order_idx < len(rslots) else {}
+                pid = rslot.get("primary_id") if isinstance(rslot, dict) else None
+                primary = by_id.get(pid) if isinstance(pid, str) else None
+                if not primary or primary.place_id in used_primary:
+                    primary = self._pick_best_candidate(all_places, tmpl, used_primary)
+                if not primary:
+                    continue
+                used_primary.add(primary.place_id)
+
+                backups: list[BackupOption] = []
+                raw_backups = rslot.get("backups") if isinstance(rslot, dict) else []
+                seen_b: set[str] = {primary.place_id}
+                if isinstance(raw_backups, list):
+                    for rb in raw_backups[:2]:
+                        bpid = rb.get("place_id") if isinstance(rb, dict) else None
+                        if isinstance(bpid, str) and bpid in by_id and bpid not in seen_b:
+                            bplace = by_id[bpid]
+                            seen_b.add(bpid)
+                            dist = round(haversine_km(primary.lat, primary.lon, bplace.lat, bplace.lon), 2)
+                            backups.append(
+                                BackupOption(
+                                    place=bplace,
+                                    reason=str(rb.get("reason") or _backup_reason(primary, bplace, len(backups))),
+                                    distance_from_primary_km=dist,
+                                    extra_minutes=max(2, int(round(dist * 3.5))),
+                                )
+                            )
+                if len(backups) < 2:
+                    backups.extend(self._pick_backups(primary, all_places, tmpl, seen_b, needed=2 - len(backups)))
+
+                slots.append(
+                    AgendaSlot(
+                        slot_id=f"d{day_idx}_s{order_idx + 1}",
+                        day=day_idx,
+                        order=order_idx + 1,
+                        start_time=tmpl.start_time,
+                        end_time=tmpl.end_time,
+                        label=tmpl.label,
+                        category=tmpl.category,
+                        time_of_day=tmpl.time_of_day,
+                        primary=primary,
+                        why_picked=str(rslot.get("why_picked") or _make_why_picked(primary, tmpl)),
+                        insider_tip=str(rslot.get("insider_tip") or _make_insider_tip(primary, tmpl)),
+                        backups=backups,
+                    )
+                )
+
+            if slots:
+                result_days.append(
+                    DayPlan(
+                        day=day_idx,
+                        title=str(rday.get("title") or f"Ngày {day_idx}: Chill hết nấc"),
+                        theme_summary=str(
+                            rday.get("theme_summary")
+                            or "Lịch trình cân bằng ăn ngon, cafe đẹp, check-in chuẩn gu và có sẵn quán thay thế."
+                        ),
+                        estimated_budget="450k – 850k / người",
+                        slots=slots,
+                    )
+                )
+        return result_days
+
+    def _build_deterministic_plan(
+        self,
+        request: TripRequest,
+        center: GeoCenter,
+        verified_places: list[PlaceCandidate],
+        templates: list[SlotTemplate],
+    ) -> list[DayPlan]:
+        used_primary: set[str] = set()
+        day_titles = [
+            f"Ngày 1: Khởi hành săn quán hot {center.destination}",
+            f"Ngày 2: Cafe chill, góc hidden gem & ăn sập địa phương",
+            f"Ngày 3: Lang thang thư thả & mua quà mang về",
+            f"Ngày 4: Khám phá khu phố mới & ăn tối tụ tập",
+            f"Ngày 5: Sáng cafe chậm rãi & kết thúc hành trình",
+        ]
+        day_summaries = [
+            "Tập trung các điểm đang hot trên TikTok/Google Maps, lộ trình gọn không phải quay đầu nhiều.",
+            "Nhịp đi thong thả hơn với quán cafe view xịn, món địa phương lâu năm và điểm ngắm hoàng hôn.",
+            "Cân bằng giữa không gian xanh, điểm chụp ảnh đẹp và các quán ngon đánh giá cao.",
+        ]
+
+        days: list[DayPlan] = []
+        for day_idx in range(1, request.days + 1):
+            slots: list[AgendaSlot] = []
+            # Pick a corridor start & end anchor so the whole day sweeps smoothly in one direction
+            day_start, day_end = self._pick_day_corridor(
+                verified_places, center, used_primary, day_idx
+            )
+            anchor: PlaceCandidate | None = None
+            prev_anchor: PlaceCandidate | None = None
+            total_slots = max(len(templates) - 1, 1)
+
+            for order_idx, tmpl in enumerate(templates):
+                progress = order_idx / total_slots  # 0.0 (start of corridor) -> 1.0 (end of corridor)
+                target_lat = day_start[0] + (day_end[0] - day_start[0]) * progress
+                target_lon = day_start[1] + (day_end[1] - day_start[1]) * progress
+
+                primary = self._pick_best_candidate(
+                    verified_places,
+                    tmpl,
+                    used_primary,
+                    anchor=anchor,
+                    prev_anchor=prev_anchor,
+                    corridor_target=(target_lat, target_lon),
+                )
+                if not primary:
+                    continue
+                used_primary.add(primary.place_id)
+                prev_anchor = anchor
+                anchor = primary
+
+                backups = self._pick_backups(
+                    primary,
+                    verified_places,
+                    tmpl,
+                    exclude={primary.place_id},
+                    needed=2,
+                    corridor_target=(target_lat, target_lon),
+                )
+                slots.append(
+                    AgendaSlot(
+                        slot_id=f"d{day_idx}_s{order_idx + 1}",
+                        day=day_idx,
+                        order=order_idx + 1,
+                        start_time=tmpl.start_time,
+                        end_time=tmpl.end_time,
+                        label=tmpl.label,
+                        category=tmpl.category,
+                        time_of_day=tmpl.time_of_day,
+                        primary=primary,
+                        why_picked=_make_why_picked(primary, tmpl),
+                        insider_tip=_make_insider_tip(primary, tmpl),
+                        backups=backups,
+                    )
+                )
+
+            budget_label = (
+                "300k – 500k / người"
+                if request.budget == "budget"
+                else "850k – 1.4tr / người"
+                if request.budget == "treat"
+                else "500k – 850k / người"
+            )
+            days.append(
+                DayPlan(
+                    day=day_idx,
+                    title=day_titles[(day_idx - 1) % len(day_titles)],
+                    theme_summary=day_summaries[(day_idx - 1) % len(day_summaries)],
+                    estimated_budget=budget_label,
+                    slots=slots,
+                )
+            )
+        return days
+
+    def _pick_day_corridor(
+        self,
+        pool: list[PlaceCandidate],
+        center: GeoCenter,
+        used: set[str],
+        day_idx: int,
+    ) -> tuple[tuple[float, float], tuple[float, float]]:
+        """Choose a linear start->end corridor for the day so stops sweep smoothly without zigzagging."""
+        avail = [p for p in pool if p.place_id not in used] or pool
+        if len(avail) < 2:
+            return (center.lat, center.lon), (center.lat, center.lon)
+
+        # Pick breakfast/morning start & dinner/nightlife end with a clean directional span
+        mornings = [p for p in avail if p.category in {"breakfast", "coffee"}] or avail
+        evenings = [p for p in avail if p.category in {"dinner", "nightlife", "sunset"}] or avail
+
+        # Alternate corridor orientation across multi-day trips (e.g. Day 1: North->South, Day 2: West->East)
+        if day_idx % 2 == 1:
+            start_p = max(mornings, key=lambda p: p.lat)
+            end_p = min(evenings, key=lambda p: p.lat)
+        else:
+            start_p = min(mornings, key=lambda p: p.lon)
+            end_p = max(evenings, key=lambda p: p.lon)
+
+        if start_p.place_id == end_p.place_id:
+            return (start_p.lat, start_p.lon), (center.lat, center.lon)
+        return (start_p.lat, start_p.lon), (end_p.lat, end_p.lon)
+
+    def _pick_best_candidate(
+        self,
+        pool: list[PlaceCandidate],
+        tmpl: SlotTemplate,
+        used: set[str],
+        anchor: PlaceCandidate | None = None,
+        prev_anchor: PlaceCandidate | None = None,
+        corridor_target: tuple[float, float] | None = None,
+    ) -> PlaceCandidate | None:
+        categories = (tmpl.category,) + tmpl.fallback_categories
+
+        def score(p: PlaceCandidate) -> float:
+            s = p.social_buzz_score * 1.15 + ((p.rating or 4.3) / 5.0) * 1.1
+            if corridor_target is not None:
+                corr_dist = haversine_km(corridor_target[0], corridor_target[1], p.lat, p.lon)
+                s -= min(corr_dist, 12.0) * 0.22
+            if anchor is not None:
+                step_dist = haversine_km(anchor.lat, anchor.lon, p.lat, p.lon)
+                s -= min(step_dist, 12.0) * 0.26
+                # Penalize sharp U-turns / backtracking relative to previous movement vector
+                if prev_anchor is not None:
+                    v1x = anchor.lon - prev_anchor.lon
+                    v1y = anchor.lat - prev_anchor.lat
+                    v2x = p.lon - anchor.lon
+                    v2y = p.lat - anchor.lat
+                    mag1 = (v1x * v1x + v1y * v1y) ** 0.5
+                    mag2 = (v2x * v2x + v2y * v2y) ** 0.5
+                    if mag1 > 1e-4 and mag2 > 1e-4:
+                        cos_angle = (v1x * v2x + v1y * v2y) / (mag1 * mag2)
+                        if cos_angle < -0.25:  # Heading back the way we just came!
+                            s -= (abs(cos_angle) * 1.2)
+                        elif cos_angle > 0.35:  # Smooth forward progression bonus
+                            s += 0.35
+            return s
+
+        for cat in categories:
+            matching = [p for p in pool if p.category == cat and p.place_id not in used]
+            if matching:
+                matching.sort(key=score, reverse=True)
+                return matching[0]
+
+        remaining = [p for p in pool if p.place_id not in used]
+        if remaining:
+            remaining.sort(key=score, reverse=True)
+            return remaining[0]
+        return pool[0] if pool else None
+
+    def _pick_backups(
+        self,
+        primary: PlaceCandidate,
+        pool: list[PlaceCandidate],
+        tmpl: SlotTemplate,
+        exclude: set[str],
+        needed: int = 2,
+        corridor_target: tuple[float, float] | None = None,
+    ) -> list[BackupOption]:
+        if needed <= 0:
+            return []
+        allowed_cats = {tmpl.category} | set(tmpl.fallback_categories)
+        candidates = [p for p in pool if p.place_id not in exclude and p.category in allowed_cats]
+        if len(candidates) < needed:
+            candidates.extend([p for p in pool if p.place_id not in exclude and p not in candidates])
+
+        # Prefer nearby corridor-aligned alternatives so swapping a backup keeps the route linear!
+        def backup_score(p: PlaceCandidate) -> float:
+            s = (
+                (0.6 if (not primary.indoor and p.indoor) else 0.0)
+                + (0.5 if p.category == tmpl.category else 0.0)
+                + p.social_buzz_score * 0.8
+                + ((p.rating or 4.2) / 5.0)
+                - haversine_km(primary.lat, primary.lon, p.lat, p.lon) * 0.35
+            )
+            if corridor_target is not None:
+                s -= haversine_km(corridor_target[0], corridor_target[1], p.lat, p.lon) * 0.15
+            return s
+
+        candidates.sort(key=backup_score, reverse=True)
+
+        backups: list[BackupOption] = []
+        for idx, alt in enumerate(candidates[:needed]):
+            dist = round(haversine_km(primary.lat, primary.lon, alt.lat, alt.lon), 2)
+            backups.append(
+                BackupOption(
+                    place=alt,
+                    reason=_backup_reason(primary, alt, idx),
+                    distance_from_primary_km=dist,
+                    extra_minutes=max(2, int(round(dist * 3.5))),
+                )
+            )
+        return backups

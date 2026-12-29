@@ -1,0 +1,52 @@
+{
+  "trips": [
+    {
+      "trip_id": "da-lat-cozy-2d",
+      "destination": "Đà Lạt",
+      "title": "Đà Lạt 2 Ngày: Săn Quán Hot & Tuyến Thẳng Không Vòng Ngược",
+      "subtitle": "Từ Túi Mơ To xuôi Ga cổ, Hồ Xuân Hương tới Đồi Thông & Lẩu Gà Lá É — có sẵn option trú mưa!",
+      "island_theme": "highland_pine",
+      "days_count": 2,
+      "stops_count": 14,
+      "created_at": "2026-12-29T02:26:32.478765+00:00",
+      "vibes": [
+        "hot_tiktok",
+        "cozy_cafe",
+        "local_food",
+        "sunset"
+      ]
+    },
+    {
+      "trip_id": "sai-gon-food-1d",
+      "destination": "Sài Gòn",
+      "title": "Sài Gòn 1 Ngày: Ăn Sập, Cafe Chung Cư & Hoàng Hôn Waterbus",
+      "subtitle": "Tuyến đường thẳng gọn từ Q.3 xuôi trung tâm Q.1 ra thẳng Bến Bạch Đằng & Phố Nhật.",
+      "island_theme": "sunny_street",
+      "days_count": 1,
+      "stops_count": 8,
+      "created_at": "2026-12-29T02:26:32.479168+00:00",
+      "vibes": [
+        "hot_tiktok",
+        "local_food",
+        "cozy_cafe",
+        "nightlife"
+      ]
+    },
+    {
+      "trip_id": "tokyo-sakura-1d",
+      "destination": "Tokyo",
+      "title": "Tokyo 1 Ngày: Tuyến Thẳng Omotesando → Shibuya → Nakameguro",
+      "subtitle": "Lộ trình Bắc → Nam đi bộ siêu mượt, kết hợp Matcha viral TikTok, Koffee Mameya & Shibuya Sky.",
+      "island_theme": "sakura_town",
+      "days_count": 1,
+      "stops_count": 8,
+      "created_at": "2026-12-29T02:26:32.479394+00:00",
+      "vibes": [
+        "hot_tiktok",
+        "cozy_cafe",
+        "sunset",
+        "aesthetic"
+      ]
+    }
+  ]
+}

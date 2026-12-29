@@ -1,0 +1,137 @@
+"""Tests for PokoTrip provenance store, linear route optimizer, multi-agent crew, and FastAPI endpoints."""
+
+from __future__ import annotations
+
+from pathlib import Path
+import pytest
+from fastapi.testclient import TestClient
+
+from pokotrip.agents.navigator import evaluate_day_linearity, optimize_day_linear_flow, project_slots_to_island
+from pokotrip.agents.orchestrator import TripOrchestrator
+from pokotrip.api import create_app
+from pokotrip.config import Settings
+from pokotrip.models import AgendaSlot, DayPlan, PlaceCandidate, TripRequest
+from pokotrip.seed_trips import build_showcase_trips
+from pokotrip.store import TripStore
+
+
+def _mk_place(pid: str, cat: str, lat: float, lon: float) -> PlaceCandidate:
+    return PlaceCandidate(
+        place_id=pid,
+        name=f"Place {pid}",
+        category=cat,  # type: ignore[arg-type]
+        lat=lat,
+        lon=lon,
+        rating=4.6,
+    )
+
+
+def test_linear_optimizer_fixes_backtracking_zigzag() -> None:
+    """Swapping adjacent coffee <-> activity should remove a North->South->North->South zigzag."""
+    # Intentionally zigzagged: North(11.96) -> South(11.92) -> Mid-North(11.95) -> Far-South(11.91)
+    s1 = AgendaSlot(
+        slot_id="s1", day=1, order=1, start_time="08:00", end_time="09:00",
+        label="Ăn sáng", category="breakfast", time_of_day="morning",
+        primary=_mk_place("p1", "breakfast", 11.960, 108.450), why_picked="ok",
+    )
+    s2 = AgendaSlot(
+        slot_id="s2", day=1, order=2, start_time="09:15", end_time="10:15",
+        label="Cà phê", category="coffee", time_of_day="morning",
+        primary=_mk_place("p2", "coffee", 11.925, 108.450), why_picked="ok",
+    )
+    s3 = AgendaSlot(
+        slot_id="s3", day=1, order=3, start_time="10:30", end_time="11:45",
+        label="Tham quan", category="activity", time_of_day="midday",
+        primary=_mk_place("p3", "activity", 11.950, 108.450), why_picked="ok",
+    )
+    s4 = AgendaSlot(
+        slot_id="s4", day=1, order=4, start_time="12:00", end_time="13:30",
+        label="Ăn trưa", category="lunch", time_of_day="midday",
+        primary=_mk_place("p4", "lunch", 11.915, 108.450), why_picked="ok",
+    )
+
+    day = DayPlan(day=1, title="Test Day", theme_summary="Test", slots=[s1, s2, s3, s4])
+    evaluate_day_linearity(day)
+    before_score = day.linearity_score
+
+    swaps = optimize_day_linear_flow(day)
+    evaluate_day_linearity(day)
+
+    assert swaps >= 1
+    assert day.linearity_score > before_score
+    # Now latitudes strictly sweep monotonically North -> South!
+    lats = [s.primary.lat for s in day.slots]
+    assert lats == sorted(lats, reverse=True)
+    # Clock schedule order remains monotonic
+    assert [s.start_time for s in day.slots] == ["08:00", "09:15", "10:30", "12:00"]
+
+
+def test_showcase_trips_have_high_linearity_and_backups() -> None:
+    trips = build_showcase_trips()
+    assert len(trips) == 3
+    for trip in trips:
+        assert trip.days
+        for day in trip.days:
+            assert day.linearity_score >= 75, f"{trip.trip_id} day {day.day} too zigzaggy: {day.linearity_score}"
+            assert day.total_distance_km > 0
+            for slot in day.slots:
+                assert -0.9 <= slot.island_x <= 0.9
+                assert -0.9 <= slot.island_z <= 0.9
+                assert len(slot.backups) >= 1
+
+
+@pytest.mark.asyncio
+async def test_orchestrator_offline_creates_verified_linear_trip(tmp_path: Path) -> None:
+    settings = Settings(pokotrip_db_path=str(tmp_path / "test.sqlite3"))
+    store = TripStore(settings.db_path)
+    orch = TripOrchestrator(settings, store)
+
+    events = []
+
+    async def collect(ev):
+        events.append(ev)
+
+    req = TripRequest(destination="Đà Lạt", days=2, pace="balanced", transport="scooter")
+    trip = await orch.plan_trip(req, on_event=collect, use_live_network=False)
+
+    assert trip.destination == "Đà Lạt"
+    assert len(trip.days) == 2
+    assert len(events) >= 5
+    assert store.get_trip(trip.trip_id) is not None
+    # Every chosen primary ID must exist in provenance store
+    candidates = store.get_candidates(trip.trip_id)
+    for d in trip.days:
+        for s in d.slots:
+            assert s.primary.place_id in candidates
+
+
+def test_api_list_get_and_live_backup_swap(tmp_path: Path) -> None:
+    settings = Settings(pokotrip_db_path=str(tmp_path / "api.sqlite3"))
+    app = create_app(settings)
+    client = TestClient(app)
+
+    health = client.get("/api/health")
+    assert health.status_code == 200
+    assert health.json()["status"] == "ok"
+
+    trips_resp = client.get("/api/trips")
+    assert trips_resp.status_code == 200
+    trips = trips_resp.json()["trips"]
+    assert len(trips) >= 3
+
+    trip_id = "da-lat-cozy-2d"
+    detail = client.get(f"/api/trips/{trip_id}").json()
+    slot0 = detail["days"][0]["slots"][0]
+    original_primary_id = slot0["primary"]["place_id"]
+    backup_id = slot0["backups"][0]["place"]["place_id"]
+
+    swap_resp = client.post(
+        f"/api/trips/{trip_id}/swap",
+        json={"day": 1, "slot_id": slot0["slot_id"], "backup_place_id": backup_id},
+    )
+    assert swap_resp.status_code == 200
+    updated = swap_resp.json()
+    updated_slot0 = updated["days"][0]["slots"][0]
+    assert updated_slot0["primary"]["place_id"] == backup_id
+    # Original primary becomes the new backup so user can always swap back!
+    assert any(b["place"]["place_id"] == original_primary_id for b in updated_slot0["backups"])
