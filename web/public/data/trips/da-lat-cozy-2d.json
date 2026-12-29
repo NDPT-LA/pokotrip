@@ -3,7 +3,7 @@
   "title": "Đà Lạt 2 Ngày: Săn Quán Hot & Tuyến Thẳng Không Vòng Ngược",
   "subtitle": "Từ Túi Mơ To xuôi Ga cổ, Hồ Xuân Hương tới Đồi Thông & Lẩu Gà Lá É — có sẵn option trú mưa!",
   "destination": "Đà Lạt",
-  "created_at": "2026-12-29T06:30:26.292412+00:00",
+  "created_at": "2026-12-29T06:55:15.806115+00:00",
   "center": {
     "destination": "Đà Lạt",
     "display_name": "Đà Lạt, Lâm Đồng, Việt Nam",
@@ -124,6 +124,48 @@
       "matched_place_name": "Chợ Đêm Đà Lạt & Sữa Đậu Nành Tăng Bạt Hổ",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=D%C3%A2u+t%C3%A2y+t%C6%B0%C6%A1i+%26+H%E1%BB%93ng+treo+gi%C3%B3+mang+v%E1%BB%81+%C4%90%C3%A0+L%E1%BA%A1t",
       "source": "curated"
+    }
+  ],
+  "souvenirs": [
+    {
+      "item_id": "dl_s_hong",
+      "emoji": "🍊",
+      "name": "Hồng treo gió công nghệ Nhật",
+      "category": "food_gift",
+      "where_to_buy": "L'angfarm / Vườn hồng Cầu Đất / Tiệm đặc sản uy tín P.1",
+      "price_range_vnd": "160k – 280k / 500g",
+      "packing_tip": "Chọn loại hút chân không có hạn rõ ràng, để ngăn mát về làm quà siêu sang.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=H%E1%BB%93ng+treo+gi%C3%B3+c%C3%B4ng+ngh%E1%BB%87+Nh%E1%BA%ADt+%C4%90%C3%A0+L%E1%BA%A1t"
+    },
+    {
+      "item_id": "dl_s_cafe",
+      "emoji": "☕",
+      "name": "Cà phê Arabica Cầu Đất & Trà Atiso túi lọc",
+      "category": "food_gift",
+      "where_to_buy": "La Viet Coffee / L'angfarm Store gần Chợ Đà Lạt",
+      "price_range_vnd": "120k – 260k / hộp",
+      "packing_tip": "Nhẹ, gọn, không lo hư hỏng — tặng đồng nghiệp hay gia đình đều mê.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%A0+ph%C3%AA+Arabica+C%E1%BA%A7u+%C4%90%E1%BA%A5t+%26+Tr%C3%A0+Atiso+t%C3%BAi+l%E1%BB%8Dc+%C4%90%C3%A0+L%E1%BA%A1t"
+    },
+    {
+      "item_id": "dl_s_dau",
+      "emoji": "🍓",
+      "name": "Dâu tây tươi giống Nhật & Mứt dâu tằm",
+      "category": "food_gift",
+      "where_to_buy": "Mua trực tiếp tại vườn hoặc tiệm uy tín sáng ngày về",
+      "price_range_vnd": "150k – 300k / kg",
+      "packing_tip": "Nhờ đóng thùng carton đục lỗ xách tay lên máy bay, mua sát giờ về để dâu tươi nhất.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=D%C3%A2u+t%C3%A2y+t%C6%B0%C6%A1i+gi%E1%BB%91ng+Nh%E1%BA%ADt+%26+M%E1%BB%A9t+d%C3%A2u+t%E1%BA%B1m+%C4%90%C3%A0+L%E1%BA%A1t"
+    },
+    {
+      "item_id": "dl_s_len",
+      "emoji": "🧣",
+      "name": "Đồ len móc tay, móc khóa cúc họa mi & postcard gỗ",
+      "category": "craft",
+      "where_to_buy": "Tổ hợp Still Cafe / Phố Hòa Bình / Chợ đêm Đà Lạt",
+      "price_range_vnd": "45k – 180k",
+      "packing_tip": "Nhỏ xinh siêu nhẹ, rất hợp tặng bạn thân giữ kỷ niệm.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BB%93+len+m%C3%B3c+tay%2C+m%C3%B3c+kh%C3%B3a+c%C3%BAc+h%E1%BB%8Da+mi+%26+postcard+g%E1%BB%97+%C4%90%C3%A0+L%E1%BA%A1t"
     }
   ],
   "practical_guide": {
@@ -2519,7 +2561,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:30:26.292178+00:00",
+      "timestamp": "2026-12-29T06:55:15.805940+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -2528,7 +2570,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.292402+00:00",
+      "timestamp": "2026-12-29T06:55:15.806106+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -2537,7 +2579,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.292404+00:00",
+      "timestamp": "2026-12-29T06:55:15.806109+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -2546,7 +2588,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.292408+00:00",
+      "timestamp": "2026-12-29T06:55:15.806110+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -2555,7 +2597,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.292409+00:00",
+      "timestamp": "2026-12-29T06:55:15.806112+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

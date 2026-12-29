@@ -60,100 +60,85 @@ body,
 }
 
 .nook-header {
-  padding: 16px 18px 12px;
+  padding: 10px 14px 9px;
   background: linear-gradient(180deg, #fffdf6 0%, #f8f0dc 100%);
-  border-bottom: 2px dashed var(--border-soft);
+  border-bottom: 2px solid var(--border-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
-.brand-row {
+.top-bar-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+  gap: 7px;
 }
 
-.brand-title {
-  display: flex;
+.brand-compact {
+  display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 6px;
+  flex-shrink: 0;
 }
 
 .brand-badge {
-  width: 38px;
-  height: 38px;
-  border-radius: 14px;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
   background: linear-gradient(135deg, #74c47c 0%, #4b9455 100%);
   display: grid;
   place-items: center;
-  font-size: 20px;
-  box-shadow: 0 4px 0 #3a7542;
+  font-size: 16px;
+  box-shadow: 0 3px 0 #3a7542;
 }
 
-.brand-title h1 {
+.brand-name {
   font-family: var(--font-display);
-  font-size: 22px;
-  line-height: 1.05;
+  font-size: 16.5px;
+  font-weight: 700;
   color: var(--wood);
   letter-spacing: -0.01em;
 }
 
-.brand-title small {
-  display: block;
-  font-size: 11.5px;
-  color: var(--wood-muted);
-  font-weight: 700;
+.mode-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #cbbba0;
+  flex-shrink: 0;
 }
 
-.mode-chip {
-  font-size: 11px;
-  font-weight: 800;
-  padding: 4px 9px;
-  border-radius: 999px;
-  background: var(--leaf-soft);
-  color: var(--leaf-deep);
-  border: 1.5px solid #b8e3be;
-  white-space: nowrap;
+.mode-dot.live {
+  background: #46b259;
+  box-shadow: 0 0 0 3px rgba(70, 178, 89, 0.22);
 }
 
-.mode-chip.static {
-  background: #fff2d4;
-  color: #9e6718;
-  border-color: #f3d48f;
+.mode-dot.static {
+  background: #e5a93c;
 }
 
-.trip-switcher {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 11px;
+.trip-select-wrap {
+  flex: 1;
+  min-width: 0;
 }
 
-.trip-pill {
-  flex: 0 0 auto;
+.trip-select {
+  width: 100%;
   border: 2px solid var(--border-soft);
-  background: var(--card-bg);
+  border-radius: 999px;
+  background: #fff;
   color: var(--wood);
   font-family: var(--font-body);
-  font-weight: 800;
   font-size: 12.5px;
-  padding: 7px 12px;
-  border-radius: 999px;
+  font-weight: 800;
+  padding: 6px 10px;
+  outline: none;
   cursor: pointer;
-  transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease;
-  box-shadow: 0 3px 0 rgba(110, 82, 61, 0.1);
+  text-overflow: ellipsis;
 }
 
-.trip-pill:hover {
-  transform: translateY(-1px);
+.trip-select:focus {
   border-color: var(--leaf-green);
-}
-
-.trip-pill.active {
-  background: var(--leaf-green);
-  color: #ffffff;
-  border-color: var(--leaf-deep);
-  box-shadow: 0 3px 0 var(--leaf-deep);
 }
 
 .btn-new-trip {
@@ -163,10 +148,11 @@ body,
   color: #fff;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 13px;
-  padding: 7px 13px;
+  font-size: 12.5px;
+  padding: 6px 11px;
   border-radius: 999px;
   cursor: pointer;
+  white-space: nowrap;
   box-shadow: 0 3px 0 #c95c3c;
   transition: transform 0.12s ease;
 }
@@ -179,53 +165,82 @@ body,
   box-shadow: 0 1px 0 #c95c3c;
 }
 
-/* Day bar + linearity summary */
-.day-controls {
-  padding: 12px 18px 10px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  background: #fdf9ef;
-  border-bottom: 2px solid var(--border-soft);
+/* Primary 3-tab segmented switcher (always 1 single crisp row!) */
+.primary-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1.15fr;
+  gap: 5px;
+  background: #efe6d1;
+  padding: 3px;
+  border-radius: 14px;
 }
 
-.day-tabs-row {
+.ptab {
+  border: none;
+  background: transparent;
+  color: var(--wood-muted);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 6px;
+  border-radius: 11px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.14s, color 0.14s;
+}
+
+.ptab.active {
+  background: #fffdf7;
+  color: var(--wood);
+  box-shadow: 0 2px 5px rgba(110, 82, 61, 0.14);
+}
+
+/* Compact horizontal Day strip (scrollable even for 14-day trips!) */
+.day-strip {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
 }
 
-.day-tabs {
+.day-pills-scroll {
   display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  flex: 1;
 }
 
-.day-tab {
+.day-pills-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.day-pill {
+  flex: 0 0 auto;
   font-family: var(--font-display);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
-  padding: 6px 13px;
-  border-radius: 14px;
+  padding: 4px 11px;
+  border-radius: 999px;
   border: 2px solid var(--border-soft);
   background: #fff;
   color: var(--wood);
   cursor: pointer;
 }
 
-.day-tab.active {
+.day-pill.active {
   background: var(--honey);
   border-color: #d9a030;
   color: #5b3e12;
-  box-shadow: 0 3px 0 #d9a030;
+  box-shadow: 0 2px 0 #d9a030;
 }
 
 .btn-tour {
   font-family: var(--font-display);
   font-size: 12px;
   font-weight: 600;
-  padding: 6px 11px;
+  padding: 4px 10px;
   border-radius: 999px;
   border: 2px solid #5aa466;
   background: var(--leaf-soft);
@@ -233,7 +248,7 @@ body,
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
-  box-shadow: 0 3px 0 #b7dfbc;
+  box-shadow: 0 2px 0 #b7dfbc;
   transition: transform 0.12s;
 }
 
@@ -249,15 +264,16 @@ body,
   border-radius: 14px;
   padding: 9px 11px;
   font-size: 12px;
-  line-height: 1.45;
+  line-height: 1.42;
+  margin-bottom: 6px;
 }
 
 .day-meta-banner strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 13.5px;
   color: var(--wood);
-  margin-bottom: 3px;
+  margin-bottom: 2px;
 }
 
 .linearity-pills {
@@ -298,12 +314,12 @@ body,
 
 .slot-card {
   background: var(--card-bg);
-  border: 2.5px solid var(--border-soft);
-  border-radius: var(--radius-lg);
-  padding: 13px 14px;
+  border: 2px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 10px 12px;
   cursor: pointer;
-  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-  box-shadow: 0 4px 0 rgba(110, 82, 61, 0.1);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 3px 0 rgba(110, 82, 61, 0.08);
 }
 
 .slot-card:hover {
@@ -312,9 +328,61 @@ body,
 }
 
 .slot-card.active {
-  border-color: var(--leaf-green);
+  border: 2.5px solid var(--leaf-green);
+  padding: 12px 13px;
   background: #fffffb;
-  box-shadow: 0 5px 0 rgba(94, 168, 103, 0.25), 0 0 0 3px rgba(94, 168, 103, 0.15);
+  box-shadow: 0 5px 0 rgba(94, 168, 103, 0.22), 0 0 0 3px rgba(94, 168, 103, 0.12);
+}
+
+.slot-subline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--wood-muted);
+  margin-bottom: 5px;
+  overflow: hidden;
+}
+
+.clock-inline {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 800;
+  color: #534688;
+  background: #f1eeff;
+  border-radius: 7px;
+  padding: 1px 6px;
+}
+
+.slot-address-inline {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.slot-compact-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11.5px;
+  color: #6b543f;
+  background: #faf5e8;
+  padding: 4px 8px;
+  border-radius: 9px;
+}
+
+.compact-dish {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.compact-more {
+  flex-shrink: 0;
+  font-weight: 800;
+  color: var(--leaf-deep);
+  font-size: 11px;
 }
 
 .slot-top {
@@ -662,6 +730,29 @@ body,
 
 .btn-jump-slot:hover {
   background: #f6e7c9;
+}
+
+.section-divider {
+  font-family: var(--font-display);
+  font-size: 14px;
+  color: var(--wood);
+  background: #f6ecda;
+  border: 1.5px dashed #d8c39d;
+  border-radius: 12px;
+  padding: 6px 11px;
+  margin: 8px 0 6px;
+}
+
+.gift-emoji {
+  background: #ffece8;
+  border-color: #f4bfb2;
+}
+
+.gift-where {
+  font-size: 12px;
+  line-height: 1.42;
+  color: #5c4635;
+  margin-bottom: 6px;
 }
 
 .practical-card {

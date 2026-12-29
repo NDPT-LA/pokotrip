@@ -7,7 +7,7 @@ import re
 import uuid
 from typing import Awaitable, Callable
 
-from pokotrip.agents.must_try import build_must_try_checklist
+from pokotrip.agents.must_try import build_must_try_checklist, build_souvenir_guide
 from pokotrip.agents.navigator import NavigatorAgent
 from pokotrip.agents.planner import PlannerAgent
 from pokotrip.agents.practical import build_practical_guide
@@ -122,6 +122,7 @@ class TripOrchestrator:
 
         practical_guide = build_practical_guide(request, center, days, osm_stays=osm_stays)
         must_try = build_must_try_checklist(center, days, social_signals=signals)
+        souvenirs = build_souvenir_guide(center)
         theme = _pick_island_theme(request.destination, center)
         trip = TripAgenda(
             trip_id=trip_id,
@@ -142,6 +143,7 @@ class TripOrchestrator:
             budget=request.budget,
             transport=request.transport,
             must_try=must_try,
+            souvenirs=souvenirs,
             practical_guide=practical_guide,
             days=days,
             crew_log=crew_log,

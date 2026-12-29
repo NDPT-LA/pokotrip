@@ -3,7 +3,7 @@
   "title": "Trường Châu 1 Ngày: Ăn Malo (Mochi Xoài), Cá Viên Khổng Lồ & Đạp Xe Biển",
   "subtitle": "Lịch trình đi bộ & đạp xe chuẩn đảo biển Animal Crossing — gom đủ các món phải ăn ở Trường Châu!",
   "destination": "Trường Châu",
-  "created_at": "2026-12-29T06:30:26.293536+00:00",
+  "created_at": "2026-12-29T06:55:15.807712+00:00",
   "center": {
     "destination": "Trường Châu",
     "display_name": "Cheung Chau Island, Hong Kong",
@@ -113,6 +113,48 @@
       "source": "curated"
     }
   ],
+  "souvenirs": [
+    {
+      "item_id": "cc_s_charm",
+      "emoji": "🥟",
+      "name": "Móc khoá & Gối bông Bánh bao Bình An (Ping On)",
+      "category": "craft",
+      "where_to_buy": "Cửa hàng lưu niệm phố Pak She & San Hing Street",
+      "price_range_vnd": "60k – 180k",
+      "packing_tip": "Biểu tượng may mắn độc quyền của đảo Trường Châu — ai nhìn cũng nhận ra ngay!",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=M%C3%B3c+kho%C3%A1+%26+G%E1%BB%91i+b%C3%B4ng+B%C3%A1nh+bao+B%C3%ACnh+An+%28Ping+On%29+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u"
+    },
+    {
+      "item_id": "cc_s_seafood",
+      "emoji": "🦑",
+      "name": "Khô mực xé tẩm vị & Hải sản khô bến cảng",
+      "category": "food_gift",
+      "where_to_buy": "Dãy tiệm đặc sản khô ven đường San Hing Praya",
+      "price_range_vnd": "120k – 260k / gói",
+      "packing_tip": "Nhờ tiệm bọc túi zip kín mùi trước khi bỏ vào vali ký gửi.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Kh%C3%B4+m%E1%BB%B1c+x%C3%A9+t%E1%BA%A9m+v%E1%BB%8B+%26+H%E1%BA%A3i+s%E1%BA%A3n+kh%C3%B4+b%E1%BA%BFn+c%E1%BA%A3ng+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u"
+    },
+    {
+      "item_id": "cc_s_almond",
+      "emoji": "🍪",
+      "name": "Bánh hạnh nhân & Bánh quy bơ thủ công Hồng Kông",
+      "category": "food_gift",
+      "where_to_buy": "Kwok Kam Kee / Tiệm bánh truyền thống phố cổ",
+      "price_range_vnd": "95k – 220k / hộp",
+      "packing_tip": "Xếp hộp thiếc gọn giữa quần áo mềm để bánh không bị vụn.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+h%E1%BA%A1nh+nh%C3%A2n+%26+B%C3%A1nh+quy+b%C6%A1+th%E1%BB%A7+c%C3%B4ng+H%E1%BB%93ng+K%C3%B4ng+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u"
+    },
+    {
+      "item_id": "cc_s_post",
+      "emoji": "💌",
+      "name": "Nam châm tủ lạnh & Bưu thiếp vẽ tay đảo biển",
+      "category": "lifestyle",
+      "where_to_buy": "Các tiệm indie nhỏ quanh hẻm Valor Coffee & Tung Wan",
+      "price_range_vnd": "40k – 110k",
+      "packing_tip": "Mỏng nhẹ cực dễ mang về làm bộ sưu tập du lịch.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Nam+ch%C3%A2m+t%E1%BB%A7+l%E1%BA%A1nh+%26+B%C6%B0u+thi%E1%BA%BFp+v%E1%BA%BD+tay+%C4%91%E1%BA%A3o+bi%E1%BB%83n+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u"
+    }
+  ],
   "practical_guide": {
     "best_area_summary": "Ở ngay khu **Bến phà Trường Châu (San Hing Praya) hoặc ven bãi biển Tung Wan** — đảo không có ô tô nên ở gần bến phà đi bộ 3–5 phút tới toàn bộ phố ăn vặt Malo, cá viên khổng lồ và bãi biển cực tiện!",
     "stay_options": [
@@ -145,9 +187,9 @@
       }
     ],
     "rental_guide": {
-      "recommended_vehicle": "Đi bộ kết hợp Grab/Taxi ngắn (2 người)",
+      "recommended_vehicle": "Đi bộ / Xe đạp kết hợp Grab ngắn (2 người)",
       "price_per_day_vnd": "100k – 240k/ngày (cả nhóm)",
-      "fuel_or_transit_note": "Các chặng cách nhau ngắn, đi bộ kết hợp bắt xe khi mỏi chân rất hợp lý.",
+      "fuel_or_transit_note": "Các chặng cách nhau ngắn, đi bộ/xe đạp kết hợp bắt xe khi mỏi chân rất hợp lý.",
       "per_person_per_day_vnd": "50k – 120k/người/ngày",
       "tips": [
         "Đảo Trường Châu hoàn toàn KHÔNG có ô tô & xe máy: đi bộ + thuê xe đạp (~90k–130k/buổi) là trải nghiệm đúng chất nhất!",
@@ -1122,7 +1164,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:30:26.293529+00:00",
+      "timestamp": "2026-12-29T06:55:15.807704+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1131,7 +1173,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.293530+00:00",
+      "timestamp": "2026-12-29T06:55:15.807706+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1140,7 +1182,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.293531+00:00",
+      "timestamp": "2026-12-29T06:55:15.807707+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1149,7 +1191,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.293533+00:00",
+      "timestamp": "2026-12-29T06:55:15.807709+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1158,7 +1200,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.293534+00:00",
+      "timestamp": "2026-12-29T06:55:15.807710+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

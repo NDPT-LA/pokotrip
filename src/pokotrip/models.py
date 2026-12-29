@@ -95,6 +95,17 @@ class MustTryItem(BaseModel):
     source: Literal["curated", "duckduckgo"] = "curated"
 
 
+class SouvenirItem(BaseModel):
+    item_id: str
+    emoji: str = "🎁"
+    name: str
+    category: Literal["food_gift", "craft", "lifestyle"] = "food_gift"
+    where_to_buy: str
+    price_range_vnd: str
+    packing_tip: str = ""
+    maps_url: str = ""
+
+
 class TripPracticalGuide(BaseModel):
     best_area_summary: str
     stay_options: list[StayOption] = Field(default_factory=list)
@@ -257,6 +268,7 @@ class TripAgenda(BaseModel):
     budget: str = "moderate"
     transport: TravelMode = "scooter"
     must_try: list[MustTryItem] = Field(default_factory=list)
+    souvenirs: list[SouvenirItem] = Field(default_factory=list)
     practical_guide: TripPracticalGuide | None = None
     days: list[DayPlan] = Field(default_factory=list)
     crew_log: list[AgentEvent] = Field(default_factory=list)

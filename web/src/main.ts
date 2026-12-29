@@ -77,20 +77,22 @@ function mountShell(): void {
     <div id="layout-root" class="layout mobile-split">
       <aside class="nook-panel">
         <header class="nook-header">
-          <div class="brand-row">
-            <div class="brand-title">
+          <div class="top-bar-row">
+            <div class="brand-compact" title="PokoTrip — Đảo Lịch Trình Du Lịch Multi-Agent">
               <div class="brand-badge">🌿</div>
-              <div>
-                <h1>PokoTrip</h1>
-                <small>Đảo Lịch Trình Du Lịch Multi-Agent</small>
-              </div>
+              <span class="brand-name">PokoTrip</span>
+              <span id="mode-dot" class="mode-dot" title="Đang kết nối..."></span>
             </div>
-            <span id="mode-chip" class="mode-chip">Đang kết nối...</span>
+            <div class="trip-select-wrap">
+              <select id="trip-select" class="trip-select" aria-label="Chọn lịch trình"></select>
+            </div>
+            <button type="button" id="btn-open-planner" class="btn-new-trip">+ Mới</button>
           </div>
-          <div id="trip-switcher" class="trip-switcher"></div>
+
+          <nav id="primary-tabs" class="primary-tabs" role="tablist"></nav>
+          <div id="day-strip" class="day-strip"></div>
         </header>
 
-        <section id="day-controls" class="day-controls"></section>
         <main id="timeline-scroll" class="timeline-scroll"></main>
       </aside>
 
@@ -422,6 +424,22 @@ function bindGlobalControls(): void {
     audio.playPop(540);
   });
 
+  // Open Planner Modal button in compact top bar
+  document.getElementById("btn-open-planner")!.addEventListener("click", () => {
+    document.getElementById("static-mode-warning")!.style.display = api.isLive ? "none" : "block";
+    document.getElementById("planner-modal")!.classList.add("open");
+    audio.playPop(640);
+  });
+
+  // Compact Trip Selector dropdown
+  document.getElementById("trip-select")!.addEventListener("change", async (e) => {
+    const id = (e.currentTarget as HTMLSelectElement).value;
+    if (id) {
+      audio.playPop(540);
+      await loadTripById(id);
+    }
+  });
+
   // Planner Modal
   const plannerModal = document.getElementById("planner-modal")!;
   document.getElementById("btn-close-planner")!.addEventListener("click", () => {
@@ -532,7 +550,7 @@ function getCurrentDay(): DayPlan | null {
 }
 
 function renderTripSwitcher(): void {
-  const el = document.getElementById("trip-switcher")!;
+  const selectEl = document.getElementById("trip-select") as HTMLSelectElement;
   const themeEmoji: Record<string, string> = {
     highland_pine: "🌲",
     sunny_street: "☀️",
@@ -540,142 +558,84 @@ function renderTripSwitcher(): void {
     coastal_breeze: "🌊",
   };
 
-  const pillsHtml = state.summaries
+  selectEl.innerHTML = state.summaries
     .map((s) => {
-      const active = state.currentTrip?.trip_id === s.trip_id ? "active" : "";
       const icon = themeEmoji[s.island_theme] ?? "🏝️";
-      return `<button type="button" class="trip-pill ${active}" data-trip-id="${s.trip_id}">${icon} ${escapeHtml(s.destination)} (${s.days_count}N)</button>`;
+      const selected = state.currentTrip?.trip_id === s.trip_id ? "selected" : "";
+      return `<option value="${escapeHtml(s.trip_id)}" ${selected}>${icon} ${escapeHtml(s.destination)} (${s.days_count}N · ${s.stops_count} điểm)</option>`;
     })
     .join("");
-
-  el.innerHTML = `<button type="button" id="btn-open-planner" class="btn-new-trip">+ Lên lịch mới</button>${pillsHtml}`;
-
-  document.getElementById("btn-open-planner")!.addEventListener("click", () => {
-    document.getElementById("static-mode-warning")!.style.display = api.isLive ? "none" : "block";
-    document.getElementById("planner-modal")!.classList.add("open");
-    audio.playPop(640);
-  });
-
-  el.querySelectorAll<HTMLButtonElement>(".trip-pill").forEach((btn) => {
-    btn.addEventListener("click", async () => {
-      const id = btn.dataset.tripId;
-      if (id) {
-        audio.playPop(540);
-        await loadTripById(id);
-      }
-    });
-  });
 }
 
 function renderDayControls(): void {
-  const el = document.getElementById("day-controls")!;
+  const primaryTabsEl = document.getElementById("primary-tabs")!;
+  const dayStripEl = document.getElementById("day-strip")!;
   const trip = state.currentTrip;
   const day = getCurrentDay();
   if (!trip || !day) {
-    el.innerHTML = "";
+    primaryTabsEl.innerHTML = "";
+    dayStripEl.innerHTML = "";
     return;
   }
 
-  const tabs = trip.days
-    .map(
-      (d, idx) =>
-        `<button type="button" class="day-tab ${state.activeTab === "day" && idx === state.currentDayIndex ? "active" : ""}" data-day-idx="${idx}">Ngày ${d.day}</button>`
-    )
-    .join("");
-
   const mustTryList = trip.must_try ?? [];
+  const souvenirList = trip.souvenirs ?? [];
   const stampedCount = mustTryList.filter((m) => state.stampedMustTry.has(`${trip.trip_id}:${m.item_id}`)).length;
-  const mustTryTab =
-    mustTryList.length > 0
-      ? `<button type="button" id="btn-must-try-tab" class="day-tab must-try-tab ${state.activeTab === "must_try" ? "active" : ""}">🏅 Phải thử (${stampedCount}/${mustTryList.length})</button>`
-      : "";
+  const boughtCount = souvenirList.filter((s) => state.stampedMustTry.has(`${trip.trip_id}:gift:${s.item_id}`)).length;
+  const totalCheck = mustTryList.length + souvenirList.length;
 
-  const practicalTab = trip.practical_guide
-    ? `<button type="button" id="btn-practical-tab" class="day-tab practical-tab ${state.activeTab === "practical" ? "active" : ""}">🏡 Phòng · Xe · Chi phí</button>`
-    : "";
-
-  const playing = state.tourTimer !== null;
-  const groupCount = trip.group_size ?? 2;
-
-  const bannerHtml =
-    state.activeTab === "must_try"
-      ? `
-      <div class="day-meta-banner">
-        <strong>🏅 Sổ Tay Phải Ăn / Phải Thử ở ${escapeHtml(trip.destination)}</strong>
-        <span>Bấm vào từng món để đóng dấu đã thử, hoặc bấm "Tới quán trên đảo 3D" để nhảy thẳng tới địa điểm trong lịch trình!</span>
-        <div class="linearity-pills">
-          <span class="pill-mini linear-good">✨ Đã đóng dấu ${stampedCount}/${mustTryList.length} đặc sản</span>
-        </div>
-      </div>`
-      : state.activeTab === "practical" && trip.practical_guide
-      ? `
-      <div class="day-meta-banner">
-        <strong>🏡 Cẩm nang Phòng ở, Thuê xe & Dự trù (${groupCount} người)</strong>
-        <span>${formatBoldText(trip.practical_guide.best_area_summary)}</span>
-        <div class="linearity-pills">
-          <span class="pill-mini linear-good">💰 Tổng/người: ${escapeHtml(trip.practical_guide.cost_breakdown.total_per_person_vnd)}</span>
-          <span class="pill-mini">👥 Cả nhóm (${groupCount}N): ${escapeHtml(trip.practical_guide.cost_breakdown.total_group_vnd)}</span>
-        </div>
-      </div>`
-      : `
-      <div class="day-meta-banner">
-        <strong>${escapeHtml(day.title)}</strong>
-        <span>${escapeHtml(day.theme_summary)}</span>
-        <div class="linearity-pills">
-          <span class="pill-mini linear-good">🧭 ${escapeHtml(day.route_flow_summary)}</span>
-          <span class="pill-mini">📏 Tổng ${day.total_distance_km} km</span>
-          <span class="pill-mini">👥 Nhóm ${groupCount} người</span>
-          ${day.estimated_budget ? `<span class="pill-mini">💰 ${escapeHtml(day.estimated_budget)}</span>` : ""}
-        </div>
-      </div>`;
-
-  el.innerHTML = `
-    <div class="day-tabs-row">
-      <div class="day-tabs">${tabs}${mustTryTab}${practicalTab}</div>
-      <button type="button" id="btn-tour-toggle" class="btn-tour ${playing ? "playing" : ""}">
-        ${playing ? "⏸ Dừng tour" : "▶ Đi thử tuyến"}
-      </button>
-    </div>
-    ${bannerHtml}
+  primaryTabsEl.innerHTML = `
+    <button type="button" class="ptab ${state.activeTab === "day" ? "active" : ""}" data-ptab="day">📅 Lịch trình</button>
+    <button type="button" class="ptab ${state.activeTab === "must_try" ? "active" : ""}" data-ptab="must_try">🏅 Thử & Quà (${stampedCount + boughtCount}/${totalCheck})</button>
+    <button type="button" class="ptab ${state.activeTab === "practical" ? "active" : ""}" data-ptab="practical">🏡 Phòng & Chi phí</button>
   `;
 
-  el.querySelectorAll<HTMLButtonElement>(".day-tab[data-day-idx]").forEach((btn) => {
+  primaryTabsEl.querySelectorAll<HTMLButtonElement>(".ptab").forEach((btn) => {
     btn.addEventListener("click", () => {
-      stopTour();
-      state.activeTab = "day";
-      state.currentDayIndex = Number(btn.dataset.dayIdx ?? 0);
-      const nextDay = getCurrentDay();
-      state.selectedSlotId = nextDay?.slots[0]?.slot_id ?? null;
-      audio.playPop(590);
-      renderAllCurrentDay();
+      const target = btn.dataset.ptab as "day" | "must_try" | "practical";
+      if (target !== "day") stopTour();
+      state.activeTab = target;
+      audio.playPop(target === "day" ? 590 : 640);
+      renderDayControls();
+      renderTimeline();
     });
   });
 
-  document.getElementById("btn-must-try-tab")?.addEventListener("click", () => {
-    stopTour();
-    state.activeTab = "must_try";
-    audio.playPop(660);
-    renderDayControls();
-    renderTimeline();
-  });
+  if (state.activeTab === "day") {
+    dayStripEl.style.display = "flex";
+    const playing = state.tourTimer !== null;
+    const dayBtns = trip.days
+      .map(
+        (d, idx) =>
+          `<button type="button" class="day-pill ${idx === state.currentDayIndex ? "active" : ""}" data-day-idx="${idx}">Ngày ${d.day}</button>`
+      )
+      .join("");
+    dayStripEl.innerHTML = `
+      <div class="day-pills-scroll">${dayBtns}</div>
+      <button type="button" id="btn-tour-toggle" class="btn-tour ${playing ? "playing" : ""}">
+        ${playing ? "⏸ Dừng" : "▶ Đi thử"}
+      </button>
+    `;
 
-  document.getElementById("btn-practical-tab")?.addEventListener("click", () => {
-    stopTour();
-    state.activeTab = "practical";
-    audio.playPop(640);
-    renderDayControls();
-    renderTimeline();
-  });
+    dayStripEl.querySelectorAll<HTMLButtonElement>(".day-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        stopTour();
+        state.currentDayIndex = Number(btn.dataset.dayIdx ?? 0);
+        const nextDay = getCurrentDay();
+        state.selectedSlotId = nextDay?.slots[0]?.slot_id ?? null;
+        audio.playPop(590);
+        renderAllCurrentDay();
+      });
+    });
 
-  document.getElementById("btn-tour-toggle")!.addEventListener("click", () => {
-    if (state.activeTab !== "day") {
-      state.activeTab = "day";
-      renderDayControls();
-      renderTimeline();
-    }
-    if (state.tourTimer !== null) stopTour();
-    else startTour();
-  });
+    document.getElementById("btn-tour-toggle")!.addEventListener("click", () => {
+      if (state.tourTimer !== null) stopTour();
+      else startTour();
+    });
+  } else {
+    dayStripEl.style.display = "none";
+    dayStripEl.innerHTML = "";
+  }
 }
 
 function renderTimeline(): void {
@@ -690,12 +650,25 @@ function renderTimeline(): void {
   }
 
   const day = getCurrentDay();
-  if (!day) {
+  const trip = state.currentTrip;
+  if (!day || !trip) {
     container.innerHTML = "";
     return;
   }
 
-  const parts: string[] = [];
+  const groupCount = trip.group_size ?? 2;
+  const parts: string[] = [
+    `<div class="day-meta-banner scrollable-banner">
+      <strong>${escapeHtml(day.title)}</strong>
+      <span>${escapeHtml(day.theme_summary)}</span>
+      <div class="linearity-pills">
+        <span class="pill-mini linear-good">🧭 ${day.linearity_score}% tuyến tính</span>
+        <span class="pill-mini">📏 ${day.total_distance_km} km</span>
+        <span class="pill-mini">👥 ${groupCount} người</span>
+        ${day.estimated_budget ? `<span class="pill-mini">💰 ${escapeHtml(day.estimated_budget)}</span>` : ""}
+      </div>
+    </div>`,
+  ];
   for (const slot of day.slots) {
     const meta = CATEGORY_META[slot.category];
     const p = slot.primary;
@@ -704,7 +677,7 @@ function renderTimeline(): void {
     const isHot = p.social_buzz_score >= 0.8 || p.trust_tier === "verified_map_and_social";
     const ratingStr = p.rating
       ? `⭐ ${p.rating.toFixed(1)}${p.review_count ? ` (${formatCount(p.review_count)})` : ""}`
-      : "📍 Verified OSM";
+      : "📍 OSM";
 
     const sigChips = [
       ...p.signature_items.slice(0, 2).map((s) => `<span class="sig-chip">🍽️ ${escapeHtml(s)}</span>`),
@@ -728,61 +701,69 @@ function renderTimeline(): void {
       .join("");
 
     parts.push(`
-      <article class="slot-card ${isActive ? "active" : ""}" data-slot-id="${slot.slot_id}">
+      <article class="slot-card ${isActive ? "active" : "compact"}" data-slot-id="${slot.slot_id}">
         <div class="slot-top">
           <span class="slot-time-badge" style="background:${meta.bg};color:${meta.color}">
             <span class="slot-num">${slot.order}</span>
             ${meta.emoji} ${slot.start_time}–${slot.end_time} · ${escapeHtml(slot.label)}
           </span>
           <div class="slot-badges">
-            ${isHot ? `<span class="badge-hot">🔥 Hot MXH</span>` : ""}
+            ${isHot ? `<span class="badge-hot">🔥 Hot</span>` : ""}
             <span class="badge-rating">${ratingStr}</span>
           </div>
         </div>
 
         <h3 class="slot-place-name">${escapeHtml(p.name)}</h3>
-        ${
-          slot.leave_prev_at
-            ? `<div class="clock-strip">⏰ Xuất phát <strong>${escapeHtml(slot.leave_prev_at)}</strong> → Tới nơi <strong>${escapeHtml(slot.start_time)}</strong> (chơi/ăn đến ${escapeHtml(slot.end_time)})</div>`
-            : ""
-        }
-        <div class="slot-address">📍 ${escapeHtml(p.address)}</div>
-        <p class="slot-why">${escapeHtml(slot.why_picked)}</p>
-        <div class="sig-tags">${sigChips}</div>
-        ${
-          slot.recommended_combo
-            ? `<div class="combo-box">
-                <div class="combo-head">
-                  <strong>🥢 ${escapeHtml(slot.recommended_combo.title)}</strong>
-                  <span class="combo-price">${escapeHtml(slot.recommended_combo.estimated_total_vnd)} (${escapeHtml(slot.recommended_combo.per_person_vnd)})</span>
-                </div>
-                <ul class="combo-list">
-                  ${slot.recommended_combo.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
-                </ul>
-                ${slot.recommended_combo.note ? `<div class="combo-note">${escapeHtml(slot.recommended_combo.note)}</div>` : ""}
-              </div>`
-            : ""
-        }
-        ${slot.insider_tip ? `<div class="slot-tip">💡 ${escapeHtml(slot.insider_tip)}</div>` : ""}
-        ${slot.what_next_note ? `<div class="next-step-box">➡️ ${escapeHtml(slot.what_next_note)}</div>` : ""}
-
-        <div class="slot-actions">
-          <a class="btn-link-map" href="${escapeHtml(p.maps_url)}" target="_blank" rel="noopener noreferrer">
-            🗺️ Xem Google Maps ↗
-          </a>
-          ${
-            slot.backups.length > 0
-              ? `<button type="button" class="btn-toggle-backup" data-toggle-backup="${slot.slot_id}">
-                  🔄 Option thay thế (${slot.backups.length}) ${backupsOpen ? "▲" : "▼"}
-                </button>`
-              : ""
-          }
+        <div class="slot-subline">
+          ${slot.leave_prev_at ? `<span class="clock-inline">⏰ Đi ${escapeHtml(slot.leave_prev_at)}</span>` : ""}
+          <span class="slot-address-inline">📍 ${escapeHtml(p.address)}</span>
         </div>
 
         ${
-          slot.backups.length > 0
-            ? `<div class="backup-drawer ${backupsOpen ? "open" : ""}">${backupsHtml}</div>`
-            : ""
+          !isActive
+            ? `<div class="slot-compact-preview">
+                <span class="compact-dish">${escapeHtml(p.signature_items[0] || slot.why_picked)}</span>
+                <span class="compact-more">Xem chi tiết ▾</span>
+              </div>`
+            : `
+            <p class="slot-why">${escapeHtml(slot.why_picked)}</p>
+            <div class="sig-tags">${sigChips}</div>
+            ${
+              slot.recommended_combo
+                ? `<div class="combo-box">
+                    <div class="combo-head">
+                      <strong>🥢 ${escapeHtml(slot.recommended_combo.title)}</strong>
+                      <span class="combo-price">${escapeHtml(slot.recommended_combo.estimated_total_vnd)} (${escapeHtml(slot.recommended_combo.per_person_vnd)})</span>
+                    </div>
+                    <ul class="combo-list">
+                      ${slot.recommended_combo.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
+                    </ul>
+                    ${slot.recommended_combo.note ? `<div class="combo-note">${escapeHtml(slot.recommended_combo.note)}</div>` : ""}
+                  </div>`
+                : ""
+            }
+            ${slot.insider_tip ? `<div class="slot-tip">💡 ${escapeHtml(slot.insider_tip)}</div>` : ""}
+            ${slot.what_next_note ? `<div class="next-step-box">➡️ ${escapeHtml(slot.what_next_note)}</div>` : ""}
+
+            <div class="slot-actions">
+              <a class="btn-link-map" href="${escapeHtml(p.maps_url)}" target="_blank" rel="noopener noreferrer">
+                🗺️ Google Maps ↗
+              </a>
+              ${
+                slot.backups.length > 0
+                  ? `<button type="button" class="btn-toggle-backup" data-toggle-backup="${slot.slot_id}">
+                      🔄 Option thay thế (${slot.backups.length}) ${backupsOpen ? "▲" : "▼"}
+                    </button>`
+                  : ""
+              }
+            </div>
+
+            ${
+              slot.backups.length > 0
+                ? `<div class="backup-drawer ${backupsOpen ? "open" : ""}">${backupsHtml}</div>`
+                : ""
+            }
+          `
         }
       </article>
     `);
@@ -882,14 +863,13 @@ function selectSlot(slotId: string, scrollCardIntoView: boolean): void {
   updateTodPill(slot.time_of_day);
   audio.playPop(560 + slot.order * 24);
 
-  // Highlight active card without blowing away scroll position
-  document.querySelectorAll<HTMLElement>(".slot-card").forEach((el) => {
-    el.classList.toggle("active", el.dataset.slotId === slotId);
-  });
-
-  if (scrollCardIntoView && state.activeTab === "day") {
-    const card = document.querySelector<HTMLElement>(`.slot-card[data-slot-id="${slotId}"]`);
-    card?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  // Re-render timeline so the newly selected card expands cleanly while others stay compact & scannable!
+  if (state.activeTab === "day") {
+    renderTimeline();
+    if (scrollCardIntoView) {
+      const card = document.querySelector<HTMLElement>(`.slot-card[data-slot-id="${slotId}"]`);
+      card?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
   }
 
   renderStopActionCard(day, slot);
@@ -1201,8 +1181,9 @@ async function handleCreateTrip(): Promise<void> {
 
 function renderMustTryStampPanel(container: HTMLElement, trip: TripAgenda): void {
   const items: MustTryItem[] = trip.must_try ?? [];
-  if (items.length === 0) {
-    container.innerHTML = `<section class="practical-card"><p class="practical-desc">Chưa có danh sách đặc sản phải thử cho điểm đến này.</p></section>`;
+  const souvenirs = trip.souvenirs ?? [];
+  if (items.length === 0 && souvenirs.length === 0) {
+    container.innerHTML = `<section class="practical-card"><p class="practical-desc">Chưa có danh sách đặc sản phải thử hoặc quà lưu niệm cho điểm đến này.</p></section>`;
     return;
   }
 
@@ -1212,8 +1193,25 @@ function renderMustTryStampPanel(container: HTMLElement, trip: TripAgenda): void
     experience: "✨ Trải nghiệm",
     souvenir: "🎁 Quà mang về",
   };
+  const giftCatLabel: Record<string, string> = {
+    food_gift: "🍪 Đặc sản mang về",
+    craft: "🎨 Thủ công / Kỷ niệm",
+    lifestyle: "🛍️ Đồ cute / Đời sống",
+  };
 
-  container.innerHTML = items
+  const stampedCount = items.filter((m) => state.stampedMustTry.has(`${trip.trip_id}:${m.item_id}`)).length;
+  const boughtCount = souvenirs.filter((s) => state.stampedMustTry.has(`${trip.trip_id}:gift:${s.item_id}`)).length;
+  const headerBanner = `
+    <div class="day-meta-banner scrollable-banner">
+      <strong>🏅 Phải Ăn / Phải Thử & 🎁 Quà Lưu Niệm ở ${escapeHtml(trip.destination)}</strong>
+      <span>Đóng dấu những món đã ăn và tick checklist quà mua mang về cho người thân, bạn bè!</span>
+      <div class="linearity-pills">
+        <span class="pill-mini linear-good">✨ Đã thử ${stampedCount}/${items.length} món</span>
+        <span class="pill-mini">🎁 Đã mua ${boughtCount}/${souvenirs.length} quà</span>
+      </div>
+    </div>`;
+
+  const mustTryHtml = items
     .map((item) => {
       const stampKey = `${trip.trip_id}:${item.item_id}`;
       const isStamped = state.stampedMustTry.has(stampKey);
@@ -1251,6 +1249,48 @@ function renderMustTryStampPanel(container: HTMLElement, trip: TripAgenda): void
       </article>`;
     })
     .join("");
+
+  const souvenirSectionHtml =
+    souvenirs.length > 0
+      ? `
+      <div class="section-divider">🎁 Quà lưu niệm & Đặc sản mua về (${boughtCount}/${souvenirs.length})</div>
+      ${souvenirs
+        .map((s) => {
+          const buyKey = `${trip.trip_id}:gift:${s.item_id}`;
+          const isBought = state.stampedMustTry.has(buyKey);
+          return `
+          <article class="stamp-card gift-card ${isBought ? "stamped" : ""}">
+            <div class="stamp-top">
+              <div class="stamp-title-wrap">
+                <span class="stamp-emoji gift-emoji">${s.emoji}</span>
+                <div>
+                  <h4>${escapeHtml(s.name)}</h4>
+                  <div class="stamp-meta">
+                    <span>${giftCatLabel[s.category] ?? "🎁 Quà về"}</span>
+                    · <span>💸 ${escapeHtml(s.price_range_vnd)}</span>
+                  </div>
+                </div>
+              </div>
+              <button type="button" class="btn-stamp ${isBought ? "stamped" : ""}" data-stamp-key="${escapeHtml(buyKey)}">
+                ${isBought ? "🛍️ Đã mua!" : "🛒 Mua về"}
+              </button>
+            </div>
+            <div class="gift-where">🏪 <strong>Mua ở đâu chuẩn:</strong> ${escapeHtml(s.where_to_buy)}</div>
+            ${s.packing_tip ? `<div class="slot-tip">✈️ ${escapeHtml(s.packing_tip)}</div>` : ""}
+            <div class="slot-actions">
+              ${
+                s.maps_url
+                  ? `<a class="btn-link-map" href="${escapeHtml(s.maps_url)}" target="_blank" rel="noopener noreferrer">🗺️ Xem chỗ mua trên Maps ↗</a>`
+                  : ""
+              }
+            </div>
+          </article>`;
+        })
+        .join("")}
+    `
+      : "";
+
+  container.innerHTML = headerBanner + mustTryHtml + souvenirSectionHtml;
 
   container.querySelectorAll<HTMLButtonElement>(".btn-stamp").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -1401,13 +1441,13 @@ function escapeHtml(s: string): string {
 async function boot(): Promise<void> {
   mountShell();
   const isLive = await api.detectMode();
-  const chip = document.getElementById("mode-chip")!;
+  const dot = document.getElementById("mode-dot")!;
   if (isLive) {
-    chip.textContent = "🟢 Live Multi-Agent";
-    chip.classList.remove("static");
+    dot.classList.add("live");
+    dot.title = "🟢 Live Multi-Agent đang chạy";
   } else {
-    chip.textContent = "🏝️ Static Showcase";
-    chip.classList.add("static");
+    dot.classList.add("static");
+    dot.title = "🏝️ Chế độ Static Showcase";
   }
 
   state.summaries = await api.listTrips();

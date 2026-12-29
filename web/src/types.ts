@@ -69,6 +69,17 @@ export interface CostBreakdown {
   total_group_vnd: string;
 }
 
+export interface SouvenirItem {
+  item_id: string;
+  emoji: string;
+  name: string;
+  category: "food_gift" | "craft" | "lifestyle";
+  where_to_buy: string;
+  price_range_vnd: string;
+  packing_tip: string;
+  maps_url: string;
+}
+
 export interface TripPracticalGuide {
   best_area_summary: string;
   stay_options: StayOption[];
@@ -202,6 +213,7 @@ export interface TripAgenda {
   budget: string;
   transport: TravelMode;
   must_try?: MustTryItem[];
+  souvenirs?: SouvenirItem[];
   practical_guide?: TripPracticalGuide | null;
   days: DayPlan[];
   crew_log: AgentEvent[];

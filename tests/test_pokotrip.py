@@ -77,6 +77,7 @@ def test_showcase_trips_have_high_linearity_and_backups() -> None:
     for trip in trips:
         assert trip.days
         assert len(trip.must_try) >= 4
+        assert len(trip.souvenirs) >= 3
         for day in trip.days:
             assert day.linearity_score >= 70, f"{trip.trip_id} day {day.day} too zigzaggy: {day.linearity_score}"
             assert day.total_distance_km > 0

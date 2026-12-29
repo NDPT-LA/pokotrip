@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 from urllib.parse import urlencode
 
-from pokotrip.models import DayPlan, GeoCenter, MustTryItem, SocialSignal
+from pokotrip.models import DayPlan, GeoCenter, MustTryItem, SocialSignal, SouvenirItem
 
 
 def _maps_url(query: str) -> str:
@@ -124,6 +124,112 @@ def get_city_must_try_preview(destination: str) -> list[dict[str, str]]:
             "price_hint": row[6],
         }
         for row in CITY_MUST_TRY[canon]
+    ]
+
+
+CITY_SOUVENIRS: dict[str, list[tuple[str, str, str, str, str, str, str]]] = {
+    "đà lạt": [
+        ("dl_s_hong", "🍊", "Hồng treo gió công nghệ Nhật", "food_gift", "L'angfarm / Vườn hồng Cầu Đất / Tiệm đặc sản uy tín P.1", "160k – 280k / 500g", "Chọn loại hút chân không có hạn rõ ràng, để ngăn mát về làm quà siêu sang."),
+        ("dl_s_cafe", "☕", "Cà phê Arabica Cầu Đất & Trà Atiso túi lọc", "food_gift", "La Viet Coffee / L'angfarm Store gần Chợ Đà Lạt", "120k – 260k / hộp", "Nhẹ, gọn, không lo hư hỏng — tặng đồng nghiệp hay gia đình đều mê."),
+        ("dl_s_dau", "🍓", "Dâu tây tươi giống Nhật & Mứt dâu tằm", "food_gift", "Mua trực tiếp tại vườn hoặc tiệm uy tín sáng ngày về", "150k – 300k / kg", "Nhờ đóng thùng carton đục lỗ xách tay lên máy bay, mua sát giờ về để dâu tươi nhất."),
+        ("dl_s_len", "🧣", "Đồ len móc tay, móc khóa cúc họa mi & postcard gỗ", "craft", "Tổ hợp Still Cafe / Phố Hòa Bình / Chợ đêm Đà Lạt", "45k – 180k", "Nhỏ xinh siêu nhẹ, rất hợp tặng bạn thân giữ kỷ niệm."),
+    ],
+    "trường châu": [
+        ("cc_s_charm", "🥟", "Móc khoá & Gối bông Bánh bao Bình An (Ping On)", "craft", "Cửa hàng lưu niệm phố Pak She & San Hing Street", "60k – 180k", "Biểu tượng may mắn độc quyền của đảo Trường Châu — ai nhìn cũng nhận ra ngay!"),
+        ("cc_s_seafood", "🦑", "Khô mực xé tẩm vị & Hải sản khô bến cảng", "food_gift", "Dãy tiệm đặc sản khô ven đường San Hing Praya", "120k – 260k / gói", "Nhờ tiệm bọc túi zip kín mùi trước khi bỏ vào vali ký gửi."),
+        ("cc_s_almond", "🍪", "Bánh hạnh nhân & Bánh quy bơ thủ công Hồng Kông", "food_gift", "Kwok Kam Kee / Tiệm bánh truyền thống phố cổ", "95k – 220k / hộp", "Xếp hộp thiếc gọn giữa quần áo mềm để bánh không bị vụn."),
+        ("cc_s_post", "💌", "Nam châm tủ lạnh & Bưu thiếp vẽ tay đảo biển", "lifestyle", "Các tiệm indie nhỏ quanh hẻm Valor Coffee & Tung Wan", "40k – 110k", "Mỏng nhẹ cực dễ mang về làm bộ sưu tập du lịch."),
+    ],
+    "sài gòn": [
+        ("sg_s_cf", "☕", "Cà phê rang mộc & Phin pha cà phê khắc tên", "food_gift", "Okkio / Bosgaurus / Đường Sách Nguyễn Văn Bình", "140k – 320k", "Quà đặc trưng Sài Gòn siêu thiết thực, đóng gói hộp giấy sẵn rất lịch sự."),
+        ("sg_s_book", "🎨", "Túi tote, sổ tay & postcard minh họa Sài Gòn", "lifestyle", "Đường Sách Nguyễn Văn Bình / The Craft House Q.1", "80k – 250k", "Thiết kế hiện đại cực xinh, gọn nhẹ bỏ ba lô dễ dàng."),
+        ("sg_s_snack", "🥜", "Bánh pía Sóc Trăng / Kẹo dừa / Cơm cháy chà bông", "food_gift", "Chợ Bến Thành / Cửa hàng đặc sản Q.1–Q.3", "70k – 180k / hộp", "Hạn dùng lâu, dễ chia làm quà ăn vặt văn phòng."),
+    ],
+    "hà nội": [
+        ("hn_s_com", "🌾", "Bánh cốm Hàng Than & Cốm tươi làng Vòng", "food_gift", "Bánh cốm Nguyên Ninh 11 Hàng Than (lưu ý đúng địa chỉ gốc)", "80k – 150k / hộp", "Bánh cốm tươi hạn ngắn (~3–4 ngày), nên mua vào buổi sáng ngày về."),
+        ("hn_s_omai", "🍑", "Ô mai sấu bao tử, mơ gừng mặn ngọt", "food_gift", "Ô mai Hồng Lam / Phố Hàng Đường, Hoàn Kiếm", "90k – 190k / hộp", "Hộp nhựa đậy kín cực gọn, mua nhiều vị để cả nhà ăn thử."),
+        ("hn_s_tra", "🪷", "Trà ướp bông sen Tây Hồ & Gốm Bát Tràng mini", "craft", "Phố cổ Hoàn Kiếm / Tiệm trà quanh Hồ Tây", "150k – 350k", "Gói chống sốc kỹ nếu mua tách gốm nhỏ."),
+    ],
+    "đà nẵng": [
+        ("dn_s_muc", "🦑", "Mực rim me & Cá bò khô tẩm gia vị", "food_gift", "Chợ Hàn / Chợ Cồn / Đặc sản Miền Trung uy tín", "95k – 220k / hũ", "Chọn hũ đóng màng seal kỹ để hành lý không ám mùi hải sản."),
+        ("dn_s_chabo", "🥩", "Chả bò Đà Nẵng chính gốc", "food_gift", "Chả bò Bà Hường / Cô Lễ (nhờ đóng thùng xốp nhỏ)", "280k – 360k / kg", "Mua sát giờ ra sân bay, nhờ đóng đá gel mang ký gửi giữ tươi ngon."),
+        ("dn_s_me", "🍘", "Bánh khô mè Bà Liễu", "food_gift", "Siêu thị đặc sản Đà Nẵng / Chợ Hàn", "45k – 90k / gói", "Nhẹ, giòn thơm ăn cùng trà nóng, cực hợp tặng người lớn tuổi."),
+    ],
+    "hội an": [
+        ("ha_s_lantern", "🏮", "Đèn lồng lụa Hội An gấp gọn", "craft", "Các xưởng làm đèn lồng phố cổ (Nguyễn Thái Học / Trần Phú)", "80k – 220k / chiếc", "Đèn lồng Hội An gập phẳng lại như chiếc ô được nên nhét vali rất dễ!"),
+        ("ha_s_cake", "🥮", "Bánh đậu xanh nướng nhân thịt/chay Hội An", "food_gift", "Tiệm bánh Bà Trinh / Chợ Hội An", "50k – 95k / hộp", "Ngon thơm bùi, gọn nhẹ mang lên máy bay thoải mái."),
+        ("ha_s_leather", "👜", "Ví da / Móc khóa khắc tên thủ công", "craft", "Các tiệm đồ da thủ công dọc phố cổ Hội An", "120k – 350k", "Có thể đặt khắc tên lấy ngay trong ngày cực ý nghĩa."),
+    ],
+    "tokyo": [
+        ("tk_s_banana", "🍌", "Bánh Tokyo Banana / KitKat Nhật vị độc quyền", "food_gift", "Ga Shibuya / Don Quijote / Sân bay Haneda & Narita", "180k – 320k / hộp", "Mua ở cửa hàng miễn thuế sân bay cho đỡ nặng tay khi đi chơi."),
+        ("tk_s_matcha", "🍵", "Bột Matcha Uji hộp thiếc & Bánh quy trà xanh", "food_gift", "The Matcha Tokyo / Itohkyuemon / Tầng hầm Depachika Shibuya", "220k – 450k", "Hộp thiếc nhỏ gọn giữ trọn hương trà xanh Nhật."),
+        ("tk_s_gacha", "🧸", "Gacha, Stationery Nhật & Móc khoá Pokémon/Sanrio", "lifestyle", "Pokémon Center Shibuya / Loft / Cat Street", "80k – 350k", "Thiên đường quà cute chuẩn phong cách Pokopia, nhớ mang theo passport để hoàn thuế >5.500¥!"),
+        ("tk_s_omamori", "⛩️", "Bùa bình an Omamori & Đũa gỗ sơn mài", "craft", "Đền Meiji Jingu / Khu lưu niệm Asakusa", "120k – 280k", "Nhỏ xinh, tinh tế và giàu ý nghĩa may mắn."),
+    ],
+    "bangkok": [
+        ("bkk_s_inhaler", "🌿", "Ống hít thảo mộc Hong Thai (hũ xanh lá)", "lifestyle", "7-Eleven / Big C / Hiệu thuốc Bangkok", "25k – 40k / hũ", "Món quà quốc dân từ Thái — mua hẳn lốc 6–12 hũ tặng ai cũng thích!"),
+        ("bkk_s_mango", "🥭", "Xoài sấy dẻo, Rong biển Tao Kae Noi & Trà sữa gói ChaTraMue", "food_gift", "Siêu thị Big C Ratchadamri / Gourmet Market", "60k – 160k", "Gói nhẹ, giá siêu rẻ, mua 1 lượt tại Big C rất tiết kiệm thời gian."),
+        ("bkk_s_bag", "👜", "Túi vải / Đồ thủ công & Xà phòng hình trái cây", "craft", "Chợ cuối tuần Chatuchak / Chợ đêm Jodd Fairs", "70k – 220k", "Gấp phẳng gọn trong vali, nhiều mẫu cực dễ thương."),
+    ],
+    "seoul": [
+        ("kr_s_hbaf", "🥜", "Hạnh nhân HBAF (mật ong bơ, wasabi, tteokbokki)", "food_gift", "HBAF Almond Store Myeongdong / Lotte Mart", "90k – 180k / gói", "Có gói mix mini siêu tiện chia quà cho bạn bè."),
+        ("kr_s_beauty", "🧴", "Mặt nạ giấy & Son dưỡng Olive Young", "lifestyle", "Olive Young Myeongdong / Hongdae / Seongsu", "50k – 300k", "Nhớ xuất trình passport để giảm thuế trực tiếp tại quầy (Tax Refund)."),
+        ("kr_s_cute", "🎀", "Văn phòng phẩm cute, Sticker & Móc khóa Kakao/Line", "craft", "Object Seongsu / Kakao Friends Hongdae", "80k – 260k", "Đậm chất dễ thương Hàn Quốc, cực hợp tặng bạn thân."),
+    ],
+}
+
+
+def build_souvenir_guide(center: GeoCenter) -> list[SouvenirItem]:
+    """Build curated authentic souvenirs & packing tips for the destination (pure code, zero LLM!)."""
+    canon = resolve_canonical_city(center.destination)
+    if canon and canon in CITY_SOUVENIRS:
+        return [
+            SouvenirItem(
+                item_id=row[0],
+                emoji=row[1],
+                name=row[2],
+                category=row[3],  # type: ignore[arg-type]
+                where_to_buy=row[4],
+                price_range_vnd=row[5],
+                packing_tip=row[6],
+                maps_url=_maps_url(f"{row[2]} {center.destination}"),
+            )
+            for row in CITY_SOUVENIRS[canon]
+        ]
+
+    # Clean universal fallback for any destination on Earth
+    dest = center.destination
+    return [
+        SouvenirItem(
+            item_id="gen_s_food",
+            emoji="🍪",
+            name=f"Đặc sản khô / Bánh kẹo địa phương {dest}",
+            category="food_gift",
+            where_to_buy=f"Chợ trung tâm hoặc cửa hàng đặc sản đánh giá cao tại {dest}",
+            price_range_vnd="80k – 220k / hộp",
+            packing_tip="Ưu tiên đồ đóng gói hút chân không, còn hạn xa để dễ mang về làm quà.",
+            maps_url=_maps_url(f"đặc sản làm quà {dest}"),
+        ),
+        SouvenirItem(
+            item_id="gen_s_craft",
+            emoji="🧲",
+            name=f"Nam châm tủ lạnh, Postcard & Móc khóa {dest}",
+            category="craft",
+            where_to_buy=f"Các tiệm lưu niệm / phố đi bộ trung tâm {dest}",
+            price_range_vnd="35k – 120k",
+            packing_tip="Gọn nhẹ, giữ kỷ niệm lâu và dễ tìm ngay cạnh điểm tham quan chính.",
+            maps_url=_maps_url(f"souvenir shop {dest}"),
+        ),
+        SouvenirItem(
+            item_id="gen_s_drink",
+            emoji="☕",
+            name=f"Trà / Cà phê / Gia vị đặc trưng vùng {dest}",
+            category="lifestyle",
+            where_to_buy=f"Tiệm rang xay / cửa hàng nông sản sạch tại {dest}",
+            price_range_vnd="100k – 250k",
+            packing_tip="Đóng hộp chắc chắn, dễ tặng cả người thân lẫn đồng nghiệp.",
+            maps_url=_maps_url(f"local specialty coffee tea shop {dest}"),
+        ),
     ]
 
 

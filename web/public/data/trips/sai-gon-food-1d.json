@@ -3,7 +3,7 @@
   "title": "Sài Gòn 1 Ngày: Ăn Sập, Cafe Chung Cư & Hoàng Hôn Waterbus",
   "subtitle": "Tuyến đường thẳng gọn từ Q.3 xuôi trung tâm Q.1 ra thẳng Bến Bạch Đằng & Phố Nhật.",
   "destination": "Sài Gòn",
-  "created_at": "2026-12-29T06:30:26.292979+00:00",
+  "created_at": "2026-12-29T06:55:15.807200+00:00",
   "center": {
     "destination": "Sài Gòn",
     "display_name": "Thành phố Hồ Chí Minh, Việt Nam",
@@ -100,6 +100,38 @@
       "source": "curated"
     }
   ],
+  "souvenirs": [
+    {
+      "item_id": "sg_s_cf",
+      "emoji": "☕",
+      "name": "Cà phê rang mộc & Phin pha cà phê khắc tên",
+      "category": "food_gift",
+      "where_to_buy": "Okkio / Bosgaurus / Đường Sách Nguyễn Văn Bình",
+      "price_range_vnd": "140k – 320k",
+      "packing_tip": "Quà đặc trưng Sài Gòn siêu thiết thực, đóng gói hộp giấy sẵn rất lịch sự.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%A0+ph%C3%AA+rang+m%E1%BB%99c+%26+Phin+pha+c%C3%A0+ph%C3%AA+kh%E1%BA%AFc+t%C3%AAn+S%C3%A0i+G%C3%B2n"
+    },
+    {
+      "item_id": "sg_s_book",
+      "emoji": "🎨",
+      "name": "Túi tote, sổ tay & postcard minh họa Sài Gòn",
+      "category": "lifestyle",
+      "where_to_buy": "Đường Sách Nguyễn Văn Bình / The Craft House Q.1",
+      "price_range_vnd": "80k – 250k",
+      "packing_tip": "Thiết kế hiện đại cực xinh, gọn nhẹ bỏ ba lô dễ dàng.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=T%C3%BAi+tote%2C+s%E1%BB%95+tay+%26+postcard+minh+h%E1%BB%8Da+S%C3%A0i+G%C3%B2n+S%C3%A0i+G%C3%B2n"
+    },
+    {
+      "item_id": "sg_s_snack",
+      "emoji": "🥜",
+      "name": "Bánh pía Sóc Trăng / Kẹo dừa / Cơm cháy chà bông",
+      "category": "food_gift",
+      "where_to_buy": "Chợ Bến Thành / Cửa hàng đặc sản Q.1–Q.3",
+      "price_range_vnd": "70k – 180k / hộp",
+      "packing_tip": "Hạn dùng lâu, dễ chia làm quà ăn vặt văn phòng.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+p%C3%ADa+S%C3%B3c+Tr%C4%83ng+%2F+K%E1%BA%B9o+d%E1%BB%ABa+%2F+C%C6%A1m+ch%C3%A1y+ch%C3%A0+b%C3%B4ng+S%C3%A0i+G%C3%B2n"
+    }
+  ],
   "practical_guide": {
     "best_area_summary": "Nên chọn **Quận 1 (phường Bến Nghé / Đa Kao) hoặc Quận 3 (gần Pasteur – Võ Văn Tần)** — đi bộ tới hầu hết các quán cafe chung cư, Bến Bạch Đằng và Phố Nhật chỉ 5–10 phút.",
     "stay_options": [
@@ -132,9 +164,9 @@
       }
     ],
     "rental_guide": {
-      "recommended_vehicle": "Đi bộ kết hợp Grab/Taxi ngắn (2 người)",
+      "recommended_vehicle": "Đi bộ / Xe đạp kết hợp Grab ngắn (2 người)",
       "price_per_day_vnd": "100k – 240k/ngày (cả nhóm)",
-      "fuel_or_transit_note": "Các chặng cách nhau ngắn, đi bộ kết hợp bắt xe khi mỏi chân rất hợp lý.",
+      "fuel_or_transit_note": "Các chặng cách nhau ngắn, đi bộ/xe đạp kết hợp bắt xe khi mỏi chân rất hợp lý.",
       "per_person_per_day_vnd": "50k – 120k/người/ngày",
       "tips": [
         "Đi cụm Quận 1–Quận 3 nên kết hợp đi bộ + GrabBike/GrabCar để đỡ tốn công tìm bãi gửi xe.",
@@ -1254,7 +1286,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:30:26.292968+00:00",
+      "timestamp": "2026-12-29T06:55:15.807190+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1263,7 +1295,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.292971+00:00",
+      "timestamp": "2026-12-29T06:55:15.807193+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1272,7 +1304,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.292972+00:00",
+      "timestamp": "2026-12-29T06:55:15.807195+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1281,7 +1313,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.292974+00:00",
+      "timestamp": "2026-12-29T06:55:15.807196+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1290,7 +1322,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.292975+00:00",
+      "timestamp": "2026-12-29T06:55:15.807197+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

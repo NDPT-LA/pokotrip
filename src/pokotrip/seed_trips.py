@@ -6,7 +6,7 @@ immediately experience non-backtracking travel routes in Đà Lạt, Sài Gòn, 
 
 from __future__ import annotations
 
-from pokotrip.agents.must_try import build_must_try_checklist
+from pokotrip.agents.must_try import build_must_try_checklist, build_souvenir_guide
 from pokotrip.agents.navigator import evaluate_day_linearity, project_slots_to_island, sync_day_clock_schedule
 from pokotrip.agents.practical import build_menu_combo, build_practical_guide
 from pokotrip.models import (
@@ -743,6 +743,7 @@ def build_showcase_trips() -> list[TripAgenda]:
                 if s.recommended_combo is None:
                     s.recommended_combo = build_menu_combo(s.primary, req.group_size, s.category, req.budget)
         trip.must_try = build_must_try_checklist(trip.center, trip.days)
+        trip.souvenirs = build_souvenir_guide(trip.center)
         trip.practical_guide = build_practical_guide(req, trip.center, trip.days)
 
     return trips

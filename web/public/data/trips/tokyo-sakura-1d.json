@@ -3,7 +3,7 @@
   "title": "Tokyo 1 Ngày: Tuyến Thẳng Omotesando → Shibuya → Nakameguro",
   "subtitle": "Lộ trình Bắc → Nam đi bộ siêu mượt, kết hợp Matcha viral TikTok, Koffee Mameya & Shibuya Sky.",
   "destination": "Tokyo",
-  "created_at": "2026-12-29T06:30:26.293228+00:00",
+  "created_at": "2026-12-29T06:55:15.807449+00:00",
   "center": {
     "destination": "Tokyo",
     "display_name": "Shibuya, Tokyo, Japan",
@@ -98,6 +98,48 @@
       "matched_place_name": "Shibuya Sky Observation Deck",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Ho%C3%A0ng+h%C3%B4n+t%E1%BA%A7ng+46+Shibuya+Sky+Tokyo",
       "source": "curated"
+    }
+  ],
+  "souvenirs": [
+    {
+      "item_id": "tk_s_banana",
+      "emoji": "🍌",
+      "name": "Bánh Tokyo Banana / KitKat Nhật vị độc quyền",
+      "category": "food_gift",
+      "where_to_buy": "Ga Shibuya / Don Quijote / Sân bay Haneda & Narita",
+      "price_range_vnd": "180k – 320k / hộp",
+      "packing_tip": "Mua ở cửa hàng miễn thuế sân bay cho đỡ nặng tay khi đi chơi.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Tokyo+Banana+%2F+KitKat+Nh%E1%BA%ADt+v%E1%BB%8B+%C4%91%E1%BB%99c+quy%E1%BB%81n+Tokyo"
+    },
+    {
+      "item_id": "tk_s_matcha",
+      "emoji": "🍵",
+      "name": "Bột Matcha Uji hộp thiếc & Bánh quy trà xanh",
+      "category": "food_gift",
+      "where_to_buy": "The Matcha Tokyo / Itohkyuemon / Tầng hầm Depachika Shibuya",
+      "price_range_vnd": "220k – 450k",
+      "packing_tip": "Hộp thiếc nhỏ gọn giữ trọn hương trà xanh Nhật.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%E1%BB%99t+Matcha+Uji+h%E1%BB%99p+thi%E1%BA%BFc+%26+B%C3%A1nh+quy+tr%C3%A0+xanh+Tokyo"
+    },
+    {
+      "item_id": "tk_s_gacha",
+      "emoji": "🧸",
+      "name": "Gacha, Stationery Nhật & Móc khoá Pokémon/Sanrio",
+      "category": "lifestyle",
+      "where_to_buy": "Pokémon Center Shibuya / Loft / Cat Street",
+      "price_range_vnd": "80k – 350k",
+      "packing_tip": "Thiên đường quà cute chuẩn phong cách Pokopia, nhớ mang theo passport để hoàn thuế >5.500¥!",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Gacha%2C+Stationery+Nh%E1%BA%ADt+%26+M%C3%B3c+kho%C3%A1+Pok%C3%A9mon%2FSanrio+Tokyo"
+    },
+    {
+      "item_id": "tk_s_omamori",
+      "emoji": "⛩️",
+      "name": "Bùa bình an Omamori & Đũa gỗ sơn mài",
+      "category": "craft",
+      "where_to_buy": "Đền Meiji Jingu / Khu lưu niệm Asakusa",
+      "price_range_vnd": "120k – 280k",
+      "packing_tip": "Nhỏ xinh, tinh tế và giàu ý nghĩa may mắn.",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%B9a+b%C3%ACnh+an+Omamori+%26+%C4%90%C5%A9a+g%E1%BB%97+s%C6%A1n+m%C3%A0i+Tokyo"
     }
   ],
   "practical_guide": {
@@ -1252,7 +1294,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:30:26.293221+00:00",
+      "timestamp": "2026-12-29T06:55:15.807442+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1261,7 +1303,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.293223+00:00",
+      "timestamp": "2026-12-29T06:55:15.807444+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1270,7 +1312,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.293224+00:00",
+      "timestamp": "2026-12-29T06:55:15.807445+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1279,7 +1321,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.293225+00:00",
+      "timestamp": "2026-12-29T06:55:15.807446+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1288,7 +1330,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:30:26.293226+00:00",
+      "timestamp": "2026-12-29T06:55:15.807447+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",
