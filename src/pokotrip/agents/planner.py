@@ -70,8 +70,15 @@ PACE_TEMPLATES: dict[str, list[SlotTemplate]] = {
 
 
 def build_day_templates(request: TripRequest, day_idx: int) -> list[SlotTemplate]:
-    """Select time-aware daily slots (including 04:30 cloud hunting, 05:00 sunrise, or 09:30 late brunch)."""
-    base = list(PACE_TEMPLATES.get(request.pace, PACE_TEMPLATES["balanced"]))
+    """Select time-aware daily slots tailored to BOTH start_mode AND travel_focus (photo / foodie / explore / balanced)."""
+    if request.start_mode == "evening_tour":
+        return [
+            SlotTemplate("afternoon_cafe", ("coffee",), "16:30", "17:40", "Cà phê mở màn chiều mát", "afternoon", 65),
+            SlotTemplate("sunset", ("activity",), "17:45", "18:45", "Ngắm hoàng hôn / Lên đèn", "sunset", 60),
+            SlotTemplate("dinner", ("lunch",), "19:00", "20:30", "Ăn tối món tủ", "night", 85),
+            SlotTemplate("nightlife", ("dinner", "afternoon_cafe"), "20:45", "22:15", "Food tour đêm / Chill quán bar", "night", 85),
+        ]
+
     if day_idx == 1 and request.start_mode == "cloud_hunting":
         return [
             SlotTemplate("cloud_hunting", ("sunset", "activity"), "04:55", "06:30", "Săn mây sáng sớm", "dawn", 95),
@@ -95,6 +102,41 @@ def build_day_templates(request: TripRequest, day_idx: int) -> list[SlotTemplate
             SlotTemplate("sunset", ("activity",), "16:45", "18:10", "Ngắm hoàng hôn cực phẩm", "sunset", 80),
             SlotTemplate("dinner", ("lunch",), "18:45", "20:30", "Ăn tối no nê", "night", 95),
         ]
+
+    # Tailor daily slot mix to user's main travel focus!
+    if request.travel_focus == "photo":
+        return [
+            SlotTemplate("coffee", ("breakfast", "afternoon_cafe"), "07:30", "08:50", "Cà phê sáng bắt nắng sớm", "morning", 75),
+            SlotTemplate("activity", ("sunset",), "09:10", "10:45", "Điểm check-in kiến trúc / cảnh đẹp", "morning", 85),
+            SlotTemplate("lunch", ("breakfast", "dinner"), "11:30", "12:50", "Ăn trưa quán xinh gọn gàng", "midday", 70),
+            SlotTemplate("afternoon_cafe", ("coffee",), "14:15", "15:45", "Cafe sống ảo góc ánh sáng chiều", "afternoon", 85),
+            SlotTemplate("sunset", ("activity",), "16:20", "17:55", "Săn ảnh giờ vàng & Hoàng hôn", "sunset", 85),
+            SlotTemplate("dinner", ("lunch", "nightlife"), "18:30", "20:05", "Ăn tối quán có không gian ấm đẹp", "night", 85),
+        ]
+
+    if request.travel_focus == "foodie":
+        return [
+            SlotTemplate("breakfast", ("lunch",), "07:30", "08:30", "Ăn sáng món tủ địa phương", "morning", 55),
+            SlotTemplate("coffee", ("afternoon_cafe",), "08:45", "09:45", "Cà phê ngon / Đặc sản uống sáng", "morning", 55),
+            SlotTemplate("breakfast", ("lunch", "afternoon_cafe"), "10:15", "11:10", "Ăn vặt / Món phải thử giữa sáng", "midday", 50),
+            SlotTemplate("lunch", ("dinner",), "12:00", "13:20", "Ăn trưa quán ruột đánh giá cao", "midday", 75),
+            SlotTemplate("afternoon_cafe", ("coffee",), "14:30", "15:50", "Trà chiều / Bánh ngọt & Dessert hot", "afternoon", 70),
+            SlotTemplate("dinner", ("lunch",), "18:00", "19:45", "Bữa tối đặc sản no căng", "night", 95),
+            SlotTemplate("nightlife", ("dinner", "afternoon_cafe"), "20:15", "21:45", "Chợ đêm & Ăn vặt chốt ngày", "night", 80),
+        ]
+
+    if request.travel_focus == "explore":
+        return [
+            SlotTemplate("breakfast", ("coffee",), "07:30", "08:25", "Ăn sáng nhanh nạp năng lượng", "morning", 50),
+            SlotTemplate("activity", ("sunset",), "08:45", "10:30", "Khám phá điểm biểu tượng 1", "morning", 95),
+            SlotTemplate("activity", ("afternoon_cafe", "coffee"), "10:50", "12:10", "Dạo phố / Trải nghiệm địa phương 2", "midday", 75),
+            SlotTemplate("lunch", ("dinner",), "12:30", "13:45", "Ăn trưa tiếp sức", "midday", 70),
+            SlotTemplate("afternoon_cafe", ("activity", "coffee"), "14:30", "15:55", "Nghỉ chân cafe / Tham quan nhẹ", "afternoon", 75),
+            SlotTemplate("sunset", ("activity",), "16:30", "18:00", "Đón hoàng hôn & ngắm cảnh", "sunset", 80),
+            SlotTemplate("dinner", ("lunch",), "18:30", "20:10", "Ăn tối tụ tập", "night", 90),
+            SlotTemplate("nightlife", ("afternoon_cafe",), "20:40", "22:00", "Dạo phố đêm", "night", 75),
+        ]
+
     if request.start_mode == "late_chill":
         return [
             SlotTemplate("breakfast", ("coffee", "lunch"), "09:30", "10:40", "Brunch / Ăn sáng muộn", "morning", 70),
@@ -105,7 +147,7 @@ def build_day_templates(request: TripRequest, day_idx: int) -> list[SlotTemplate
             SlotTemplate("dinner", ("lunch",), "18:45", "20:30", "Ăn tối chill", "night", 95),
             SlotTemplate("nightlife", ("afternoon_cafe",), "21:00", "22:30", "Chill tối / Dạo đêm", "night", 80),
         ]
-    return base
+    return list(PACE_TEMPLATES.get(request.pace, PACE_TEMPLATES["balanced"]))
 
 
 def _backup_reason(primary: PlaceCandidate, alt: PlaceCandidate, idx: int) -> str:
@@ -513,6 +555,23 @@ class PlannerAgent(BaseCrewAgent):
                 kws = cuisine_keywords.get(pref, ())
                 if kws and any(k in text for k in kws):
                     bonus += 0.75
+
+            # Boost places matching any user-pinned "Must-Try" dish/experience (e.g. "Malo", "Lẩu gà lá é")!
+            for pinned in request.pinned_must_try:
+                p_low = pinned.strip().lower()
+                if p_low and any(tok in text for tok in p_low.split() if len(tok) >= 3):
+                    bonus += 1.6
+
+            # Travel focus weighting (photo vs foodie vs explore)
+            if request.travel_focus == "photo":
+                if (not p.indoor) or any(k in text for k in ("view", "sống ảo", "ghibli", "check-in", "hoàng hôn", "đồi", "hoa", "cầu thang", "biểu tượng")):
+                    bonus += 0.85
+            elif request.travel_focus == "foodie":
+                if p.signature_items or (p.rating or 0) >= 4.5 or any(k in text for k in ("michelin", "đặc sản", "ngon", "hải sản", "mochi", "malo", "lẩu", "phở", "ramen")):
+                    bonus += 0.85
+            elif request.travel_focus == "explore":
+                if p.category in {"activity", "sunset", "cloud_hunting"} or any(k in text for k in ("đạp xe", "waterbus", "biển", "đồi", "phố", "bảo tàng", "ga")):
+                    bonus += 0.85
 
             # Budget preference
             if request.budget == "budget" and p.price_level == "$":

@@ -3,7 +3,7 @@
   "title": "Đà Lạt 2 Ngày: Săn Quán Hot & Tuyến Thẳng Không Vòng Ngược",
   "subtitle": "Từ Túi Mơ To xuôi Ga cổ, Hồ Xuân Hương tới Đồi Thông & Lẩu Gà Lá É — có sẵn option trú mưa!",
   "destination": "Đà Lạt",
-  "created_at": "2026-12-29T06:21:19.529660+00:00",
+  "created_at": "2026-12-29T06:28:42.357642+00:00",
   "center": {
     "destination": "Đà Lạt",
     "display_name": "Đà Lạt, Lâm Đồng, Việt Nam",
@@ -14,6 +14,7 @@
   },
   "island_theme": "highland_pine",
   "group_size": 2,
+  "travel_focus": "balanced",
   "start_mode": "cloud_hunting",
   "start_time": "04:30",
   "cafe_style": "both",
@@ -32,6 +33,99 @@
   ],
   "budget": "moderate",
   "transport": "scooter",
+  "must_try": [
+    {
+      "item_id": "dl_cloud",
+      "emoji": "☁️",
+      "name": "Săn mây bình minh 04:30",
+      "kind": "experience",
+      "why_famous": "Trải nghiệm biểu tượng nhất Đà Lạt — đứng trên đồi thông đón biển mây trắng bồng bềnh trước khi mặt trời lên.",
+      "best_time": "04:30 – 06:30 sáng",
+      "price_hint": "0đ – 120k",
+      "matched_slot_id": "dl_d1_s0",
+      "matched_place_name": "Săn Mây Cầu Gỗ Trại Mát / Đồi Chè",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=S%C4%83n+m%C3%A2y+b%C3%ACnh+minh+04%3A30+%C4%90%C3%A0+L%E1%BA%A1t",
+      "source": "curated"
+    },
+    {
+      "item_id": "dl_banhcan",
+      "emoji": "🍳",
+      "name": "Bánh căn trứng lòng đào chấm xíu mại",
+      "kind": "food",
+      "why_famous": "Đổ khuôn đất nóng hổi giữa sáng se lạnh, chấm chén nước xíu mại mỡ hành béo thơm nức mũi.",
+      "best_time": "Bữa sáng 07:30 – 09:30",
+      "price_hint": "45k – 70k",
+      "matched_slot_id": "dl_d1_s2",
+      "matched_place_name": "Bánh Căn Lệ Yersin",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+c%C4%83n+tr%E1%BB%A9ng+l%C3%B2ng+%C4%91%C3%A0o+ch%E1%BA%A5m+x%C3%ADu+m%E1%BA%A1i+%C4%90%C3%A0+L%E1%BA%A1t",
+      "source": "curated"
+    },
+    {
+      "item_id": "dl_lauge",
+      "emoji": "🍲",
+      "name": "Lẩu gà lá é măng tươi",
+      "kind": "food",
+      "why_famous": "Nồi lẩu sôi sùng sục thơm mùi lá é the cay, ăn tối khi Đà Lạt xuống 16°C là chân ái.",
+      "best_time": "Bữa tối trời lạnh",
+      "price_hint": "120k – 180k/người",
+      "matched_slot_id": "dl_d1_s7",
+      "matched_place_name": "Lẩu Gà Lá É Tao Ngộ (Đường 3/4)",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u+g%C3%A0+l%C3%A1+%C3%A9+m%C4%83ng+t%C6%B0%C6%A1i+%C4%90%C3%A0+L%E1%BA%A1t",
+      "source": "curated"
+    },
+    {
+      "item_id": "dl_banhuot",
+      "emoji": "🍗",
+      "name": "Bánh ướt lòng gà trứng non",
+      "kind": "food",
+      "why_famous": "Bánh ướt mềm mướt trộn thịt gà ta xé phay, lòng trứng non và nước mắm chua ngọt cực dính.",
+      "best_time": "Ăn trưa / Xế chiều",
+      "price_hint": "55k – 80k",
+      "matched_slot_id": "dl_d2_s3",
+      "matched_place_name": "Bánh Ướt Lòng Gà Long",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+%C6%B0%E1%BB%9Bt+l%C3%B2ng+g%C3%A0+tr%E1%BB%A9ng+non+%C4%90%C3%A0+L%E1%BA%A1t",
+      "source": "curated"
+    },
+    {
+      "item_id": "dl_suadau",
+      "emoji": "🥛",
+      "name": "Sữa đậu nành nóng & Bánh tráng nướng",
+      "kind": "drink",
+      "why_famous": "Combo chốt đêm không thể thiếu ở chợ đêm Đà Lạt — tay cầm ly sữa nóng, tay ăn bánh tráng nướng giòn rụm.",
+      "best_time": "Tối muộn 20:30+",
+      "price_hint": "30k – 65k",
+      "matched_slot_id": "dl_d1_s4",
+      "matched_place_name": "Nem Nướng Bà Hùng Phan Đình Phùng",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=S%E1%BB%AFa+%C4%91%E1%BA%ADu+n%C3%A0nh+n%C3%B3ng+%26+B%C3%A1nh+tr%C3%A1ng+n%C6%B0%E1%BB%9Bng+%C4%90%C3%A0+L%E1%BA%A1t",
+      "source": "curated"
+    },
+    {
+      "item_id": "dl_kembo",
+      "emoji": "🥑",
+      "name": "Kem bơ Đà Lạt (Thanh Thảo / Nari)",
+      "kind": "food",
+      "why_famous": "Bơ sáp Đà Lạt xay mịn béo ngậy phủ viên kem dừa mát lạnh & dừa sấy giòn.",
+      "best_time": "Tráng miệng chiều",
+      "price_hint": "30k – 45k",
+      "matched_slot_id": "dl_d1_s3",
+      "matched_place_name": "Ga Đà Lạt (Nhà ga cổ)",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Kem+b%C6%A1+%C4%90%C3%A0+L%E1%BA%A1t+%28Thanh+Th%E1%BA%A3o+%2F+Nari%29+%C4%90%C3%A0+L%E1%BA%A1t",
+      "source": "curated"
+    },
+    {
+      "item_id": "dl_hong",
+      "emoji": "🍓",
+      "name": "Dâu tây tươi & Hồng treo gió mang về",
+      "kind": "souvenir",
+      "why_famous": "Đặc sản mua làm quà chuẩn gu Đà Lạt — nhớ mua ở vườn/tiệm uy tín để hồng dẻo mật ngọt thanh.",
+      "best_time": "Trước khi về",
+      "price_hint": "120k – 280k",
+      "matched_slot_id": "dl_d1_s8",
+      "matched_place_name": "Chợ Đêm Đà Lạt & Sữa Đậu Nành Tăng Bạt Hổ",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=D%C3%A2u+t%C3%A2y+t%C6%B0%C6%A1i+%26+H%E1%BB%93ng+treo+gi%C3%B3+mang+v%E1%BB%81+%C4%90%C3%A0+L%E1%BA%A1t",
+      "source": "curated"
+    }
+  ],
   "practical_guide": {
     "best_area_summary": "Ưu tiên ở **Phường 1, Phường 2 hoặc đầu Phường 10 (quanh Hồ Xuân Hương / Yersin)** — nằm đúng trục giữa tuyến Bắc → Nam nên sáng đi Túi Mơ To, chiều xuống Đồi Thông đều cực gần, không phải chạy ngược dốc.",
     "stay_options": [
@@ -2425,7 +2519,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:21:19.529394+00:00",
+      "timestamp": "2026-12-29T06:28:42.357422+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -2434,7 +2528,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.529652+00:00",
+      "timestamp": "2026-12-29T06:28:42.357633+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -2443,7 +2537,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.529654+00:00",
+      "timestamp": "2026-12-29T06:28:42.357635+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -2452,7 +2546,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.529655+00:00",
+      "timestamp": "2026-12-29T06:28:42.357637+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -2461,7 +2555,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.529657+00:00",
+      "timestamp": "2026-12-29T06:28:42.357638+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

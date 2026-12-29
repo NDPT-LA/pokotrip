@@ -7,6 +7,7 @@ import re
 import uuid
 from typing import Awaitable, Callable
 
+from pokotrip.agents.must_try import build_must_try_checklist
 from pokotrip.agents.navigator import NavigatorAgent
 from pokotrip.agents.planner import PlannerAgent
 from pokotrip.agents.practical import build_practical_guide
@@ -40,7 +41,7 @@ def _pick_island_theme(destination: str, center: GeoCenter) -> IslandTheme:
         return "highland_pine"
     if any(k in low for k in ("tokyo", "kyoto", "osaka", "seoul", "japan", "nhật", "hàn")):
         return "sakura_town"
-    if any(k in low for k in ("đà nẵng", "da nang", "nha trang", "phú quốc", "phu quoc", "vũng tàu", "hội an", "hoi an", "bali")):
+    if any(k in low for k in ("đà nẵng", "da nang", "nha trang", "phú quốc", "phu quoc", "vũng tàu", "hội an", "hoi an", "bali", "trường châu", "truong chau", "cheung chau")):
         return "coastal_breeze"
     if center.country_code in {"jp", "kr"}:
         return "sakura_town"
@@ -120,6 +121,7 @@ class TripOrchestrator:
         )
 
         practical_guide = build_practical_guide(request, center, days, osm_stays=osm_stays)
+        must_try = build_must_try_checklist(center, days, social_signals=signals)
         theme = _pick_island_theme(request.destination, center)
         trip = TripAgenda(
             trip_id=trip_id,
@@ -129,6 +131,7 @@ class TripOrchestrator:
             center=center,
             island_theme=theme,
             group_size=request.group_size,
+            travel_focus=request.travel_focus,
             start_mode=request.start_mode,
             start_time=request.start_time,
             cafe_style=request.cafe_style,
@@ -138,6 +141,7 @@ class TripOrchestrator:
             vibes=request.vibes,
             budget=request.budget,
             transport=request.transport,
+            must_try=must_try,
             practical_guide=practical_guide,
             days=days,
             crew_log=crew_log,

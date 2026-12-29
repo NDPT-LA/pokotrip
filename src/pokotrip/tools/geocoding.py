@@ -128,6 +128,30 @@ KNOWN_DESTINATIONS: dict[str, GeoCenter] = {
         country_code="kr",
         bbox=[37.51, 37.60, 126.88, 127.06],
     ),
+    "truong chau": GeoCenter(
+        destination="Trường Châu",
+        display_name="Cheung Chau Island, Hong Kong",
+        lat=22.2082,
+        lon=114.0285,
+        country_code="hk",
+        bbox=[22.198, 22.220, 114.018, 114.040],
+    ),
+    "trường châu": GeoCenter(
+        destination="Trường Châu",
+        display_name="Cheung Chau Island, Hong Kong",
+        lat=22.2082,
+        lon=114.0285,
+        country_code="hk",
+        bbox=[22.198, 22.220, 114.018, 114.040],
+    ),
+    "cheung chau": GeoCenter(
+        destination="Trường Châu",
+        display_name="Cheung Chau Island, Hong Kong",
+        lat=22.2082,
+        lon=114.0285,
+        country_code="hk",
+        bbox=[22.198, 22.220, 114.018, 114.040],
+    ),
 }
 
 

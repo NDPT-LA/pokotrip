@@ -10,7 +10,22 @@ export type SlotCategory =
   | "nightlife";
 
 export type TimeOfDay = "dawn" | "morning" | "midday" | "afternoon" | "sunset" | "night";
-export type StartScheduleMode = "cloud_hunting" | "sunrise" | "standard" | "late_chill";
+export type StartScheduleMode = "cloud_hunting" | "sunrise" | "standard" | "late_chill" | "evening_tour";
+export type TravelFocus = "balanced" | "photo" | "foodie" | "explore";
+
+export interface MustTryItem {
+  item_id: string;
+  emoji: string;
+  name: string;
+  kind: "food" | "drink" | "experience" | "souvenir";
+  why_famous: string;
+  best_time: string;
+  price_hint: string;
+  matched_slot_id: string | null;
+  matched_place_name: string;
+  maps_url: string;
+  source: "curated" | "duckduckgo";
+}
 export type TravelMode = "walk" | "scooter" | "taxi";
 export type IslandTheme = "highland_pine" | "sunny_street" | "sakura_town" | "coastal_breeze";
 export type CafeStyle = "view" | "quality" | "both";
@@ -175,6 +190,7 @@ export interface TripAgenda {
   center: GeoCenter;
   island_theme: IslandTheme;
   group_size?: number;
+  travel_focus?: TravelFocus;
   start_mode?: StartScheduleMode;
   start_time?: string;
   cafe_style?: CafeStyle;
@@ -184,6 +200,7 @@ export interface TripAgenda {
   vibes: string[];
   budget: string;
   transport: TravelMode;
+  must_try?: MustTryItem[];
   practical_guide?: TripPracticalGuide | null;
   days: DayPlan[];
   crew_log: AgentEvent[];
@@ -207,8 +224,10 @@ export interface TripRequestPayload {
   destination: string;
   days: number;
   group_size: number;
+  travel_focus: TravelFocus;
   start_mode: StartScheduleMode;
   start_time: string;
+  pinned_must_try: string[];
   vibes: string[];
   cafe_style: CafeStyle;
   cuisine_prefs: string[];

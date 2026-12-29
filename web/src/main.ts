@@ -1,6 +1,7 @@
 import "./styles/main.css";
 import { PokoApiClient } from "./api";
 import { CozyAudio } from "./audio";
+import { getCityPlannerPreset } from "./cityPresets";
 import { CozyIslandScene } from "./scene/CozyIslandScene";
 import {
   CATEGORY_META,
@@ -8,9 +9,11 @@ import {
   type AgentEvent,
   type CafeStyle,
   type DayPlan,
+  type MustTryItem,
   type StartScheduleMode,
   type StayStyle,
   type TimeOfDay,
+  type TravelFocus,
   type TravelMode,
   type TripAgenda,
   type TripSummary,
@@ -23,11 +26,30 @@ interface AppState {
   summaries: TripSummary[];
   currentTrip: TripAgenda | null;
   currentDayIndex: number;
-  activeTab: "day" | "practical";
+  activeTab: "day" | "must_try" | "practical";
   selectedSlotId: string | null;
   openBackupSlots: Set<string>;
+  stampedMustTry: Set<string>;
   tourTimer: number | null;
   planningBusy: boolean;
+}
+
+function loadStampedItems(): Set<string> {
+  try {
+    const raw = localStorage.getItem("pokotrip_stamps");
+    if (raw) return new Set(JSON.parse(raw) as string[]);
+  } catch {
+    // ignore storage restrictions
+  }
+  return new Set();
+}
+
+function saveStampedItems(stamps: Set<string>): void {
+  try {
+    localStorage.setItem("pokotrip_stamps", JSON.stringify(Array.from(stamps)));
+  } catch {
+    // ignore
+  }
 }
 
 const state: AppState = {
@@ -37,6 +59,7 @@ const state: AppState = {
   activeTab: "day",
   selectedSlotId: null,
   openBackupSlots: new Set(),
+  stampedMustTry: loadStampedItems(),
   tourTimer: null,
   planningBusy: false,
 };
@@ -101,11 +124,22 @@ function mountShell(): void {
         <form id="planner-form">
           <div class="form-group">
             <label for="inp-dest">Bạn muốn đi đâu?</label>
-            <input id="inp-dest" class="text-input" placeholder="Ví dụ: Đà Lạt, Hà Nội, Đà Nẵng, Hội An, Kyoto..." value="Đà Nẵng" required />
+            <input id="inp-dest" class="text-input" placeholder="Ví dụ: Đà Lạt, Trường Châu, Đà Nẵng, Hội An, Sài Gòn, Tokyo..." value="Đà Lạt" required />
             <div class="quick-cities">
-              ${["Đà Lạt", "Hà Nội", "Đà Nẵng", "Hội An", "Sài Gòn", "Kyoto", "Bangkok"]
+              ${["Đà Lạt", "Trường Châu", "Đà Nẵng", "Hội An", "Sài Gòn", "Hà Nội", "Tokyo", "Bangkok"]
                 .map((c) => `<button type="button" class="chip-btn city-quick" data-city="${c}">${c}</button>`)
                 .join("")}
+            </div>
+            <div id="city-transport-hint" class="city-hint-note"></div>
+          </div>
+
+          <div class="form-group">
+            <label>🎯 Mục tiêu chuyến đi của bạn (đổi hẳn cách xếp lịch!)</label>
+            <div class="vibe-chips" id="focus-chips">
+              <button type="button" class="chip-btn selected" data-focus="balanced">⚖️ Cân bằng tất cả</button>
+              <button type="button" class="chip-btn" data-focus="photo">📸 Chụp hình / Sống ảo</button>
+              <button type="button" class="chip-btn" data-focus="foodie">🍜 Ăn sập / Food Tour</button>
+              <button type="button" class="chip-btn" data-focus="explore">🎢 Đi chơi / Khám phá</button>
             </div>
           </div>
 
@@ -151,7 +185,7 @@ function mountShell(): void {
               <label for="inp-transport">Di chuyển</label>
               <select id="inp-transport" class="select-input">
                 <option value="scooter" selected>🛵 Xe máy</option>
-                <option value="walk">🚶 Đi bộ / Tàu</option>
+                <option value="walk">🚶 Đi bộ / Xe đạp / Tàu</option>
                 <option value="taxi">🚕 Taxi / Ô tô</option>
               </select>
             </div>
@@ -167,14 +201,9 @@ function mountShell(): void {
           </div>
 
           <div class="form-group">
-            <label>⏰ Mốc khởi hành & Hoạt động giờ vàng</label>
+            <label id="lbl-schedule-mode">⏰ Mốc khởi hành gợi ý cho Đà Lạt</label>
             <div class="schedule-mode-row">
-              <div class="vibe-chips" id="start-mode-chips">
-                <button type="button" class="chip-btn" data-start-mode="cloud_hunting" data-default-time="04:30">☁️ Săn mây (04:30)</button>
-                <button type="button" class="chip-btn" data-start-mode="sunrise" data-default-time="05:00">🌅 Bình minh (05:00)</button>
-                <button type="button" class="chip-btn selected" data-start-mode="standard" data-default-time="07:30">☀️ Chuẩn (07:30)</button>
-                <button type="button" class="chip-btn" data-start-mode="late_chill" data-default-time="09:30">😴 Dậy trễ (09:30)</button>
-              </div>
+              <div class="vibe-chips" id="start-mode-chips"></div>
               <div class="start-time-picker">
                 <label for="inp-start-time">Giờ đi:</label>
                 <input id="inp-start-time" type="time" class="time-input" value="07:30" />
@@ -182,7 +211,12 @@ function mountShell(): void {
             </div>
           </div>
 
-          <div class="form-group">
+          <div class="form-group" id="must-try-preview-group" style="display:none">
+            <label id="lbl-must-try-preview">🏅 Phải ăn / thử (bấm để ghim vào lịch)</label>
+            <div class="vibe-chips" id="pinned-must-try-chips"></div>
+          </div>
+
+          <div class="form-group" id="cafe-style-group">
             <label>Gu quán Cà phê</label>
             <div class="vibe-chips" id="cafe-style-chips">
               <button type="button" class="chip-btn" data-cafe="view">🏞️ Lấy view đẹp / sống ảo</button>
@@ -191,7 +225,7 @@ function mountShell(): void {
             </div>
           </div>
 
-          <div class="form-group">
+          <div class="form-group" id="cuisine-group">
             <label>Gu Ăn uống (chọn nhiều)</label>
             <div class="vibe-chips" id="cuisine-chips">
               <button type="button" class="chip-btn selected" data-cuisine="local">🥢 Đặc sản local</button>
@@ -200,16 +234,6 @@ function mountShell(): void {
               <button type="button" class="chip-btn" data-cuisine="western">🍝 Món Âu / Brunch</button>
               <button type="button" class="chip-btn" data-cuisine="bbq_seafood">🔥 Nướng / Hải sản</button>
               <button type="button" class="chip-btn" data-cuisine="street_food">🍡 Ăn vặt / Đêm</button>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label>Gu đi chơi & không khí</label>
-            <div class="vibe-chips" id="vibe-chips">
-              <button type="button" class="chip-btn selected" data-vibe="hot_tiktok">🔥 Hot TikTok</button>
-              <button type="button" class="chip-btn selected" data-vibe="cozy_cafe">☕ Cafe chill</button>
-              <button type="button" class="chip-btn" data-vibe="sunset">🌅 Ngắm hoàng hôn</button>
-              <button type="button" class="chip-btn" data-vibe="nightlife">🏮 Chill đêm</button>
             </div>
           </div>
 
@@ -287,17 +311,43 @@ function bindGlobalControls(): void {
     if (e.target === plannerModal && !state.planningBusy) plannerModal.classList.remove("open");
   });
 
+  const destInput = document.getElementById("inp-dest") as HTMLInputElement;
+  destInput.addEventListener("input", () => {
+    syncPlannerFormToCity(destInput.value, false);
+  });
+
   document.querySelectorAll<HTMLButtonElement>(".city-quick").forEach((btn) => {
     btn.addEventListener("click", () => {
-      (document.getElementById("inp-dest") as HTMLInputElement).value = btn.dataset.city ?? "";
+      const city = btn.dataset.city ?? "";
+      destInput.value = city;
+      syncPlannerFormToCity(city, true);
       audio.playPop(560);
     });
   });
 
-  document.querySelectorAll<HTMLButtonElement>("#vibe-chips .chip-btn, #cuisine-chips .chip-btn").forEach((btn) => {
+  document.querySelectorAll<HTMLButtonElement>("#cuisine-chips .chip-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       btn.classList.toggle("selected");
       audio.playPop(580);
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>("#focus-chips .chip-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#focus-chips .chip-btn").forEach((b) => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      const focus = (btn.dataset.focus ?? "balanced") as TravelFocus;
+      // Gently align cafe style when user chooses photo-first vs foodie-first
+      if (focus === "photo") {
+        document.querySelectorAll<HTMLButtonElement>("#cafe-style-chips .chip-btn").forEach((b) => {
+          b.classList.toggle("selected", b.dataset.cafe === "view");
+        });
+      } else if (focus === "foodie") {
+        document.querySelectorAll<HTMLButtonElement>("#cafe-style-chips .chip-btn").forEach((b) => {
+          b.classList.toggle("selected", b.dataset.cafe === "quality");
+        });
+      }
+      audio.playPop(620);
     });
   });
 
@@ -309,17 +359,7 @@ function bindGlobalControls(): void {
     });
   });
 
-  document.querySelectorAll<HTMLButtonElement>("#start-mode-chips .chip-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll("#start-mode-chips .chip-btn").forEach((b) => b.classList.remove("selected"));
-      btn.classList.add("selected");
-      const defTime = btn.dataset.defaultTime;
-      if (defTime) {
-        (document.getElementById("inp-start-time") as HTMLInputElement).value = defTime;
-      }
-      audio.playPop(640);
-    });
-  });
+  syncPlannerFormToCity(destInput.value, true);
 
   document.getElementById("planner-form")!.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -399,6 +439,13 @@ function renderDayControls(): void {
     )
     .join("");
 
+  const mustTryList = trip.must_try ?? [];
+  const stampedCount = mustTryList.filter((m) => state.stampedMustTry.has(`${trip.trip_id}:${m.item_id}`)).length;
+  const mustTryTab =
+    mustTryList.length > 0
+      ? `<button type="button" id="btn-must-try-tab" class="day-tab must-try-tab ${state.activeTab === "must_try" ? "active" : ""}">🏅 Phải thử (${stampedCount}/${mustTryList.length})</button>`
+      : "";
+
   const practicalTab = trip.practical_guide
     ? `<button type="button" id="btn-practical-tab" class="day-tab practical-tab ${state.activeTab === "practical" ? "active" : ""}">🏡 Phòng · Xe · Chi phí</button>`
     : "";
@@ -407,7 +454,16 @@ function renderDayControls(): void {
   const groupCount = trip.group_size ?? 2;
 
   const bannerHtml =
-    state.activeTab === "practical" && trip.practical_guide
+    state.activeTab === "must_try"
+      ? `
+      <div class="day-meta-banner">
+        <strong>🏅 Sổ Tay Phải Ăn / Phải Thử ở ${escapeHtml(trip.destination)}</strong>
+        <span>Bấm vào từng món để đóng dấu đã thử, hoặc bấm "Tới quán trên đảo 3D" để nhảy thẳng tới địa điểm trong lịch trình!</span>
+        <div class="linearity-pills">
+          <span class="pill-mini linear-good">✨ Đã đóng dấu ${stampedCount}/${mustTryList.length} đặc sản</span>
+        </div>
+      </div>`
+      : state.activeTab === "practical" && trip.practical_guide
       ? `
       <div class="day-meta-banner">
         <strong>🏡 Cẩm nang Phòng ở, Thuê xe & Dự trù (${groupCount} người)</strong>
@@ -431,7 +487,7 @@ function renderDayControls(): void {
 
   el.innerHTML = `
     <div class="day-tabs-row">
-      <div class="day-tabs">${tabs}${practicalTab}</div>
+      <div class="day-tabs">${tabs}${mustTryTab}${practicalTab}</div>
       <button type="button" id="btn-tour-toggle" class="btn-tour ${playing ? "playing" : ""}">
         ${playing ? "⏸ Dừng tour" : "▶ Đi thử tuyến"}
       </button>
@@ -449,6 +505,14 @@ function renderDayControls(): void {
       audio.playPop(590);
       renderAllCurrentDay();
     });
+  });
+
+  document.getElementById("btn-must-try-tab")?.addEventListener("click", () => {
+    stopTour();
+    state.activeTab = "must_try";
+    audio.playPop(660);
+    renderDayControls();
+    renderTimeline();
   });
 
   document.getElementById("btn-practical-tab")?.addEventListener("click", () => {
@@ -472,6 +536,10 @@ function renderDayControls(): void {
 
 function renderTimeline(): void {
   const container = document.getElementById("timeline-scroll")!;
+  if (state.activeTab === "must_try" && state.currentTrip) {
+    renderMustTryStampPanel(container, state.currentTrip);
+    return;
+  }
   if (state.activeTab === "practical" && state.currentTrip?.practical_guide) {
     renderPracticalGuidePanel(container, state.currentTrip);
     return;
@@ -744,6 +812,78 @@ function stopTour(): void {
   }
 }
 
+function syncPlannerFormToCity(destination: string, updateTransport: boolean): void {
+  const preset = getCityPlannerPreset(destination);
+
+  // Highlight active quick-city pill
+  document.querySelectorAll<HTMLButtonElement>(".city-quick").forEach((b) => {
+    b.classList.toggle("selected", (b.dataset.city ?? "").toLowerCase() === destination.trim().toLowerCase());
+  });
+
+  const hintEl = document.getElementById("city-transport-hint");
+  if (hintEl) hintEl.textContent = `💡 ${preset.transportHint}`;
+
+  const notesEl = document.getElementById("inp-notes") as HTMLInputElement | null;
+  if (notesEl) notesEl.placeholder = preset.notesPlaceholder;
+
+  if (updateTransport) {
+    const transSel = document.getElementById("inp-transport") as HTMLSelectElement | null;
+    if (transSel) transSel.value = preset.defaultTransport;
+  }
+
+  // Dynamically rebuild destination-appropriate golden-hour / start-mode chips!
+  const lblMode = document.getElementById("lbl-schedule-mode");
+  if (lblMode) lblMode.textContent = `⏰ Mốc khởi hành gợi ý cho ${preset.displayName}`;
+
+  const chipsWrap = document.getElementById("start-mode-chips");
+  const timeInput = document.getElementById("inp-start-time") as HTMLInputElement | null;
+  if (chipsWrap) {
+    chipsWrap.innerHTML = preset.timeOptions
+      .map(
+        (opt, idx) =>
+          `<button type="button" class="chip-btn ${idx === 0 ? "selected" : ""}" data-start-mode="${opt.mode}" data-default-time="${opt.time}">${escapeHtml(opt.label)}</button>`
+      )
+      .join("");
+    if (timeInput && preset.timeOptions[0]) {
+      timeInput.value = preset.timeOptions[0].time;
+    }
+    chipsWrap.querySelectorAll<HTMLButtonElement>(".chip-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        chipsWrap.querySelectorAll(".chip-btn").forEach((b) => b.classList.remove("selected"));
+        btn.classList.add("selected");
+        if (timeInput && btn.dataset.defaultTime) timeInput.value = btn.dataset.defaultTime;
+        audio.playPop(640);
+      });
+    });
+  }
+
+  // Dynamically show city-specific "Đi X phải ăn/thử Y" chips!
+  const mtGroup = document.getElementById("must-try-preview-group");
+  const mtLbl = document.getElementById("lbl-must-try-preview");
+  const mtChips = document.getElementById("pinned-must-try-chips");
+  if (mtGroup && mtLbl && mtChips) {
+    if (preset.mustTryChips.length > 0) {
+      mtGroup.style.display = "block";
+      mtLbl.textContent = `🏅 Đi ${preset.displayName} phải ăn / thử (bấm để ghim vào lịch)`;
+      mtChips.innerHTML = preset.mustTryChips
+        .map(
+          (c, idx) =>
+            `<button type="button" class="chip-btn ${idx < 2 ? "selected" : ""}" data-must-try="${escapeHtml(c.keyword)}">${c.emoji} ${escapeHtml(c.label)}</button>`
+        )
+        .join("");
+      mtChips.querySelectorAll<HTMLButtonElement>(".chip-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          btn.classList.toggle("selected");
+          audio.playPop(600);
+        });
+      });
+    } else {
+      mtGroup.style.display = "none";
+      mtChips.innerHTML = "";
+    }
+  }
+}
+
 async function handleCreateTrip(): Promise<void> {
   const dest = (document.getElementById("inp-dest") as HTMLInputElement).value.trim();
   const days = Number((document.getElementById("inp-days") as HTMLSelectElement).value);
@@ -753,6 +893,7 @@ async function handleCreateTrip(): Promise<void> {
   const transport = (document.getElementById("inp-transport") as HTMLSelectElement).value as TravelMode;
   const stayStyle = (document.getElementById("inp-stay") as HTMLSelectElement).value as StayStyle;
   const customNotes = (document.getElementById("inp-notes") as HTMLInputElement).value.trim();
+  const travelFocus = (document.querySelector<HTMLButtonElement>("#focus-chips .chip-btn.selected")?.dataset.focus ?? "balanced") as TravelFocus;
   const startMode = (document.querySelector<HTMLButtonElement>("#start-mode-chips .chip-btn.selected")?.dataset.startMode ?? "standard") as StartScheduleMode;
   const startTime = (document.getElementById("inp-start-time") as HTMLInputElement).value || "07:30";
 
@@ -760,9 +901,17 @@ async function handleCreateTrip(): Promise<void> {
   const cuisinePrefs = Array.from(document.querySelectorAll<HTMLButtonElement>("#cuisine-chips .chip-btn.selected"))
     .map((b) => b.dataset.cuisine!)
     .filter(Boolean);
-  const vibes = Array.from(document.querySelectorAll<HTMLButtonElement>("#vibe-chips .chip-btn.selected"))
-    .map((b) => b.dataset.vibe!)
+  const pinnedMustTry = Array.from(document.querySelectorAll<HTMLButtonElement>("#pinned-must-try-chips .chip-btn.selected"))
+    .map((b) => b.dataset.mustTry!)
     .filter(Boolean);
+  const derivedVibes =
+    travelFocus === "photo"
+      ? ["hot_tiktok", "cozy_cafe", "sunset"]
+      : travelFocus === "foodie"
+      ? ["local_food", "hot_tiktok", "nightlife"]
+      : travelFocus === "explore"
+      ? ["sunset", "hot_tiktok", "local_food"]
+      : ["hot_tiktok", "cozy_cafe", "local_food"];
 
   const consoleEl = document.getElementById("crew-console")!;
   const submitBtn = document.getElementById("btn-submit-plan") as HTMLButtonElement;
@@ -787,8 +936,10 @@ async function handleCreateTrip(): Promise<void> {
         destination: dest,
         days,
         group_size: groupSize,
+        travel_focus: travelFocus,
         start_mode: startMode,
         start_time: startTime,
+        pinned_must_try: pinnedMustTry,
         cafe_style: cafeStyle,
         cuisine_prefs: cuisinePrefs.length ? cuisinePrefs : ["local"],
         stay_style: stayStyle,
@@ -796,7 +947,7 @@ async function handleCreateTrip(): Promise<void> {
         transport,
         budget,
         custom_notes: customNotes,
-        vibes: vibes.length ? vibes : ["hot_tiktok", "cozy_cafe", "local_food"],
+        vibes: derivedVibes,
       },
       pushMsg
     );
@@ -824,6 +975,91 @@ async function handleCreateTrip(): Promise<void> {
     submitBtn.disabled = false;
     submitBtn.textContent = "🐾 Lên lịch + Phòng ở + Thuê xe + Combo!";
   }
+}
+
+function renderMustTryStampPanel(container: HTMLElement, trip: TripAgenda): void {
+  const items: MustTryItem[] = trip.must_try ?? [];
+  if (items.length === 0) {
+    container.innerHTML = `<section class="practical-card"><p class="practical-desc">Chưa có danh sách đặc sản phải thử cho điểm đến này.</p></section>`;
+    return;
+  }
+
+  const kindLabel: Record<string, string> = {
+    food: "🍽️ Món phải ăn",
+    drink: "🥤 Thức uống",
+    experience: "✨ Trải nghiệm",
+    souvenir: "🎁 Quà mang về",
+  };
+
+  container.innerHTML = items
+    .map((item) => {
+      const stampKey = `${trip.trip_id}:${item.item_id}`;
+      const isStamped = state.stampedMustTry.has(stampKey);
+      return `
+      <article class="stamp-card ${isStamped ? "stamped" : ""}">
+        <div class="stamp-top">
+          <div class="stamp-title-wrap">
+            <span class="stamp-emoji">${item.emoji}</span>
+            <div>
+              <h4>${escapeHtml(item.name)}</h4>
+              <div class="stamp-meta">
+                <span>${kindLabel[item.kind] ?? "✨ Đặc sản"}</span>
+                · <span>⏰ ${escapeHtml(item.best_time)}</span>
+                ${item.price_hint ? ` · <span>💸 ${escapeHtml(item.price_hint)}</span>` : ""}
+              </div>
+            </div>
+          </div>
+          <button type="button" class="btn-stamp ${isStamped ? "stamped" : ""}" data-stamp-key="${escapeHtml(stampKey)}">
+            ${isStamped ? "✅ Đã thử!" : "⭕ Đóng dấu"}
+          </button>
+        </div>
+        <p class="practical-desc">${escapeHtml(item.why_famous)}</p>
+        <div class="slot-actions">
+          ${
+            item.matched_slot_id
+              ? `<button type="button" class="btn-jump-slot" data-jump-slot="${escapeHtml(item.matched_slot_id)}">📍 Có trong lịch: ${escapeHtml(item.matched_place_name)} →</button>`
+              : ""
+          }
+          ${
+            item.maps_url
+              ? `<a class="btn-link-map" href="${escapeHtml(item.maps_url)}" target="_blank" rel="noopener noreferrer">🗺️ Tìm quán gần nhất ↗</a>`
+              : ""
+          }
+        </div>
+      </article>`;
+    })
+    .join("");
+
+  container.querySelectorAll<HTMLButtonElement>(".btn-stamp").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const key = btn.dataset.stampKey!;
+      if (state.stampedMustTry.has(key)) {
+        state.stampedMustTry.delete(key);
+        audio.playPop(460);
+      } else {
+        state.stampedMustTry.add(key);
+        audio.playSwapChime();
+      }
+      saveStampedItems(state.stampedMustTry);
+      renderDayControls();
+      renderTimeline();
+    });
+  });
+
+  container.querySelectorAll<HTMLButtonElement>(".btn-jump-slot").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetSid = btn.dataset.jumpSlot!;
+      // Find which day holds this slot
+      const dayIdx = trip.days.findIndex((d) => d.slots.some((s) => s.slot_id === targetSid));
+      if (dayIdx !== -1) {
+        state.activeTab = "day";
+        state.currentDayIndex = dayIdx;
+        state.selectedSlotId = targetSid;
+        renderAllCurrentDay(targetSid);
+        selectSlot(targetSid, true);
+      }
+    });
+  });
 }
 
 function renderPracticalGuidePanel(container: HTMLElement, trip: TripAgenda): void {

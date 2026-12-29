@@ -8,11 +8,27 @@
       "island_theme": "highland_pine",
       "days_count": 2,
       "stops_count": 15,
-      "created_at": "2026-12-29T06:21:19.529660+00:00",
+      "created_at": "2026-12-29T06:28:42.357642+00:00",
       "vibes": [
         "hot_tiktok",
         "cozy_cafe",
         "local_food",
+        "sunset"
+      ]
+    },
+    {
+      "trip_id": "truong-chau-malo-1d",
+      "destination": "Trường Châu",
+      "title": "Trường Châu 1 Ngày: Ăn Malo (Mochi Xoài), Cá Viên Khổng Lồ & Đạp Xe Biển",
+      "subtitle": "Lịch trình đi bộ & đạp xe chuẩn đảo biển Animal Crossing — gom đủ các món phải ăn ở Trường Châu!",
+      "island_theme": "coastal_breeze",
+      "days_count": 1,
+      "stops_count": 7,
+      "created_at": "2026-12-29T06:28:42.359229+00:00",
+      "vibes": [
+        "hot_tiktok",
+        "local_food",
+        "cozy_cafe",
         "sunset"
       ]
     },
@@ -24,7 +40,7 @@
       "island_theme": "sunny_street",
       "days_count": 1,
       "stops_count": 8,
-      "created_at": "2026-12-29T06:21:19.530265+00:00",
+      "created_at": "2026-12-29T06:28:42.358712+00:00",
       "vibes": [
         "hot_tiktok",
         "local_food",
@@ -40,7 +56,7 @@
       "island_theme": "sakura_town",
       "days_count": 1,
       "stops_count": 8,
-      "created_at": "2026-12-29T06:21:19.530638+00:00",
+      "created_at": "2026-12-29T06:28:42.358972+00:00",
       "vibes": [
         "hot_tiktok",
         "cozy_cafe",

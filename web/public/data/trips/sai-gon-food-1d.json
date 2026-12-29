@@ -3,7 +3,7 @@
   "title": "Sài Gòn 1 Ngày: Ăn Sập, Cafe Chung Cư & Hoàng Hôn Waterbus",
   "subtitle": "Tuyến đường thẳng gọn từ Q.3 xuôi trung tâm Q.1 ra thẳng Bến Bạch Đằng & Phố Nhật.",
   "destination": "Sài Gòn",
-  "created_at": "2026-12-29T06:21:19.530265+00:00",
+  "created_at": "2026-12-29T06:28:42.358712+00:00",
   "center": {
     "destination": "Sài Gòn",
     "display_name": "Thành phố Hồ Chí Minh, Việt Nam",
@@ -14,6 +14,7 @@
   },
   "island_theme": "sunny_street",
   "group_size": 2,
+  "travel_focus": "balanced",
   "start_mode": "standard",
   "start_time": "07:30",
   "cafe_style": "both",
@@ -32,6 +33,73 @@
   ],
   "budget": "moderate",
   "transport": "walk",
+  "must_try": [
+    {
+      "item_id": "sg_pho",
+      "emoji": "🍜",
+      "name": "Phở bò / Cơm tấm sáng chuẩn vị",
+      "kind": "food",
+      "why_famous": "Bắt đầu ngày mới ở Sài Gòn đúng điệu với tô phở nước dùng đậm đà hoặc đĩa cơm tấm sườn nướng cháy cạnh.",
+      "best_time": "Bữa sáng 07:00 – 09:00",
+      "price_hint": "55k – 95k",
+      "matched_slot_id": "sg_d1_s1",
+      "matched_place_name": "Phở Hòa Pasteur",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+b%C3%B2+%2F+C%C6%A1m+t%E1%BA%A5m+s%C3%A1ng+chu%E1%BA%A9n+v%E1%BB%8B+S%C3%A0i+G%C3%B2n",
+      "source": "curated"
+    },
+    {
+      "item_id": "sg_banhmi",
+      "emoji": "🥖",
+      "name": "Bánh mì Sài Gòn ngập pate bơ",
+      "kind": "food",
+      "why_famous": "Ổ bánh mì giòn rụm đầy ắp pate, bơ trứng và thịt nguội nổi tiếng toàn cầu.",
+      "best_time": "Sáng hoặc ăn xế",
+      "price_hint": "35k – 68k",
+      "matched_slot_id": null,
+      "matched_place_name": "",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+m%C3%AC+S%C3%A0i+G%C3%B2n+ng%E1%BA%ADp+pate+b%C6%A1+S%C3%A0i+G%C3%B2n",
+      "source": "curated"
+    },
+    {
+      "item_id": "sg_cftrung",
+      "emoji": "☕",
+      "name": "Cà phê chung cư cũ / Cà phê trứng",
+      "kind": "drink",
+      "why_famous": "Trải nghiệm đặc trưng Sài Gòn: leo cầu thang chung cư cổ uống cà phê trứng hoặc cold brew ngắm phố.",
+      "best_time": "Sáng / Đầu giờ chiều",
+      "price_hint": "55k – 110k",
+      "matched_slot_id": "sg_d1_s3",
+      "matched_place_name": "Okkio Caffe Xuân Thủy / Lê Lợi",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%A0+ph%C3%AA+chung+c%C6%B0+c%C5%A9+%2F+C%C3%A0+ph%C3%AA+tr%E1%BB%A9ng+S%C3%A0i+G%C3%B2n",
+      "source": "curated"
+    },
+    {
+      "item_id": "sg_waterbus",
+      "emoji": "⛴️",
+      "name": "Đi Waterbus 15k ngắm hoàng hôn sông Sài Gòn",
+      "kind": "experience",
+      "why_famous": "Chuyến tàu buýt sông chỉ 15k mà ngắm trọn hoàng hôn đỏ tím sau Landmark 81 cực hot TikTok.",
+      "best_time": "16:45 – 18:00",
+      "price_hint": "15k – 30k",
+      "matched_slot_id": "sg_d1_s6",
+      "matched_place_name": "Công Viên Bến Bạch Đằng & Waterbus Hoàng Hôn",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%C4%90i+Waterbus+15k+ng%E1%BA%AFm+ho%C3%A0ng+h%C3%B4n+s%C3%B4ng+S%C3%A0i+G%C3%B2n+S%C3%A0i+G%C3%B2n",
+      "source": "curated"
+    },
+    {
+      "item_id": "sg_oc",
+      "emoji": "🐚",
+      "name": "Ốc Sài Gòn / Cơm nhà Việt & Phố Nhật đêm",
+      "kind": "food",
+      "why_famous": "Tối Sài Gòn nhất định phải tụ tập ăn cơm Việt hoặc lượn hẻm đèn lồng Lê Thánh Tôn ăn kem matcha/ramen.",
+      "best_time": "Tối 18:30 – 22:00",
+      "price_hint": "140k – 260k",
+      "matched_slot_id": "sg_d1_s4",
+      "matched_place_name": "Cơm Tấm Ba Ghiền / Bếp Mẹ Ỉn",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E1%BB%90c+S%C3%A0i+G%C3%B2n+%2F+C%C6%A1m+nh%C3%A0+Vi%E1%BB%87t+%26+Ph%E1%BB%91+Nh%E1%BA%ADt+%C4%91%C3%AAm+S%C3%A0i+G%C3%B2n",
+      "source": "curated"
+    }
+  ],
   "practical_guide": {
     "best_area_summary": "Nên chọn **Quận 1 (phường Bến Nghé / Đa Kao) hoặc Quận 3 (gần Pasteur – Võ Văn Tần)** — đi bộ tới hầu hết các quán cafe chung cư, Bến Bạch Đằng và Phố Nhật chỉ 5–10 phút.",
     "stay_options": [
@@ -1186,7 +1254,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:21:19.530254+00:00",
+      "timestamp": "2026-12-29T06:28:42.358180+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1195,7 +1263,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.530257+00:00",
+      "timestamp": "2026-12-29T06:28:42.358183+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1204,7 +1272,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.530259+00:00",
+      "timestamp": "2026-12-29T06:28:42.358184+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1213,7 +1281,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.530260+00:00",
+      "timestamp": "2026-12-29T06:28:42.358705+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1222,7 +1290,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.530263+00:00",
+      "timestamp": "2026-12-29T06:28:42.358709+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

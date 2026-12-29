@@ -27,7 +27,9 @@ SlotCategory = Literal[
 
 TimeOfDay = Literal["dawn", "morning", "midday", "afternoon", "sunset", "night"]
 
-StartScheduleMode = Literal["cloud_hunting", "sunrise", "standard", "late_chill"]
+StartScheduleMode = Literal["cloud_hunting", "sunrise", "standard", "late_chill", "evening_tour"]
+
+TravelFocus = Literal["balanced", "photo", "foodie", "explore"]
 
 TrustTier = Literal["verified_map_and_social", "verified_map", "social_lead"]
 
@@ -75,6 +77,20 @@ class CostBreakdown(BaseModel):
     tickets_misc_per_person_vnd: str
     total_per_person_vnd: str
     total_group_vnd: str
+
+
+class MustTryItem(BaseModel):
+    item_id: str
+    emoji: str = "✨"
+    name: str
+    kind: Literal["food", "drink", "experience", "souvenir"] = "food"
+    why_famous: str
+    best_time: str = "Bất kỳ lúc nào"
+    price_hint: str = ""
+    matched_slot_id: str | None = None
+    matched_place_name: str = ""
+    maps_url: str = ""
+    source: Literal["curated", "duckduckgo"] = "curated"
 
 
 class TripPracticalGuide(BaseModel):
@@ -200,8 +216,10 @@ class TripRequest(BaseModel):
     destination: str = Field(..., min_length=2, max_length=120)
     days: int = Field(default=2, ge=1, le=5)
     group_size: int = Field(default=2, ge=1, le=12)
+    travel_focus: TravelFocus = "balanced"
     start_mode: StartScheduleMode = "standard"
     start_time: str = "07:30"  # HH:MM e.g. "04:30", "05:00", "07:30", "09:30"
+    pinned_must_try: list[str] = Field(default_factory=list)
     vibes: list[str] = Field(
         default_factory=lambda: ["hot_tiktok", "cozy_cafe", "local_food"]
     )
@@ -225,6 +243,7 @@ class TripAgenda(BaseModel):
     center: GeoCenter
     island_theme: IslandTheme = "sunny_street"
     group_size: int = 2
+    travel_focus: TravelFocus = "balanced"
     start_mode: StartScheduleMode = "standard"
     start_time: str = "07:30"
     cafe_style: CafeStyle = "both"
@@ -234,6 +253,7 @@ class TripAgenda(BaseModel):
     vibes: list[str] = Field(default_factory=list)
     budget: str = "moderate"
     transport: TravelMode = "scooter"
+    must_try: list[MustTryItem] = Field(default_factory=list)
     practical_guide: TripPracticalGuide | None = None
     days: list[DayPlan] = Field(default_factory=list)
     crew_log: list[AgentEvent] = Field(default_factory=list)

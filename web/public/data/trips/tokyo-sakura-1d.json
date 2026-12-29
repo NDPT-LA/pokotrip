@@ -3,7 +3,7 @@
   "title": "Tokyo 1 Ngày: Tuyến Thẳng Omotesando → Shibuya → Nakameguro",
   "subtitle": "Lộ trình Bắc → Nam đi bộ siêu mượt, kết hợp Matcha viral TikTok, Koffee Mameya & Shibuya Sky.",
   "destination": "Tokyo",
-  "created_at": "2026-12-29T06:21:19.530638+00:00",
+  "created_at": "2026-12-29T06:28:42.358972+00:00",
   "center": {
     "destination": "Tokyo",
     "display_name": "Shibuya, Tokyo, Japan",
@@ -14,6 +14,7 @@
   },
   "island_theme": "sakura_town",
   "group_size": 2,
+  "travel_focus": "balanced",
   "start_mode": "standard",
   "start_time": "08:15",
   "cafe_style": "quality",
@@ -32,6 +33,73 @@
   ],
   "budget": "treat",
   "transport": "walk",
+  "must_try": [
+    {
+      "item_id": "tk_matcha",
+      "emoji": "🍵",
+      "name": "Matcha hữu cơ đánh tay & Kem Matcha",
+      "kind": "drink",
+      "why_famous": "Trà xanh Uji đậm vị thanh chát nhẹ không bị ngọt gắt, cực kỳ hot trên mạng xã hội.",
+      "best_time": "Trà chiều",
+      "price_hint": "110k – 160k",
+      "matched_slot_id": "tk_d1_s2",
+      "matched_place_name": "Koffee Mameya Omotesando",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Matcha+h%E1%BB%AFu+c%C6%A1+%C4%91%C3%A1nh+tay+%26+Kem+Matcha+Tokyo",
+      "source": "curated"
+    },
+    {
+      "item_id": "tk_ramen",
+      "emoji": "🍜",
+      "name": "Yuzu Shio Ramen thanh mát",
+      "kind": "food",
+      "why_famous": "Ramen nước dùng trong vắt thơm tinh dầu quýt Yuzu Nhật Bản, ăn trưa cực đã không ngán.",
+      "best_time": "Ăn trưa",
+      "price_hint": "220k – 280k",
+      "matched_slot_id": "tk_d1_s4",
+      "matched_place_name": "Afuri Ramen Harajuku / Shibuya",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Yuzu+Shio+Ramen+thanh+m%C3%A1t+Tokyo",
+      "source": "curated"
+    },
+    {
+      "item_id": "tk_gyukatsu",
+      "emoji": "🥩",
+      "name": "Bò Gyukatsu tự áp chảo đá nóng",
+      "kind": "food",
+      "why_famous": "Thịt bò tẩm bột chiên giòn bên ngoài, tái hồng bên trong rồi tự nướng trên bếp đá mini tại bàn.",
+      "best_time": "Ăn tối",
+      "price_hint": "260k – 380k",
+      "matched_slot_id": "tk_d1_s7",
+      "matched_place_name": "Uobei Genki Sushi / Gyukatsu Motomura Shibuya",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%B2+Gyukatsu+t%E1%BB%B1+%C3%A1p+ch%E1%BA%A3o+%C4%91%C3%A1+n%C3%B3ng+Tokyo",
+      "source": "curated"
+    },
+    {
+      "item_id": "tk_omakase_cf",
+      "emoji": "☕",
+      "name": "Cà phê Omakase (Koffee Mameya)",
+      "kind": "drink",
+      "why_famous": "Trải nghiệm barista tư vấn hạt cà phê 1-1 như nghi thức trà đạo hiện đại.",
+      "best_time": "Sáng 10:00",
+      "price_hint": "150k – 220k",
+      "matched_slot_id": "tk_d1_s2",
+      "matched_place_name": "Koffee Mameya Omotesando",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%A0+ph%C3%AA+Omakase+%28Koffee+Mameya%29+Tokyo",
+      "source": "curated"
+    },
+    {
+      "item_id": "tk_sky",
+      "emoji": "🌆",
+      "name": "Hoàng hôn tầng 46 Shibuya Sky",
+      "kind": "experience",
+      "why_famous": "Góc thang cuốn kính huyền thoại ngắm toàn cảnh Tokyo chuyển sắc hoàng hôn và núi Phú Sĩ.",
+      "best_time": "16:30 – 18:15",
+      "price_hint": "420k",
+      "matched_slot_id": "tk_d1_s6",
+      "matched_place_name": "Shibuya Sky Observation Deck",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Ho%C3%A0ng+h%C3%B4n+t%E1%BA%A7ng+46+Shibuya+Sky+Tokyo",
+      "source": "curated"
+    }
+  ],
   "practical_guide": {
     "best_area_summary": "Ở quanh **Shibuya, Shinjuku hoặc Ebisu/Meguro** gần tuyến tàu Yamanote — nối thẳng Omotesando → Shibuya → Nakameguro chỉ trong 1–2 trạm tàu.",
     "stay_options": [
@@ -1184,7 +1252,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:21:19.530628+00:00",
+      "timestamp": "2026-12-29T06:28:42.358963+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1193,7 +1261,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.530631+00:00",
+      "timestamp": "2026-12-29T06:28:42.358966+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1202,7 +1270,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.530632+00:00",
+      "timestamp": "2026-12-29T06:28:42.358967+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1211,7 +1279,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.530633+00:00",
+      "timestamp": "2026-12-29T06:28:42.358969+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1220,7 +1288,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:21:19.530635+00:00",
+      "timestamp": "2026-12-29T06:28:42.358970+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

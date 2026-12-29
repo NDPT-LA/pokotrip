@@ -260,6 +260,22 @@ CITY_STAY_PRESETS: dict[str, dict[str, object]] = {
             "Nếu chạy ra Hồ Tây ngắm hoàng hôn, thuê xe máy tầm 130k–150k/ngày rất chủ động.",
         ],
     },
+    "trường châu": {
+        "best_area": "Ở ngay khu **Bến phà Trường Châu (San Hing Praya) hoặc ven bãi biển Tung Wan** — đảo không có ô tô nên ở gần bến phà đi bộ 3–5 phút tới toàn bộ phố ăn vặt Malo, cá viên khổng lồ và bãi biển cực tiện!",
+        "stays": [
+            ("Warwick Hotel Cheung Chau", "Bãi biển Tung Wan – sát biển", "hotel", "2.1tr – 3.4tr/đêm", 4.3, "Khách sạn duy nhất có hồ bơi hướng thẳng ra biển Tung Wan, ngắm bình minh cực đẹp."),
+            ("B&B Cheung Chau / Lychee Sunset Hotel", "Gần bến phà San Hing Praya", "homestay", "1.4tr – 2.2tr/đêm", 4.5, "Phòng gỗ sáng xinh phong cách đảo biển, bước ra cửa là hàng Mochi xoài Malo."),
+            ("Saiyuen Camping & Adventure Park", "Đồi phía Nam đảo Trường Châu", "resort", "2.6tr – 4.0tr/đêm", 4.6, "Glamping lều tròn cực chill kiểu Animal Crossing, thích hợp nhóm bạn."),
+            ("Holiday Flat ven bãi Tung Wan", "Khu bãi biển Đông", "budget", "950k – 1.4tr/đêm", 4.4, "Căn hộ nghỉ dưỡng địa phương cho thuê ngay bến phà, giá mềm."),
+        ],
+        "scooter_day": (90, 140),
+        "car_day": (150, 220),
+        "rental_tips": [
+            "Đảo Trường Châu hoàn toàn KHÔNG có ô tô & xe máy: đi bộ + thuê xe đạp (~90k–130k/buổi) là trải nghiệm đúng chất nhất!",
+            "Bắt phà cao tốc từ Central Pier 5 (Hồng Kông) mất khoảng 35 phút (~95k/lượt), quẹt thẻ Octopus cực nhanh.",
+            "Chuẩn bị một ít tiền mặt HKD lẻ vì các tiệm Mochi xoài Malo, cá viên khổng lồ & bánh bao Bình An thường ưu tiên tiền mặt/Octopus.",
+        ],
+    },
     "tokyo": {
         "best_area": "Ở quanh **Shibuya, Shinjuku hoặc Ebisu/Meguro** gần tuyến tàu Yamanote — nối thẳng Omotesando → Shibuya → Nakameguro chỉ trong 1–2 trạm tàu.",
         "stays": [

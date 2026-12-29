@@ -550,6 +550,118 @@ body,
   box-shadow: 0 3px 0 var(--leaf-deep);
 }
 
+.day-tab.must-try-tab {
+  background: #fff4df;
+  border-color: #efd092;
+  color: #8f5716;
+}
+
+.day-tab.must-try-tab.active {
+  background: #f29d4b;
+  border-color: #cc7726;
+  color: #fff;
+  box-shadow: 0 3px 0 #c6701e;
+}
+
+.city-hint-note {
+  margin-top: 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #46774d;
+  background: #edf7ee;
+  padding: 5px 9px;
+  border-radius: 10px;
+}
+
+.stamp-card {
+  background: var(--card-bg);
+  border: 2.5px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  padding: 12px 14px;
+  margin-bottom: 9px;
+  box-shadow: 0 4px 0 rgba(110, 82, 61, 0.09);
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.stamp-card.stamped {
+  border-color: #7cc484;
+  background: #f6fdf6;
+}
+
+.stamp-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.stamp-title-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.stamp-emoji {
+  width: 36px;
+  height: 36px;
+  border-radius: 13px;
+  background: #fff4dc;
+  border: 1.5px solid #efd59a;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.stamp-title-wrap h4 {
+  font-family: var(--font-display);
+  font-size: 15px;
+  color: var(--wood);
+  line-height: 1.2;
+}
+
+.stamp-meta {
+  font-size: 11px;
+  color: var(--wood-muted);
+  margin-top: 2px;
+}
+
+.btn-stamp {
+  flex-shrink: 0;
+  border: 2px solid #dfc89e;
+  background: #fff8ea;
+  color: var(--wood);
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btn-stamp.stamped {
+  background: var(--leaf-green);
+  border-color: var(--leaf-deep);
+  color: #fff;
+  box-shadow: 0 2px 0 var(--leaf-deep);
+}
+
+.btn-jump-slot {
+  border: 1.5px solid #d9c5a0;
+  background: #fdf5e4;
+  color: var(--wood);
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btn-jump-slot:hover {
+  background: #f6e7c9;
+}
+
 .practical-card {
   background: var(--card-bg);
   border: 2.5px solid var(--border-soft);

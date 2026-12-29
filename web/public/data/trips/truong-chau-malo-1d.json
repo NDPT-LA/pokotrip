@@ -1,0 +1,1177 @@
+{
+  "trip_id": "truong-chau-malo-1d",
+  "title": "Trường Châu 1 Ngày: Ăn Malo (Mochi Xoài), Cá Viên Khổng Lồ & Đạp Xe Biển",
+  "subtitle": "Lịch trình đi bộ & đạp xe chuẩn đảo biển Animal Crossing — gom đủ các món phải ăn ở Trường Châu!",
+  "destination": "Trường Châu",
+  "created_at": "2026-12-29T06:28:42.359229+00:00",
+  "center": {
+    "destination": "Trường Châu",
+    "display_name": "Cheung Chau Island, Hong Kong",
+    "lat": 22.2082,
+    "lon": 114.0285,
+    "country_code": "hk",
+    "bbox": []
+  },
+  "island_theme": "coastal_breeze",
+  "group_size": 2,
+  "travel_focus": "balanced",
+  "start_mode": "standard",
+  "start_time": "08:50",
+  "cafe_style": "both",
+  "cuisine_prefs": [
+    "street_food",
+    "bbq_seafood",
+    "local"
+  ],
+  "stay_style": "homestay",
+  "custom_notes": "",
+  "vibes": [
+    "hot_tiktok",
+    "local_food",
+    "cozy_cafe",
+    "sunset"
+  ],
+  "budget": "moderate",
+  "transport": "walk",
+  "must_try": [
+    {
+      "item_id": "cc_malo",
+      "emoji": "🥭",
+      "name": "Bánh Mochi Xoài (Malo Trường Châu)",
+      "kind": "food",
+      "why_famous": "Đặc sản số 1 phải ăn khi đặt chân lên đảo Trường Châu — vỏ mochi dẻo mềm bọc nguyên miếng xoài tươi mọng lạnh!",
+      "best_time": "Ăn ngay khi xuống phà / Tráng miệng trưa",
+      "price_hint": "~45k – 60k/cái",
+      "matched_slot_id": "cc_d1_s1",
+      "matched_place_name": "Kwok Kam Kee Cake Shop (Bánh bao Bình An)",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Mochi+Xo%C3%A0i+%28Malo+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u%29+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
+      "source": "curated"
+    },
+    {
+      "item_id": "cc_fishball",
+      "emoji": "🍢",
+      "name": "Cá viên khổng lồ (Big Fishballs)",
+      "kind": "food",
+      "why_famous": "Xiên cá viên to bằng nắm tay dai giòn sần sật, chấm sốt cà ri cay nhẹ cực cuốn dọc phố ven cảng.",
+      "best_time": "Ăn vặt sáng / chiều",
+      "price_hint": "~40k – 55k/xiên",
+      "matched_slot_id": "cc_d1_s2",
+      "matched_place_name": "Wan Sing Dessert — Mochi Xoài (Malo Trường Châu)",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%A1+vi%C3%AAn+kh%E1%BB%95ng+l%E1%BB%93+%28Big+Fishballs%29+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
+      "source": "curated"
+    },
+    {
+      "item_id": "cc_bun",
+      "emoji": "🥟",
+      "name": "Bánh bao Bình An (Ping On Bun)",
+      "kind": "food",
+      "why_famous": "Biểu tượng may mắn của lễ hội Trường Châu, nhân hạt sen/mè đen/đậu đỏ mềm thơm nóng hổi.",
+      "best_time": "Sáng hoặc mua làm quà",
+      "price_hint": "~35k – 45k/cái",
+      "matched_slot_id": "cc_d1_s1",
+      "matched_place_name": "Kwok Kam Kee Cake Shop (Bánh bao Bình An)",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+bao+B%C3%ACnh+An+%28Ping+On+Bun%29+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
+      "source": "curated"
+    },
+    {
+      "item_id": "cc_potato",
+      "emoji": "🥔",
+      "name": "Khoai tây lốc xoáy & Kem dưa hấu",
+      "kind": "food",
+      "why_famous": "Món ăn vặt quốc dân vừa đi bộ dạo bến phà vừa nhâm nhi rắc phô mai/rong biển.",
+      "best_time": "Xế chiều",
+      "price_hint": "~55k – 75k",
+      "matched_slot_id": "cc_d1_s7",
+      "matched_place_name": "So Bor Kee Seafood Pier (Hải sản tối bến cảng)",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Khoai+t%C3%A2y+l%E1%BB%91c+xo%C3%A1y+%26+Kem+d%C6%B0a+h%E1%BA%A5u+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
+      "source": "curated"
+    },
+    {
+      "item_id": "cc_bike",
+      "emoji": "🚲",
+      "name": "Đạp xe ven biển & ngắm hoàng hôn Tung Wan",
+      "kind": "experience",
+      "why_famous": "Đảo không có ô tô nên thuê xe đạp dạo quanh bãi biển Tung Wan & đỉnh North Lookout cực chill kiểu Animal Crossing!",
+      "best_time": "Hoàng hôn 16:30 – 18:00",
+      "price_hint": "~90k – 130k/buổi",
+      "matched_slot_id": "cc_d1_s5",
+      "matched_place_name": "Bãi Biển Tung Wan & Đạp Xe Ven Biển",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BA%A1p+xe+ven+bi%E1%BB%83n+%26+ng%E1%BA%AFm+ho%C3%A0ng+h%C3%B4n+Tung+Wan+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
+      "source": "curated"
+    },
+    {
+      "item_id": "cc_seafood",
+      "emoji": "🦞",
+      "name": "Hải sản tươi ven bến cảng buổi tối",
+      "kind": "food",
+      "why_famous": "Ngồi bàn ngoài trời sát biển ăn nghêu xào sốt tàu xì, tôm hấp tỏi và hàu nướng siêu tươi.",
+      "best_time": "Bữa tối 18:30+",
+      "price_hint": "~280k – 420k/người",
+      "matched_slot_id": "cc_d1_s3",
+      "matched_place_name": "Hing Lok Seafood / New Baccarat Seafood",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i+s%E1%BA%A3n+t%C6%B0%C6%A1i+ven+b%E1%BA%BFn+c%E1%BA%A3ng+bu%E1%BB%95i+t%E1%BB%91i+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
+      "source": "curated"
+    }
+  ],
+  "practical_guide": {
+    "best_area_summary": "Ở ngay khu **Bến phà Trường Châu (San Hing Praya) hoặc ven bãi biển Tung Wan** — đảo không có ô tô nên ở gần bến phà đi bộ 3–5 phút tới toàn bộ phố ăn vặt Malo, cá viên khổng lồ và bãi biển cực tiện!",
+    "stay_options": [
+      {
+        "name": "B&B Cheung Chau / Lychee Sunset Hotel",
+        "area": "Gần bến phà San Hing Praya",
+        "style": "homestay",
+        "price_per_night_vnd": "1.4tr – 2.2tr/đêm",
+        "why_fit": "Phòng gỗ sáng xinh phong cách đảo biển, bước ra cửa là hàng Mochi xoài Malo. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=B%26B+Cheung+Chau+%2F+Lychee+Sunset+Hotel+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
+        "rating": 4.5
+      },
+      {
+        "name": "Warwick Hotel Cheung Chau",
+        "area": "Bãi biển Tung Wan – sát biển",
+        "style": "hotel",
+        "price_per_night_vnd": "2.1tr – 3.4tr/đêm",
+        "why_fit": "Khách sạn duy nhất có hồ bơi hướng thẳng ra biển Tung Wan, ngắm bình minh cực đẹp. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Warwick+Hotel+Cheung+Chau+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
+        "rating": 4.3
+      },
+      {
+        "name": "Saiyuen Camping & Adventure Park",
+        "area": "Đồi phía Nam đảo Trường Châu",
+        "style": "resort",
+        "price_per_night_vnd": "2.6tr – 4.0tr/đêm",
+        "why_fit": "Glamping lều tròn cực chill kiểu Animal Crossing, thích hợp nhóm bạn. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Saiyuen+Camping+%26+Adventure+Park+Tr%C6%B0%E1%BB%9Dng+Ch%C3%A2u",
+        "rating": 4.6
+      }
+    ],
+    "rental_guide": {
+      "recommended_vehicle": "Đi bộ kết hợp Grab/Taxi ngắn (2 người)",
+      "price_per_day_vnd": "100k – 240k/ngày (cả nhóm)",
+      "fuel_or_transit_note": "Các chặng cách nhau ngắn, đi bộ kết hợp bắt xe khi mỏi chân rất hợp lý.",
+      "per_person_per_day_vnd": "50k – 120k/người/ngày",
+      "tips": [
+        "Đảo Trường Châu hoàn toàn KHÔNG có ô tô & xe máy: đi bộ + thuê xe đạp (~90k–130k/buổi) là trải nghiệm đúng chất nhất!",
+        "Bắt phà cao tốc từ Central Pier 5 (Hồng Kông) mất khoảng 35 phút (~95k/lượt), quẹt thẻ Octopus cực nhanh.",
+        "Chuẩn bị một ít tiền mặt HKD lẻ vì các tiệm Mochi xoài Malo, cá viên khổng lồ & bánh bao Bình An thường ưu tiên tiền mặt/Octopus."
+      ]
+    },
+    "cost_breakdown": {
+      "group_size": 2,
+      "nights": 0,
+      "stay_per_person_vnd": "0đ (đi về trong ngày)",
+      "transport_per_person_vnd": "50k – 120k",
+      "food_cafe_per_person_vnd": "480k – 750k",
+      "tickets_misc_per_person_vnd": "60k – 160k",
+      "total_per_person_vnd": "590k – 1tr",
+      "total_group_vnd": "1.2tr – 2.1tr"
+    }
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Trường Châu 1 Ngày: Ăn Mochi Xoài (Malo), Cá Viên Khổng Lồ & Đạp Xe Bờ Biển",
+      "theme_summary": "Vòng đi bộ gọn quanh đảo không ô tô: xuống phà ăn Bánh bao Bình An, xiên Cá viên khổng lồ, Mochi Xoài (Malo) trứ danh, uống Specialty Coffee, dạo biển Tung Wan và chốt hải sản bến cảng!",
+      "total_distance_km": 3.4,
+      "linearity_score": 84,
+      "route_flow_summary": "Vòng cung gọn trong khu trung tâm · 84% tuyến tính · Gọn theo cụm khu vực",
+      "estimated_budget": "750k – 1.2tr / người",
+      "slots": [
+        {
+          "slot_id": "cc_d1_s1",
+          "day": 1,
+          "order": 1,
+          "start_time": "09:00",
+          "end_time": "09:50",
+          "leave_prev_at": "08:50",
+          "stay_duration_min": 50,
+          "label": "Ăn sáng Bánh bao Bình An",
+          "category": "breakfast",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "cc_b1",
+            "name": "Kwok Kam Kee Cake Shop (Bánh bao Bình An)",
+            "category": "breakfast",
+            "lat": 22.2102,
+            "lon": 114.0278,
+            "address": "46 Pak She Street, Cheung Chau, HK",
+            "rating": 4.5,
+            "review_count": 1180,
+            "price_level": "$",
+            "estimated_cost_vnd": "35k–65k",
+            "opening_hours": "",
+            "signature_items": [
+              "Bánh bao Bình An nhân hạt sen",
+              "Bánh bao mè đen nóng"
+            ],
+            "vibe_tags": [
+              "Biểu tượng Trường Châu",
+              "Top Google Maps"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.92,
+            "social_reason": "Tiệm bánh bao Bình An nổi tiếng nhất đảo, mở sớm ngay phía Bắc phố cổ Pak She",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Kwok Kam Kee Cake Shop (Bánh bao Bình An) — Tiệm bánh bao Bình An nổi tiếng nhất đảo, mở sớm ngay phía Bắc phố cổ Pak She",
+                "snippet": "Must-try: Bánh bao Bình An nhân hạt sen, Bánh bao mè đen nóng",
+                "url": "https://www.google.com/maps/search/?api=1&query=22.210200,114.027800",
+                "buzz_tags": [
+                  "Biểu tượng Trường Châu",
+                  "Top Google Maps"
+                ],
+                "viral_score": 0.92
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=22.210200,114.027800",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Vừa xuống phà là ghé ngay phố Pak She thử chiếc Bánh bao Bình An nóng hổi biểu tượng may mắn của đảo Trường Châu.",
+          "insider_tip": "Nhân hạt sen trứng muối và mè đen hết sớm nhất, nên ghé trước 10h!",
+          "what_next_note": "Xong lúc 09:50: đi thẳng 3 phút (0.26 km) sang Wan Sing Dessert — Mochi Xoài (Malo Trường Châu) (tới lúc 10:00 cho chặng ăn malo (mochi xoài) & cá viên).",
+          "recommended_combo": {
+            "title": "Gợi ý gọi bữa sáng (2 người)",
+            "items": [
+              "2 phần Bánh bao Bình An nhân hạt sen",
+              "2 ly Bánh bao mè đen nóng",
+              "1 phần quẩy / topping gọi thêm chia chung"
+            ],
+            "estimated_total_vnd": "102k – 138k",
+            "per_person_vnd": "~60k/người",
+            "note": "Bữa sáng gọn ấm bụng, vừa đủ sức đi cafe và tham quan buổi sáng."
+          },
+          "backups": [
+            {
+              "place": {
+                "place_id": "cc_b2",
+                "name": "Kam Wing Fishball (Cá viên khổng lồ)",
+                "category": "breakfast",
+                "lat": 22.2089,
+                "lon": 114.0281,
+                "address": "Tai San Praya Rd, Cheung Chau, HK",
+                "rating": 4.4,
+                "review_count": 1540,
+                "price_level": "$",
+                "estimated_cost_vnd": "45k–75k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Cá viên khổng lồ sốt cà ri",
+                  "Khoai tây lốc xoáy"
+                ],
+                "vibe_tags": [
+                  "Hot TikTok",
+                  "Ăn vặt quốc dân"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.94,
+                "social_reason": "Đi Trường Châu là phải cầm xiên cá viên to bằng nắm tay vừa đi vừa ăn!",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Kam Wing Fishball (Cá viên khổng lồ) — Đi Trường Châu là phải cầm xiên cá viên to bằng nắm tay vừa đi vừa ăn!",
+                    "snippet": "Must-try: Cá viên khổng lồ sốt cà ri, Khoai tây lốc xoáy",
+                    "url": "https://www.google.com/maps/search/?api=1&query=22.208900,114.028100",
+                    "buzz_tags": [
+                      "Hot TikTok",
+                      "Ăn vặt quốc dân"
+                    ],
+                    "viral_score": 0.94
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208900,114.028100",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Thích ăn mặn ngay thì ghé xiên Cá viên khổng lồ nóng hổi cách vài bước chân",
+              "distance_from_primary_km": 0.15,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "cc_b1",
+            "to_place_id": "cc_c1",
+            "from_name": "Kwok Kam Kee Cake Shop (Bánh bao Bình An)",
+            "to_name": "Wan Sing Dessert — Mochi Xoài (Malo Trường Châu)",
+            "distance_km": 0.26,
+            "duration_min": 3,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 3 phút (0.3 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=22.210200%2C114.027800&destination=22.208400%2C114.028400&travelmode=walking",
+            "polyline": [
+              [
+                22.2102,
+                114.0278
+              ],
+              [
+                22.2084,
+                114.0284
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.54,
+          "island_z": 0.144
+        },
+        {
+          "slot_id": "cc_d1_s2",
+          "day": 1,
+          "order": 2,
+          "start_time": "10:00",
+          "end_time": "10:55",
+          "leave_prev_at": "09:52",
+          "stay_duration_min": 55,
+          "label": "Ăn Malo (Mochi Xoài) & Cá viên",
+          "category": "coffee",
+          "time_of_day": "morning",
+          "primary": {
+            "place_id": "cc_c1",
+            "name": "Wan Sing Dessert — Mochi Xoài (Malo Trường Châu)",
+            "category": "coffee",
+            "lat": 22.2084,
+            "lon": 114.0284,
+            "address": "53B San Hing Street, Cheung Chau, HK",
+            "rating": 4.6,
+            "review_count": 2650,
+            "price_level": "$",
+            "estimated_cost_vnd": "45k–85k",
+            "opening_hours": "",
+            "signature_items": [
+              "Bánh Mochi Xoài (Malo) tươi lạnh",
+              "Mochi sầu riêng / trà xanh"
+            ],
+            "vibe_tags": [
+              "Must-eat số 1 Trường Châu",
+              "Hot TikTok",
+              "4.6★ Google Maps"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.98,
+            "social_reason": "Đi Trường Châu nhất định phải ăn Malo (Mochi xoài) ở đây — vỏ mềm dẻo bọc nguyên má xoài ngọt mọng!",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Wan Sing Dessert — Mochi Xoài (Malo Trường Châu) — Đi Trường Châu nhất định phải ăn Malo (Mochi xoài) ở đây — vỏ mềm dẻo bọc nguyên má xoài ngọt mọng!",
+                "snippet": "Must-try: Bánh Mochi Xoài (Malo) tươi lạnh, Mochi sầu riêng / trà xanh",
+                "url": "https://www.google.com/maps/search/?api=1&query=22.208400,114.028400",
+                "buzz_tags": [
+                  "Must-eat số 1 Trường Châu",
+                  "Hot TikTok",
+                  "4.6★ Google Maps"
+                ],
+                "viral_score": 0.98
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208400,114.028400",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Đi Trường Châu nhất định phải ăn Malo (Bánh Mochi Xoài) ngay tiệm gốc Wan Sing — cắn miếng vỏ mềm mát ngập xoài chín mọng!",
+          "insider_tip": "Mua kèm 1 xiên Cá viên khổng lồ ngay đầu phố ăn xong rồi tráng miệng bằng Malo lạnh cực dính.",
+          "what_next_note": "Xong lúc 10:55: đi thẳng 2 phút (0.18 km) sang Hing Lok Seafood / New Baccarat Seafood (tới lúc 11:30 cho chặng hải sản trưa sát bến cảng).",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly Bánh Mochi Xoài (Malo) tươi lạnh",
+              "1 ly Mochi sầu riêng / trà xanh",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "132k – 180k",
+            "per_person_vnd": "~75k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
+          "backups": [
+            {
+              "place": {
+                "place_id": "cc_b2",
+                "name": "Kam Wing Fishball (Cá viên khổng lồ)",
+                "category": "breakfast",
+                "lat": 22.2089,
+                "lon": 114.0281,
+                "address": "Tai San Praya Rd, Cheung Chau, HK",
+                "rating": 4.4,
+                "review_count": 1540,
+                "price_level": "$",
+                "estimated_cost_vnd": "45k–75k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Cá viên khổng lồ sốt cà ri",
+                  "Khoai tây lốc xoáy"
+                ],
+                "vibe_tags": [
+                  "Hot TikTok",
+                  "Ăn vặt quốc dân"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.94,
+                "social_reason": "Đi Trường Châu là phải cầm xiên cá viên to bằng nắm tay vừa đi vừa ăn!",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Kam Wing Fishball (Cá viên khổng lồ) — Đi Trường Châu là phải cầm xiên cá viên to bằng nắm tay vừa đi vừa ăn!",
+                    "snippet": "Must-try: Cá viên khổng lồ sốt cà ri, Khoai tây lốc xoáy",
+                    "url": "https://www.google.com/maps/search/?api=1&query=22.208900,114.028100",
+                    "buzz_tags": [
+                      "Hot TikTok",
+                      "Ăn vặt quốc dân"
+                    ],
+                    "viral_score": 0.94
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208900,114.028100",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Ăn Cá viên khổng lồ Kam Wing trước rồi quay lại mua Mochi mang đi",
+              "distance_from_primary_km": 0.06,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "cc_c1",
+            "to_place_id": "cc_l1",
+            "from_name": "Wan Sing Dessert — Mochi Xoài (Malo Trường Châu)",
+            "to_name": "Hing Lok Seafood / New Baccarat Seafood",
+            "distance_km": 0.18,
+            "duration_min": 2,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 2 phút (0.2 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=22.208400%2C114.028400&destination=22.207200%2C114.028900&travelmode=walking",
+            "polyline": [
+              [
+                22.2084,
+                114.0284
+              ],
+              [
+                22.2072,
+                114.0289
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.453,
+          "island_z": 0.4114
+        },
+        {
+          "slot_id": "cc_d1_s3",
+          "day": 1,
+          "order": 3,
+          "start_time": "11:30",
+          "end_time": "12:50",
+          "leave_prev_at": "11:23",
+          "stay_duration_min": 80,
+          "label": "Hải sản trưa sát bến cảng",
+          "category": "lunch",
+          "time_of_day": "midday",
+          "primary": {
+            "place_id": "cc_l1",
+            "name": "Hing Lok Seafood / New Baccarat Seafood",
+            "category": "lunch",
+            "lat": 22.2072,
+            "lon": 114.0289,
+            "address": "Pak She Praya Rd, Cheung Chau, HK",
+            "rating": 4.4,
+            "review_count": 1420,
+            "price_level": "$$",
+            "estimated_cost_vnd": "220k–340k",
+            "opening_hours": "",
+            "signature_items": [
+              "Nghêu xào sốt tàu xì",
+              "Tôm sú hấp tỏi miến",
+              "Mực chiên muối tiêu"
+            ],
+            "vibe_tags": [
+              "Hải sản tươi sống",
+              "Ngồi sát bến tàu"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.88,
+            "social_reason": "Ăn trưa hải sản tươi sống ngay dãy nhà hàng sát bờ biển, gió thổi mát rượi",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Hing Lok Seafood / New Baccarat Seafood — Ăn trưa hải sản tươi sống ngay dãy nhà hàng sát bờ biển, gió thổi mát rượi",
+                "snippet": "Must-try: Nghêu xào sốt tàu xì, Tôm sú hấp tỏi miến, Mực chiên muối tiêu",
+                "url": "https://www.google.com/maps/search/?api=1&query=22.207200,114.028900",
+                "buzz_tags": [
+                  "Hải sản tươi sống",
+                  "Ngồi sát bến tàu"
+                ],
+                "viral_score": 0.88
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=22.207200,114.028900",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Dãy nhà hàng hải sản tươi sống ngay lối đi ven biển, ngồi hóng gió biển ăn nghêu sốt tàu xì & tôm hấp miến cực đã.",
+          "insider_tip": "Nhớ hỏi giá set combo 2–4 món cho nhóm để ăn được nhiều loại hải sản với giá hời.",
+          "what_next_note": "Xong lúc 12:50: có ~85p trống để về phòng nghỉ/thay đồ nhẹ, rồi 14:08 xuất phát (2 phút (0.18 km)) sang Valor Cheung Chau Specialty Coffee!",
+          "recommended_combo": {
+            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "items": [
+              "1 Nghêu xào sốt tàu xì (size vừa)",
+              "1 phần Tôm sú hấp tỏi miến",
+              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+            ],
+            "estimated_total_vnd": "343k – 475k",
+            "per_person_vnd": "~195k/người",
+            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+          },
+          "backups": [
+            {
+              "place": {
+                "place_id": "cc_d1",
+                "name": "So Bor Kee Seafood Pier (Hải sản tối bến cảng)",
+                "category": "dinner",
+                "lat": 22.2066,
+                "lon": 114.0284,
+                "address": "San Hing Praya St, Cheung Chau, HK",
+                "rating": 4.5,
+                "review_count": 1980,
+                "price_level": "$$",
+                "estimated_cost_vnd": "260k–390k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Hàu nướng mỡ hành",
+                  "Cơm chiên hải sản",
+                  "Cua sốt gừng hành"
+                ],
+                "vibe_tags": [
+                  "Top Google Maps",
+                  "Chốt ngày sát bến phà"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.91,
+                "social_reason": "Ngay cạnh bến phà Central, ăn tối hải sản xong đi bộ 2 phút lên phà về lại trung tâm Hồng Kông!",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review So Bor Kee Seafood Pier (Hải sản tối bến cảng) — Ngay cạnh bến phà Central, ăn tối hải sản xong đi bộ 2 phút lên phà về lại trung tâm Hồng Kông!",
+                    "snippet": "Must-try: Hàu nướng mỡ hành, Cơm chiên hải sản, Cua sốt gừng hành",
+                    "url": "https://www.google.com/maps/search/?api=1&query=22.206600,114.028400",
+                    "buzz_tags": [
+                      "Top Google Maps",
+                      "Chốt ngày sát bến phà"
+                    ],
+                    "viral_score": 0.91
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=22.206600,114.028400",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Sang So Bor Kee ngay gần đó nếu thích view sát bến tàu hơn",
+              "distance_from_primary_km": 0.08,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "cc_l1",
+            "to_place_id": "cc_c2",
+            "from_name": "Hing Lok Seafood / New Baccarat Seafood",
+            "to_name": "Valor Cheung Chau Specialty Coffee",
+            "distance_km": 0.18,
+            "duration_min": 2,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 2 phút (0.2 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=22.207200%2C114.028900&destination=22.207900%2C114.029400&travelmode=walking",
+            "polyline": [
+              [
+                22.2072,
+                114.0289
+              ],
+              [
+                22.2079,
+                114.0294
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.3076,
+          "island_z": 0.6529
+        },
+        {
+          "slot_id": "cc_d1_s4",
+          "day": 1,
+          "order": 4,
+          "start_time": "14:15",
+          "end_time": "15:30",
+          "leave_prev_at": "14:08",
+          "stay_duration_min": 75,
+          "label": "Specialty Coffee trong hẻm nhỏ",
+          "category": "afternoon_cafe",
+          "time_of_day": "afternoon",
+          "primary": {
+            "place_id": "cc_c2",
+            "name": "Valor Cheung Chau Specialty Coffee",
+            "category": "afternoon_cafe",
+            "lat": 22.2079,
+            "lon": 114.0294,
+            "address": "4 Sun Hing Back St, Cheung Chau, HK",
+            "rating": 4.6,
+            "review_count": 890,
+            "price_level": "$$",
+            "estimated_cost_vnd": "95k–145k",
+            "opening_hours": "",
+            "signature_items": [
+              "Dirty Latte",
+              "Cold Brew hương cam",
+              "Bánh sừng bò"
+            ],
+            "vibe_tags": [
+              "Specialty coffee",
+              "Không gian gỗ tối giản"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.89,
+            "social_reason": "Quán cà phê specialty cực xinh giữa con hẻm nhỏ dẫn thẳng ra bãi biển Tung Wan",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Valor Cheung Chau Specialty Coffee — Quán cà phê specialty cực xinh giữa con hẻm nhỏ dẫn thẳng ra bãi biển Tung Wan",
+                "snippet": "Must-try: Dirty Latte, Cold Brew hương cam, Bánh sừng bò",
+                "url": "https://www.google.com/maps/search/?api=1&query=22.207900,114.029400",
+                "buzz_tags": [
+                  "Specialty coffee",
+                  "Không gian gỗ tối giản"
+                ],
+                "viral_score": 0.89
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=22.207900,114.029400",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Nằm đúng trên lối đi từ phố ăn vặt sang bãi biển Tung Wan — tránh nắng đầu chiều bằng ly Dirty Latte chuẩn gu.",
+          "insider_tip": "Chụp hình góc cửa gỗ ngoài trời cực giống phong cách đảo biển Nhật Bản.",
+          "what_next_note": "Xong lúc 15:30: đi thẳng 4 phút (0.27 km) sang Bãi Biển Tung Wan & Đạp Xe Ven Biển (tới lúc 15:40 cho chặng đạp xe & dạo biển tung wan).",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly Dirty Latte",
+              "1 ly Cold Brew hương cam",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "132k – 180k",
+            "per_person_vnd": "~75k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
+          "backups": [
+            {
+              "place": {
+                "place_id": "cc_c1",
+                "name": "Wan Sing Dessert — Mochi Xoài (Malo Trường Châu)",
+                "category": "coffee",
+                "lat": 22.2084,
+                "lon": 114.0284,
+                "address": "53B San Hing Street, Cheung Chau, HK",
+                "rating": 4.6,
+                "review_count": 2650,
+                "price_level": "$",
+                "estimated_cost_vnd": "45k–85k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Bánh Mochi Xoài (Malo) tươi lạnh",
+                  "Mochi sầu riêng / trà xanh"
+                ],
+                "vibe_tags": [
+                  "Must-eat số 1 Trường Châu",
+                  "Hot TikTok",
+                  "4.6★ Google Maps"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.98,
+                "social_reason": "Đi Trường Châu nhất định phải ăn Malo (Mochi xoài) ở đây — vỏ mềm dẻo bọc nguyên má xoài ngọt mọng!",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Wan Sing Dessert — Mochi Xoài (Malo Trường Châu) — Đi Trường Châu nhất định phải ăn Malo (Mochi xoài) ở đây — vỏ mềm dẻo bọc nguyên má xoài ngọt mọng!",
+                    "snippet": "Must-try: Bánh Mochi Xoài (Malo) tươi lạnh, Mochi sầu riêng / trà xanh",
+                    "url": "https://www.google.com/maps/search/?api=1&query=22.208400,114.028400",
+                    "buzz_tags": [
+                      "Must-eat số 1 Trường Châu",
+                      "Hot TikTok",
+                      "4.6★ Google Maps"
+                    ],
+                    "viral_score": 0.98
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208400,114.028400",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Quay lại làm thêm hộp Mochi sầu riêng / trà xanh mát lạnh",
+              "distance_from_primary_km": 0.12,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "cc_c2",
+            "to_place_id": "cc_a1",
+            "from_name": "Valor Cheung Chau Specialty Coffee",
+            "to_name": "Bãi Biển Tung Wan & Đạp Xe Ven Biển",
+            "distance_km": 0.27,
+            "duration_min": 4,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 4 phút (0.3 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=22.207900%2C114.029400&destination=22.208100%2C114.031500&travelmode=walking",
+            "polyline": [
+              [
+                22.2079,
+                114.0294
+              ],
+              [
+                22.2081,
+                114.0315
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.1842,
+          "island_z": 0.447
+        },
+        {
+          "slot_id": "cc_d1_s5",
+          "day": 1,
+          "order": 5,
+          "start_time": "15:40",
+          "end_time": "17:00",
+          "leave_prev_at": "15:31",
+          "stay_duration_min": 80,
+          "label": "Đạp xe & Dạo biển Tung Wan",
+          "category": "activity",
+          "time_of_day": "afternoon",
+          "primary": {
+            "place_id": "cc_a1",
+            "name": "Bãi Biển Tung Wan & Đạp Xe Ven Biển",
+            "category": "activity",
+            "lat": 22.2081,
+            "lon": 114.0315,
+            "address": "Tung Wan Beach, Cheung Chau, HK",
+            "rating": 4.5,
+            "review_count": 3120,
+            "price_level": "$",
+            "estimated_cost_vnd": "90k–130k",
+            "opening_hours": "",
+            "signature_items": [
+              "Thuê xe đạp dạo bờ biển",
+              "Chụp ảnh cổng biển xanh"
+            ],
+            "vibe_tags": [
+              "Vibe Animal Crossing",
+              "Đảo không ô tô"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.9,
+            "social_reason": "Đường đi bộ thẳng từ quán cafe ra bãi cát trắng mịn, không khí đảo biển siêu thư giãn",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Bãi Biển Tung Wan & Đạp Xe Ven Biển — Đường đi bộ thẳng từ quán cafe ra bãi cát trắng mịn, không khí đảo biển siêu thư giãn",
+                "snippet": "Must-try: Thuê xe đạp dạo bờ biển, Chụp ảnh cổng biển xanh",
+                "url": "https://www.google.com/maps/search/?api=1&query=22.208100,114.031500",
+                "buzz_tags": [
+                  "Vibe Animal Crossing",
+                  "Đảo không ô tô"
+                ],
+                "viral_score": 0.9
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208100,114.031500",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Chỉ cách quán cafe 3 phút đi bộ! Thuê xe đạp dạo dọc bờ biển Tung Wan không khói xe đúng chuẩn đảo Animal Crossing.",
+          "insider_tip": "Dọc bãi biển có nhiều quầy nước dừa mát lạnh và góc chụp ảnh cầu gỗ cực xinh.",
+          "what_next_note": "Xong lúc 17:00: đi thẳng 14 phút (1.08 km) sang North Lookout Pavilion (Đỉnh ngắm hoàng hôn đảo) (tới lúc 17:20 cho chặng hoàng hôn đỉnh north lookout).",
+          "recommended_combo": null,
+          "backups": [
+            {
+              "place": {
+                "place_id": "cc_c2",
+                "name": "Valor Cheung Chau Specialty Coffee",
+                "category": "afternoon_cafe",
+                "lat": 22.2079,
+                "lon": 114.0294,
+                "address": "4 Sun Hing Back St, Cheung Chau, HK",
+                "rating": 4.6,
+                "review_count": 890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "95k–145k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Dirty Latte",
+                  "Cold Brew hương cam",
+                  "Bánh sừng bò"
+                ],
+                "vibe_tags": [
+                  "Specialty coffee",
+                  "Không gian gỗ tối giản"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.89,
+                "social_reason": "Quán cà phê specialty cực xinh giữa con hẻm nhỏ dẫn thẳng ra bãi biển Tung Wan",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Valor Cheung Chau Specialty Coffee — Quán cà phê specialty cực xinh giữa con hẻm nhỏ dẫn thẳng ra bãi biển Tung Wan",
+                    "snippet": "Must-try: Dirty Latte, Cold Brew hương cam, Bánh sừng bò",
+                    "url": "https://www.google.com/maps/search/?api=1&query=22.207900,114.029400",
+                    "buzz_tags": [
+                      "Specialty coffee",
+                      "Không gian gỗ tối giản"
+                    ],
+                    "viral_score": 0.89
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=22.207900,114.029400",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Trời nắng gắt hoặc mưa rào thì ngồi chill lâu hơn ở Valor Coffee",
+              "distance_from_primary_km": 0.22,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "cc_a1",
+            "to_place_id": "cc_s1",
+            "from_name": "Bãi Biển Tung Wan & Đạp Xe Ven Biển",
+            "to_name": "North Lookout Pavilion (Đỉnh ngắm hoàng hôn đảo)",
+            "distance_km": 1.08,
+            "duration_min": 14,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 14 phút (1.1 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=22.208100%2C114.031500&destination=22.215600%2C114.033800&travelmode=walking",
+            "polyline": [
+              [
+                22.2081,
+                114.0315
+              ],
+              [
+                22.2156,
+                114.0338
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.126,
+          "island_z": 0.48
+        },
+        {
+          "slot_id": "cc_d1_s6",
+          "day": 1,
+          "order": 6,
+          "start_time": "17:20",
+          "end_time": "18:35",
+          "leave_prev_at": "17:01",
+          "stay_duration_min": 75,
+          "label": "Hoàng hôn đỉnh North Lookout",
+          "category": "sunset",
+          "time_of_day": "sunset",
+          "primary": {
+            "place_id": "cc_s1",
+            "name": "North Lookout Pavilion (Đỉnh ngắm hoàng hôn đảo)",
+            "category": "sunset",
+            "lat": 22.2156,
+            "lon": 114.0338,
+            "address": "North Lookout, Cheung Chau, HK",
+            "rating": 4.7,
+            "review_count": 1650,
+            "price_level": "$",
+            "estimated_cost_vnd": "0đ",
+            "opening_hours": "",
+            "signature_items": [
+              "Toàn cảnh eo biển Trường Châu 360°",
+              "Đón gió hoàng hôn"
+            ],
+            "vibe_tags": [
+              "Top Google Maps 4.7★",
+              "Hoàng hôn cực phẩm"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.93,
+            "social_reason": "Điểm cao đẹp nhất đảo nhìn xuống toàn bộ eo biển và thuyền đánh cá dưới nắng vàng",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review North Lookout Pavilion (Đỉnh ngắm hoàng hôn đảo) — Điểm cao đẹp nhất đảo nhìn xuống toàn bộ eo biển và thuyền đánh cá dưới nắng vàng",
+                "snippet": "Must-try: Toàn cảnh eo biển Trường Châu 360°, Đón gió hoàng hôn",
+                "url": "https://www.google.com/maps/search/?api=1&query=22.215600,114.033800",
+                "buzz_tags": [
+                  "Top Google Maps 4.7★",
+                  "Hoàng hôn cực phẩm"
+                ],
+                "viral_score": 0.93
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=22.215600,114.033800",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Góc ngắm hoàng hôn 4.7★ đẹp nhất đảo nhìn bao quát toàn bộ eo biển và thuyền đánh cá rực ánh cam.",
+          "insider_tip": "Đi bộ leo bậc nhẹ tầm 12–15 phút, mang theo chai nước lọc nhé.",
+          "what_next_note": "Xong lúc 18:35: đi thẳng 19 phút (1.43 km) sang So Bor Kee Seafood Pier (Hải sản tối bến cảng) (tới lúc 19:00 cho chặng hải sản tối & lên phà về).",
+          "recommended_combo": null,
+          "backups": [
+            {
+              "place": {
+                "place_id": "cc_a1",
+                "name": "Bãi Biển Tung Wan & Đạp Xe Ven Biển",
+                "category": "activity",
+                "lat": 22.2081,
+                "lon": 114.0315,
+                "address": "Tung Wan Beach, Cheung Chau, HK",
+                "rating": 4.5,
+                "review_count": 3120,
+                "price_level": "$",
+                "estimated_cost_vnd": "90k–130k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Thuê xe đạp dạo bờ biển",
+                  "Chụp ảnh cổng biển xanh"
+                ],
+                "vibe_tags": [
+                  "Vibe Animal Crossing",
+                  "Đảo không ô tô"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.9,
+                "social_reason": "Đường đi bộ thẳng từ quán cafe ra bãi cát trắng mịn, không khí đảo biển siêu thư giãn",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Bãi Biển Tung Wan & Đạp Xe Ven Biển — Đường đi bộ thẳng từ quán cafe ra bãi cát trắng mịn, không khí đảo biển siêu thư giãn",
+                    "snippet": "Must-try: Thuê xe đạp dạo bờ biển, Chụp ảnh cổng biển xanh",
+                    "url": "https://www.google.com/maps/search/?api=1&query=22.208100,114.031500",
+                    "buzz_tags": [
+                      "Vibe Animal Crossing",
+                      "Đảo không ô tô"
+                    ],
+                    "viral_score": 0.9
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208100,114.031500",
+                "website": "",
+                "indoor": false
+              },
+              "reason": "Ngồi ngay bờ cát bãi Tung Wan ngắm hoàng hôn nếu ngại leo bậc",
+              "distance_from_primary_km": 0.87,
+              "extra_minutes": 3
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "cc_s1",
+            "to_place_id": "cc_d1",
+            "from_name": "North Lookout Pavilion (Đỉnh ngắm hoàng hôn đảo)",
+            "to_name": "So Bor Kee Seafood Pier (Hải sản tối bến cảng)",
+            "distance_km": 1.43,
+            "duration_min": 19,
+            "mode": "walk",
+            "tip": "Đi bộ thẳng tầm 19 phút (1.4 km), cực thuận chiều không phải vòng ngược.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=22.215600%2C114.033800&destination=22.206600%2C114.028400&travelmode=walking",
+            "polyline": [
+              [
+                22.2156,
+                114.0338
+              ],
+              [
+                22.2066,
+                114.0284
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": 0.54,
+          "island_z": -0.72
+        },
+        {
+          "slot_id": "cc_d1_s7",
+          "day": 1,
+          "order": 7,
+          "start_time": "19:00",
+          "end_time": "20:30",
+          "leave_prev_at": "18:36",
+          "stay_duration_min": 90,
+          "label": "Hải sản tối & Lên phà về",
+          "category": "dinner",
+          "time_of_day": "night",
+          "primary": {
+            "place_id": "cc_d1",
+            "name": "So Bor Kee Seafood Pier (Hải sản tối bến cảng)",
+            "category": "dinner",
+            "lat": 22.2066,
+            "lon": 114.0284,
+            "address": "San Hing Praya St, Cheung Chau, HK",
+            "rating": 4.5,
+            "review_count": 1980,
+            "price_level": "$$",
+            "estimated_cost_vnd": "260k–390k",
+            "opening_hours": "",
+            "signature_items": [
+              "Hàu nướng mỡ hành",
+              "Cơm chiên hải sản",
+              "Cua sốt gừng hành"
+            ],
+            "vibe_tags": [
+              "Top Google Maps",
+              "Chốt ngày sát bến phà"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.91,
+            "social_reason": "Ngay cạnh bến phà Central, ăn tối hải sản xong đi bộ 2 phút lên phà về lại trung tâm Hồng Kông!",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review So Bor Kee Seafood Pier (Hải sản tối bến cảng) — Ngay cạnh bến phà Central, ăn tối hải sản xong đi bộ 2 phút lên phà về lại trung tâm Hồng Kông!",
+                "snippet": "Must-try: Hàu nướng mỡ hành, Cơm chiên hải sản, Cua sốt gừng hành",
+                "url": "https://www.google.com/maps/search/?api=1&query=22.206600,114.028400",
+                "buzz_tags": [
+                  "Top Google Maps",
+                  "Chốt ngày sát bến phà"
+                ],
+                "viral_score": 0.91
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=22.206600,114.028400",
+            "website": "",
+            "indoor": true
+          },
+          "why_picked": "Khép lại chuyến đi đảo bằng bữa hải sản tối ấm cúng ngay cạnh bến phà, ăn xong đi bộ 2 phút là tới cửa lên tàu!",
+          "insider_tip": "Canh giờ chuyến phà cao tốc mỗi 30 phút về lại Central Pier 5.",
+          "what_next_note": "Kết thúc ngày lúc 20:30: thong thả về phòng nghỉ ngơi nạp pin cho hành trình kế tiếp!",
+          "recommended_combo": {
+            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "items": [
+              "1 Hàu nướng mỡ hành (size vừa)",
+              "1 phần Cơm chiên hải sản",
+              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+            ],
+            "estimated_total_vnd": "343k – 475k",
+            "per_person_vnd": "~195k/người",
+            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+          },
+          "backups": [
+            {
+              "place": {
+                "place_id": "cc_b2",
+                "name": "Kam Wing Fishball (Cá viên khổng lồ)",
+                "category": "breakfast",
+                "lat": 22.2089,
+                "lon": 114.0281,
+                "address": "Tai San Praya Rd, Cheung Chau, HK",
+                "rating": 4.4,
+                "review_count": 1540,
+                "price_level": "$",
+                "estimated_cost_vnd": "45k–75k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Cá viên khổng lồ sốt cà ri",
+                  "Khoai tây lốc xoáy"
+                ],
+                "vibe_tags": [
+                  "Hot TikTok",
+                  "Ăn vặt quốc dân"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.94,
+                "social_reason": "Đi Trường Châu là phải cầm xiên cá viên to bằng nắm tay vừa đi vừa ăn!",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Kam Wing Fishball (Cá viên khổng lồ) — Đi Trường Châu là phải cầm xiên cá viên to bằng nắm tay vừa đi vừa ăn!",
+                    "snippet": "Must-try: Cá viên khổng lồ sốt cà ri, Khoai tây lốc xoáy",
+                    "url": "https://www.google.com/maps/search/?api=1&query=22.208900,114.028100",
+                    "buzz_tags": [
+                      "Hot TikTok",
+                      "Ăn vặt quốc dân"
+                    ],
+                    "viral_score": 0.94
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208900,114.028100",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Ăn vặt nhẹ cá viên + mua thêm hộp Malo mang về nếu đã no từ trưa",
+              "distance_from_primary_km": 0.26,
+              "extra_minutes": 2
+            }
+          ],
+          "route_to_next": null,
+          "island_x": -0.5132,
+          "island_z": 0.7767
+        }
+      ]
+    }
+  ],
+  "crew_log": [
+    {
+      "timestamp": "2026-12-29T06:28:42.359223+00:00",
+      "agent": "Mochi",
+      "role": "Social Scout",
+      "emoji": "🍡",
+      "phase": "scout",
+      "message": "Gom trọn danh sách phải ăn ở Trường Châu: Malo (Mochi Xoài), Cá viên khổng lồ, Bánh bao Bình An & Hải sản bến cảng!",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T06:28:42.359224+00:00",
+      "agent": "Bento",
+      "role": "Map Scout",
+      "emoji": "🍱",
+      "phase": "scout",
+      "message": "Xác thực toạ độ GPS dọc phố San Hing Praya – bãi biển Tung Wan – North Lookout.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T06:28:42.359225+00:00",
+      "agent": "Kuro",
+      "role": "Verifier",
+      "emoji": "🔍",
+      "phase": "verify",
+      "message": "Giữ lại 8 điểm 4.4★–4.7★ đều đi bộ/đạp xe gọn trong bán kính 1km quanh bến phà.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T06:28:42.359227+00:00",
+      "agent": "Pip",
+      "role": "Itinerary Planner",
+      "emoji": "🗺️",
+      "phase": "plan",
+      "message": "Xếp 7 chặng ăn vặt, cafe, đạp xe biển và ngắm hoàng hôn kèm gợi ý gọi combo theo nhóm.",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-29T06:28:42.359228+00:00",
+      "agent": "Tama",
+      "role": "Route Navigator",
+      "emoji": "🧭",
+      "phase": "route",
+      "message": "Hoàn thiện vòng đi bộ mượt quanh bến phà → bãi biển → hải sản tối sát cửa lên phà!",
+      "detail": {}
+    }
+  ],
+  "data_sources": [
+    "OpenStreetMap",
+    "OSRM Routing",
+    "DuckDuckGo Must-Try",
+    "PokoTrip Verified Gems"
+  ],
+  "llm_provider_used": "curated_showcase"
+}

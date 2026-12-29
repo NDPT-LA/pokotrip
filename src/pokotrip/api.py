@@ -13,6 +13,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
+from pokotrip.agents.must_try import get_city_must_try_preview
 from pokotrip.agents.navigator import evaluate_day_linearity, project_slots_to_island, sync_day_clock_schedule
 from pokotrip.agents.orchestrator import TripOrchestrator
 from pokotrip.agents.practical import build_menu_combo
@@ -66,6 +67,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @app.get("/api/trips")
     async def list_trips() -> dict[str, object]:
         return {"trips": store.list_trips()}
+
+    @app.get("/api/must-try")
+    async def must_try_preview(destination: str = "") -> dict[str, object]:
+        return {"destination": destination, "items": get_city_must_try_preview(destination)}
 
     @app.get("/api/trips/{trip_id}", response_model=TripAgenda)
     async def get_trip(trip_id: str) -> TripAgenda:

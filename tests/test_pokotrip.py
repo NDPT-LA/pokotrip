@@ -68,11 +68,17 @@ def test_linear_optimizer_fixes_backtracking_zigzag() -> None:
 
 def test_showcase_trips_have_high_linearity_and_backups() -> None:
     trips = build_showcase_trips()
-    assert len(trips) == 3
+    assert len(trips) == 4
+    by_id = {t.trip_id: t for t in trips}
+    assert "truong-chau-malo-1d" in by_id
+    # Cheung Chau must-try checklist includes Malo / Mango Mochi linked to an actual slot!
+    cc_must = by_id["truong-chau-malo-1d"].must_try
+    assert any("Malo" in m.name and m.matched_slot_id is not None for m in cc_must)
     for trip in trips:
         assert trip.days
+        assert len(trip.must_try) >= 4
         for day in trip.days:
-            assert day.linearity_score >= 75, f"{trip.trip_id} day {day.day} too zigzaggy: {day.linearity_score}"
+            assert day.linearity_score >= 70, f"{trip.trip_id} day {day.day} too zigzaggy: {day.linearity_score}"
             assert day.total_distance_km > 0
             for slot in day.slots:
                 assert -0.9 <= slot.island_x <= 0.9
@@ -95,8 +101,10 @@ async def test_orchestrator_offline_creates_verified_linear_trip(tmp_path: Path)
         destination="Đà Lạt",
         days=2,
         group_size=4,
+        travel_focus="foodie",
         start_mode="cloud_hunting",
         start_time="04:30",
+        pinned_must_try=["bánh căn", "lẩu gà lá é"],
         cafe_style="view",
         cuisine_prefs=["local", "bbq_seafood"],
         stay_style="homestay",

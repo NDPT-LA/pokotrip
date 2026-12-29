@@ -6,6 +6,7 @@ immediately experience non-backtracking travel routes in Đà Lạt, Sài Gòn, 
 
 from __future__ import annotations
 
+from pokotrip.agents.must_try import build_must_try_checklist
 from pokotrip.agents.navigator import evaluate_day_linearity, project_slots_to_island, sync_day_clock_schedule
 from pokotrip.agents.practical import build_menu_combo, build_practical_guide
 from pokotrip.models import (
@@ -122,6 +123,17 @@ CURATED_CITY_PLACES: dict[str, list[PlaceCandidate]] = {
         _p("tk_d1", "Uobei Genki Sushi / Gyukatsu Motomura Shibuya", "dinner", 35.6579, 139.7003, "Shibuya Center, Tokyo", 4.6, 6230, "$$", "260k–380k", ["Bò Gyukatsu nướng đá tại bàn", "Sốt mù tạt mật ong"], ["Top Google Maps", "Hot TikTok"], 0.93, "Bò tẩm bột chiên giòn tự áp chảo đá nóng, ngay dưới chân khu Shibuya"),
         _p("tk_n1", "Nakameguro Riverside & Starbucks Reserve Roastery", "nightlife", 35.6492, 139.6927, "2-19-23 Aobadai, Meguro, Tokyo", 4.6, 9820, "$$", "180k–280k", ["Cocktail Espresso Martini", "Dạo kênh đèn lồng"], ["Cozy đêm", "Vibe Animal Crossing", "Chốt tuyến Nam"], 0.92, "Đi thẳng tiếp về phía Nam tới bờ kênh Nakameguro lung linh đèn vàng siêu ấm cúng"),
     ],
+    "trường châu": [
+        # Linear coastal island walk: Pier (West) -> Kwok Kam Bun -> Mango Mochi Malo -> Big Fishballs -> Valor Coffee -> Tung Wan Beach -> North Lookout Sunset -> Pier Seafood
+        _p("cc_b1", "Kwok Kam Kee Cake Shop (Bánh bao Bình An)", "breakfast", 22.2102, 114.0278, "46 Pak She Street, Cheung Chau, HK", 4.5, 1180, "$", "35k–65k", ["Bánh bao Bình An nhân hạt sen", "Bánh bao mè đen nóng"], ["Biểu tượng Trường Châu", "Top Google Maps"], 0.92, "Tiệm bánh bao Bình An nổi tiếng nhất đảo, mở sớm ngay phía Bắc phố cổ Pak She"),
+        _p("cc_b2", "Kam Wing Fishball (Cá viên khổng lồ)", "breakfast", 22.2089, 114.0281, "Tai San Praya Rd, Cheung Chau, HK", 4.4, 1540, "$", "45k–75k", ["Cá viên khổng lồ sốt cà ri", "Khoai tây lốc xoáy"], ["Hot TikTok", "Ăn vặt quốc dân"], 0.94, "Đi Trường Châu là phải cầm xiên cá viên to bằng nắm tay vừa đi vừa ăn!"),
+        _p("cc_c1", "Wan Sing Dessert — Mochi Xoài (Malo Trường Châu)", "coffee", 22.2084, 114.0284, "53B San Hing Street, Cheung Chau, HK", 4.6, 2650, "$", "45k–85k", ["Bánh Mochi Xoài (Malo) tươi lạnh", "Mochi sầu riêng / trà xanh"], ["Must-eat số 1 Trường Châu", "Hot TikTok", "4.6★ Google Maps"], 0.98, "Đi Trường Châu nhất định phải ăn Malo (Mochi xoài) ở đây — vỏ mềm dẻo bọc nguyên má xoài ngọt mọng!"),
+        _p("cc_c2", "Valor Cheung Chau Specialty Coffee", "afternoon_cafe", 22.2079, 114.0294, "4 Sun Hing Back St, Cheung Chau, HK", 4.6, 890, "$$", "95k–145k", ["Dirty Latte", "Cold Brew hương cam", "Bánh sừng bò"], ["Specialty coffee", "Không gian gỗ tối giản"], 0.89, "Quán cà phê specialty cực xinh giữa con hẻm nhỏ dẫn thẳng ra bãi biển Tung Wan"),
+        _p("cc_a1", "Bãi Biển Tung Wan & Đạp Xe Ven Biển", "activity", 22.2081, 114.0315, "Tung Wan Beach, Cheung Chau, HK", 4.5, 3120, "$", "90k–130k", ["Thuê xe đạp dạo bờ biển", "Chụp ảnh cổng biển xanh"], ["Vibe Animal Crossing", "Đảo không ô tô"], 0.90, "Đường đi bộ thẳng từ quán cafe ra bãi cát trắng mịn, không khí đảo biển siêu thư giãn", indoor=False),
+        _p("cc_l1", "Hing Lok Seafood / New Baccarat Seafood", "lunch", 22.2072, 114.0289, "Pak She Praya Rd, Cheung Chau, HK", 4.4, 1420, "$$", "220k–340k", ["Nghêu xào sốt tàu xì", "Tôm sú hấp tỏi miến", "Mực chiên muối tiêu"], ["Hải sản tươi sống", "Ngồi sát bến tàu"], 0.88, "Ăn trưa hải sản tươi sống ngay dãy nhà hàng sát bờ biển, gió thổi mát rượi"),
+        _p("cc_s1", "North Lookout Pavilion (Đỉnh ngắm hoàng hôn đảo)", "sunset", 22.2156, 114.0338, "North Lookout, Cheung Chau, HK", 4.7, 1650, "$", "0đ", ["Toàn cảnh eo biển Trường Châu 360°", "Đón gió hoàng hôn"], ["Top Google Maps 4.7★", "Hoàng hôn cực phẩm"], 0.93, "Điểm cao đẹp nhất đảo nhìn xuống toàn bộ eo biển và thuyền đánh cá dưới nắng vàng", indoor=False),
+        _p("cc_d1", "So Bor Kee Seafood Pier (Hải sản tối bến cảng)", "dinner", 22.2066, 114.0284, "San Hing Praya St, Cheung Chau, HK", 4.5, 1980, "$$", "260k–390k", ["Hàu nướng mỡ hành", "Cơm chiên hải sản", "Cua sốt gừng hành"], ["Top Google Maps", "Chốt ngày sát bến phà"], 0.91, "Ngay cạnh bến phà Central, ăn tối hải sản xong đi bộ 2 phút lên phà về lại trung tâm Hồng Kông!"),
+    ],
 }
 
 
@@ -136,6 +148,9 @@ def get_curated_candidates_for_city(destination: str) -> list[PlaceCandidate]:
         "ho chi minh": "sài gòn",
         "hcm": "sài gòn",
         "tokyo": "tokyo",
+        "truong chau": "trường châu",
+        "trường châu": "trường châu",
+        "cheung chau": "trường châu",
     }
     for k, canonical in mapping.items():
         if k in low:
@@ -196,6 +211,7 @@ def build_showcase_trips() -> list[TripAgenda]:
     dl = {p.place_id: p for p in CURATED_CITY_PLACES["đà lạt"]}
     sg = {p.place_id: p for p in CURATED_CITY_PLACES["sài gòn"]}
     tk = {p.place_id: p for p in CURATED_CITY_PLACES["tokyo"]}
+    cc = {p.place_id: p for p in CURATED_CITY_PLACES["trường châu"]}
 
     # 1. Đà Lạt 2 Ngày (Linear Corridor: 04:30 Săn mây Trại Mát -> Túi Mơ To -> Trung Tâm -> Đồi Thông)
     dl_day1 = _wire_day(
@@ -608,10 +624,110 @@ def build_showcase_trips() -> list[TripAgenda]:
     )
     project_slots_to_island(tokyo_trip.days)
 
-    trips = [dalat_trip, saigon_trip, tokyo_trip]
-    # Enrich every showcase trip with group-aware menu combos & practical stay/rental/budget guide
+    # 4. Trường Châu (Cheung Chau) 1 Ngày: Malo Mochi Xoài, Cá Viên Khổng Lồ, Bánh Bao Bình An & Đảo Biển!
+    cc_day1 = _wire_day(
+        DayPlan(
+            day=1,
+            title="Trường Châu 1 Ngày: Ăn Mochi Xoài (Malo), Cá Viên Khổng Lồ & Đạp Xe Bờ Biển",
+            theme_summary="Vòng đi bộ gọn quanh đảo không ô tô: xuống phà ăn Bánh bao Bình An, xiên Cá viên khổng lồ, Mochi Xoài (Malo) trứ danh, uống Specialty Coffee, dạo biển Tung Wan và chốt hải sản bến cảng!",
+            estimated_budget="750k – 1.2tr / người",
+            slots=[
+                AgendaSlot(
+                    slot_id="cc_d1_s1", day=1, order=1, start_time="09:00", end_time="09:50", stay_duration_min=50,
+                    label="Ăn sáng Bánh bao Bình An", category="breakfast", time_of_day="morning",
+                    primary=cc["cc_b1"],
+                    why_picked="Vừa xuống phà là ghé ngay phố Pak She thử chiếc Bánh bao Bình An nóng hổi biểu tượng may mắn của đảo Trường Châu.",
+                    insider_tip="Nhân hạt sen trứng muối và mè đen hết sớm nhất, nên ghé trước 10h!",
+                    backups=[_backup(cc["cc_b1"], cc["cc_b2"], "Thích ăn mặn ngay thì ghé xiên Cá viên khổng lồ nóng hổi cách vài bước chân")],
+                ),
+                AgendaSlot(
+                    slot_id="cc_d1_s2", day=1, order=2, start_time="10:05", end_time="11:00", stay_duration_min=55,
+                    label="Ăn Malo (Mochi Xoài) & Cá viên", category="coffee", time_of_day="morning",
+                    primary=cc["cc_c1"],
+                    why_picked="Đi Trường Châu nhất định phải ăn Malo (Bánh Mochi Xoài) ngay tiệm gốc Wan Sing — cắn miếng vỏ mềm mát ngập xoài chín mọng!",
+                    insider_tip="Mua kèm 1 xiên Cá viên khổng lồ ngay đầu phố ăn xong rồi tráng miệng bằng Malo lạnh cực dính.",
+                    backups=[_backup(cc["cc_c1"], cc["cc_b2"], "Ăn Cá viên khổng lồ Kam Wing trước rồi quay lại mua Mochi mang đi")],
+                ),
+                AgendaSlot(
+                    slot_id="cc_d1_s3", day=1, order=3, start_time="11:15", end_time="12:35", stay_duration_min=80,
+                    label="Hải sản trưa sát bến cảng", category="lunch", time_of_day="midday",
+                    primary=cc["cc_l1"],
+                    why_picked="Dãy nhà hàng hải sản tươi sống ngay lối đi ven biển, ngồi hóng gió biển ăn nghêu sốt tàu xì & tôm hấp miến cực đã.",
+                    insider_tip="Nhớ hỏi giá set combo 2–4 món cho nhóm để ăn được nhiều loại hải sản với giá hời.",
+                    backups=[_backup(cc["cc_l1"], cc["cc_d1"], "Sang So Bor Kee ngay gần đó nếu thích view sát bến tàu hơn")],
+                ),
+                AgendaSlot(
+                    slot_id="cc_d1_s4", day=1, order=4, start_time="13:30", end_time="14:45", stay_duration_min=75,
+                    label="Specialty Coffee trong hẻm nhỏ", category="afternoon_cafe", time_of_day="afternoon",
+                    primary=cc["cc_c2"],
+                    why_picked="Nằm đúng trên lối đi từ phố ăn vặt sang bãi biển Tung Wan — tránh nắng đầu chiều bằng ly Dirty Latte chuẩn gu.",
+                    insider_tip="Chụp hình góc cửa gỗ ngoài trời cực giống phong cách đảo biển Nhật Bản.",
+                    backups=[_backup(cc["cc_c2"], cc["cc_c1"], "Quay lại làm thêm hộp Mochi sầu riêng / trà xanh mát lạnh")],
+                ),
+                AgendaSlot(
+                    slot_id="cc_d1_s5", day=1, order=5, start_time="15:00", end_time="16:25", stay_duration_min=80,
+                    label="Đạp xe & Dạo biển Tung Wan", category="activity", time_of_day="afternoon",
+                    primary=cc["cc_a1"],
+                    why_picked="Chỉ cách quán cafe 3 phút đi bộ! Thuê xe đạp dạo dọc bờ biển Tung Wan không khói xe đúng chuẩn đảo Animal Crossing.",
+                    insider_tip="Dọc bãi biển có nhiều quầy nước dừa mát lạnh và góc chụp ảnh cầu gỗ cực xinh.",
+                    backups=[_backup(cc["cc_a1"], cc["cc_c2"], "Trời nắng gắt hoặc mưa rào thì ngồi chill lâu hơn ở Valor Coffee")],
+                ),
+                AgendaSlot(
+                    slot_id="cc_d1_s6", day=1, order=6, start_time="16:45", end_time="18:05", stay_duration_min=75,
+                    label="Hoàng hôn đỉnh North Lookout", category="sunset", time_of_day="sunset",
+                    primary=cc["cc_s1"],
+                    why_picked="Góc ngắm hoàng hôn 4.7★ đẹp nhất đảo nhìn bao quát toàn bộ eo biển và thuyền đánh cá rực ánh cam.",
+                    insider_tip="Đi bộ leo bậc nhẹ tầm 12–15 phút, mang theo chai nước lọc nhé.",
+                    backups=[_backup(cc["cc_s1"], cc["cc_a1"], "Ngồi ngay bờ cát bãi Tung Wan ngắm hoàng hôn nếu ngại leo bậc")],
+                ),
+                AgendaSlot(
+                    slot_id="cc_d1_s7", day=1, order=7, start_time="18:35", end_time="20:10", stay_duration_min=90,
+                    label="Hải sản tối & Lên phà về", category="dinner", time_of_day="night",
+                    primary=cc["cc_d1"],
+                    why_picked="Khép lại chuyến đi đảo bằng bữa hải sản tối ấm cúng ngay cạnh bến phà, ăn xong đi bộ 2 phút là tới cửa lên tàu!",
+                    insider_tip="Canh giờ chuyến phà cao tốc mỗi 30 phút về lại Central Pier 5.",
+                    backups=[_backup(cc["cc_d1"], cc["cc_b2"], "Ăn vặt nhẹ cá viên + mua thêm hộp Malo mang về nếu đã no từ trưa")],
+                ),
+            ],
+        ),
+        "walk",
+        depart_time="08:50",
+    )
+
+    cheung_chau_trip = TripAgenda(
+        trip_id="truong-chau-malo-1d",
+        title="Trường Châu 1 Ngày: Ăn Malo (Mochi Xoài), Cá Viên Khổng Lồ & Đạp Xe Biển",
+        subtitle="Lịch trình đi bộ & đạp xe chuẩn đảo biển Animal Crossing — gom đủ các món phải ăn ở Trường Châu!",
+        destination="Trường Châu",
+        center=GeoCenter(
+            destination="Trường Châu",
+            display_name="Cheung Chau Island, Hong Kong",
+            lat=22.2082,
+            lon=114.0285,
+            country_code="hk",
+        ),
+        island_theme="coastal_breeze",
+        vibes=["hot_tiktok", "local_food", "cozy_cafe", "sunset"],
+        budget="moderate",
+        transport="walk",
+        days=[cc_day1],
+        data_sources=["OpenStreetMap", "OSRM Routing", "DuckDuckGo Must-Try", "PokoTrip Verified Gems"],
+        llm_provider_used="curated_showcase",
+        crew_log=[
+            AgentEvent(agent="Mochi", role="Social Scout", emoji="🍡", phase="scout", message="Gom trọn danh sách phải ăn ở Trường Châu: Malo (Mochi Xoài), Cá viên khổng lồ, Bánh bao Bình An & Hải sản bến cảng!"),
+            AgentEvent(agent="Bento", role="Map Scout", emoji="🍱", phase="scout", message="Xác thực toạ độ GPS dọc phố San Hing Praya – bãi biển Tung Wan – North Lookout."),
+            AgentEvent(agent="Kuro", role="Verifier", emoji="🔍", phase="verify", message="Giữ lại 8 điểm 4.4★–4.7★ đều đi bộ/đạp xe gọn trong bán kính 1km quanh bến phà."),
+            AgentEvent(agent="Pip", role="Itinerary Planner", emoji="🗺️", phase="plan", message="Xếp 7 chặng ăn vặt, cafe, đạp xe biển và ngắm hoàng hôn kèm gợi ý gọi combo theo nhóm."),
+            AgentEvent(agent="Tama", role="Route Navigator", emoji="🧭", phase="route", message="Hoàn thiện vòng đi bộ mượt quanh bến phà → bãi biển → hải sản tối sát cửa lên phà!"),
+        ],
+    )
+    project_slots_to_island(cheung_chau_trip.days)
+
+    trips = [dalat_trip, cheung_chau_trip, saigon_trip, tokyo_trip]
+    # Enrich every showcase trip with group-aware menu combos, must-try checklist & practical stay/rental/budget guide
     configs = [
         (dalat_trip, TripRequest(destination="Đà Lạt", days=2, group_size=2, start_mode="cloud_hunting", start_time="04:30", cafe_style="both", cuisine_prefs=["local", "street_food", "bbq_seafood"], stay_style="homestay", budget="moderate", transport="scooter")),
+        (cheung_chau_trip, TripRequest(destination="Trường Châu", days=1, group_size=2, start_mode="standard", start_time="08:50", cafe_style="both", cuisine_prefs=["street_food", "bbq_seafood", "local"], stay_style="homestay", budget="moderate", transport="walk")),
         (saigon_trip, TripRequest(destination="Sài Gòn", days=1, group_size=2, start_mode="standard", start_time="07:30", cafe_style="both", cuisine_prefs=["noodle_soup", "local", "japanese"], stay_style="hotel", budget="moderate", transport="walk")),
         (tokyo_trip, TripRequest(destination="Tokyo", days=1, group_size=2, start_mode="standard", start_time="08:15", cafe_style="quality", cuisine_prefs=["japanese", "western", "noodle_soup"], stay_style="hotel", budget="treat", transport="walk")),
     ]
@@ -626,6 +742,7 @@ def build_showcase_trips() -> list[TripAgenda]:
             for s in d.slots:
                 if s.recommended_combo is None:
                     s.recommended_combo = build_menu_combo(s.primary, req.group_size, s.category, req.budget)
+        trip.must_try = build_must_try_checklist(trip.center, trip.days)
         trip.practical_guide = build_practical_guide(req, trip.center, trip.days)
 
     return trips
