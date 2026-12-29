@@ -862,17 +862,364 @@ body,
   white-space: nowrap;
 }
 
-/* ==================== RIGHT 3D COZY ISLAND STAGE ==================== */
+/* ==================== RIGHT INTERACTIVE COZY REAL MAP & 3D ISLAND STAGE ==================== */
 .stage-wrapper {
   position: relative;
   width: 100%;
   height: 100%;
   overflow: hidden;
+  background: #e9f2e5;
 }
 
+.map-host,
+.island3d-wrap,
 #canvas-host {
   width: 100%;
   height: 100%;
+}
+
+/* Cozy Pokopia / Animal Crossing warm pastel filter for real Leaflet map tiles */
+.map-host .leaflet-tile-pane {
+  filter: sepia(14%) saturate(118%) brightness(102%) hue-rotate(-5deg);
+}
+
+.map-host .leaflet-control-zoom {
+  border: 2.5px solid #e6d8be !important;
+  border-radius: 16px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(90, 66, 44, 0.16) !important;
+  margin-top: 16px !important;
+  margin-left: 16px !important;
+}
+
+.map-host .leaflet-control-zoom a {
+  background: rgba(255, 252, 244, 0.96) !important;
+  color: var(--wood) !important;
+  font-weight: 800 !important;
+  border-color: #eadcc4 !important;
+}
+
+/* Custom Leaflet Stop Pins */
+.map-stop-pin-wrap,
+.map-leg-pill-wrap,
+.map-backup-pin-wrap,
+.map-poko-buddy-wrap {
+  background: transparent;
+  border: none;
+}
+
+.map-stop-pin {
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px 4px 4px;
+  border-radius: 999px;
+  border: 2.5px solid #ffffff;
+  background: var(--pin-bg, #fffdf7);
+  color: var(--wood);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 4px 0 rgba(90, 66, 44, 0.18), 0 8px 18px rgba(70, 50, 30, 0.22);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.map-stop-pin:hover {
+  transform: translate(-50%, -58%) scale(1.06);
+}
+
+.map-stop-pin.active {
+  background: #ffefc2;
+  border-color: #e87a52;
+  transform: translate(-50%, -60%) scale(1.1);
+  box-shadow: 0 5px 0 rgba(210, 102, 54, 0.35), 0 0 0 5px rgba(255, 196, 107, 0.45);
+}
+
+.map-stop-pin .mp-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--leaf-green);
+  color: #fff;
+  display: inline-grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.map-stop-pin.active .mp-num {
+  background: #e87a52;
+}
+
+.map-stop-pin .mp-label {
+  padding-right: 4px;
+  color: var(--wood);
+}
+
+/* Route Leg Midpoint Pill right on the street! */
+.map-leg-pill {
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 253, 246, 0.94);
+  border: 1.5px solid #c9dec7;
+  color: #35683d;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 3px 8px rgba(60, 44, 28, 0.14);
+}
+
+/* Backup / Alternative Pin on Map */
+.map-backup-pin {
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(242, 238, 255, 0.95);
+  border: 2px dashed #8f7dc7;
+  color: #54458c;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 4px 10px rgba(74, 58, 128, 0.18);
+  cursor: pointer;
+}
+
+.map-backup-popup {
+  font-family: var(--font-body);
+  color: var(--wood);
+  font-size: 12px;
+}
+
+.map-backup-popup .mbp-tag {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #5d4d9c;
+  margin-bottom: 3px;
+}
+
+.map-backup-popup p {
+  margin: 4px 0 8px;
+  line-height: 1.4;
+  color: #6b533e;
+}
+
+.mbp-swap-btn {
+  width: 100%;
+  border: 2px solid var(--leaf-deep);
+  background: var(--leaf-green);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+/* Cute Poko Buddy on Real Map */
+.map-poko-buddy {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #c9a7ff 0%, #9b7ce6 100%);
+  border: 3px solid #ffd166;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  box-shadow: 0 5px 12px rgba(82, 58, 130, 0.35);
+  animation: poko-hop 1.4s ease-in-out infinite;
+}
+
+@keyframes poko-hop {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* 2D Real Map / 3D Island Mode Switcher */
+.stage-mode-switch {
+  display: inline-flex;
+  background: rgba(255, 252, 244, 0.94);
+  border: 2px solid #e6d8be;
+  border-radius: 999px;
+  padding: 3px;
+  gap: 3px;
+  box-shadow: 0 4px 14px rgba(60, 44, 28, 0.14);
+}
+
+.mode-switch-btn {
+  border: none;
+  background: transparent;
+  color: var(--wood-muted);
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.mode-switch-btn.active {
+  background: var(--leaf-green);
+  color: #fff;
+  box-shadow: 0 2px 0 var(--leaf-deep);
+}
+
+/* Floating On-Map Stop Action Card ("What to do here & Next step!") */
+.stop-action-card {
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: min(680px, calc(100% - 32px));
+  background: rgba(255, 252, 244, 0.97);
+  backdrop-filter: blur(10px);
+  border: 3px solid #e3d2b4;
+  border-radius: 24px;
+  padding: 13px 16px 12px;
+  box-shadow: 0 8px 0 rgba(102, 74, 48, 0.16), 0 16px 34px rgba(55, 40, 24, 0.22);
+  z-index: 650;
+}
+
+.sac-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.sac-title-col {
+  min-width: 0;
+}
+
+.sac-badge {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  margin-bottom: 3px;
+}
+
+.sac-title-col h3 {
+  font-family: var(--font-display);
+  font-size: 16.5px;
+  color: var(--wood);
+  line-height: 1.2;
+}
+
+.sac-meta {
+  font-size: 11.5px;
+  color: var(--wood-muted);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sac-nav-btns {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.sac-step-btn {
+  border: 2px solid var(--border-soft);
+  background: #fff;
+  color: var(--wood);
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 3px 0 rgba(110, 82, 61, 0.12);
+}
+
+.sac-step-btn.primary {
+  background: var(--coral);
+  border-color: #d86544;
+  color: #fff;
+  box-shadow: 0 3px 0 #c15233;
+}
+
+.sac-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 9px;
+}
+
+.sac-todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #56412f;
+}
+
+.sac-todo-list li::before {
+  content: "🐾 ";
+}
+
+.sac-next-row {
+  background: #eef7ff;
+  border-left: 3px solid #599ed6;
+  padding: 5px 9px;
+  border-radius: 9px;
+  font-size: 12px;
+  color: #2b587a;
+}
+
+.sac-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sac-footer-left {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.sac-btn-link {
+  text-decoration: none;
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1.5px solid #c5dec8;
+  background: var(--leaf-soft);
+  color: var(--leaf-deep);
+}
+
+.sac-btn-link.primary {
+  background: var(--leaf-green);
+  border-color: var(--leaf-deep);
+  color: #fff;
+  box-shadow: 0 2px 0 var(--leaf-deep);
+}
+
+.sac-backup-hint {
+  font-size: 11px;
+  font-weight: 800;
+  color: #63539d;
 }
 
 .pin-layer {
@@ -946,9 +1293,10 @@ body,
   top: 16px;
   right: 16px;
   display: flex;
+  align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-  z-index: 8;
+  z-index: 700;
 }
 
 .hud-pill {

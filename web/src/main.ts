@@ -3,6 +3,7 @@ import { PokoApiClient } from "./api";
 import { CozyAudio } from "./audio";
 import { getCityPlannerPreset } from "./cityPresets";
 import { CozyIslandScene } from "./scene/CozyIslandScene";
+import { CozyRealMap } from "./scene/CozyRealMap";
 import {
   CATEGORY_META,
   type AgendaSlot,
@@ -28,6 +29,7 @@ interface AppState {
   currentTrip: TripAgenda | null;
   currentDayIndex: number;
   activeTab: "day" | "must_try" | "practical";
+  stageMode: "map" | "island3d";
   selectedSlotId: string | null;
   openBackupSlots: Set<string>;
   stampedMustTry: Set<string>;
@@ -58,6 +60,7 @@ const state: AppState = {
   currentTrip: null,
   currentDayIndex: 0,
   activeTab: "day",
+  stageMode: "map",
   selectedSlotId: null,
   openBackupSlots: new Set(),
   stampedMustTry: loadStampedItems(),
@@ -65,7 +68,8 @@ const state: AppState = {
   planningBusy: false,
 };
 
-let islandScene: CozyIslandScene;
+let realMap: CozyRealMap;
+let islandScene: CozyIslandScene | null = null;
 
 function mountShell(): void {
   const root = document.getElementById("app")!;
@@ -91,23 +95,38 @@ function mountShell(): void {
       </aside>
 
       <section class="stage-wrapper">
-        <div id="canvas-host"></div>
-        <div id="pin-layer" class="pin-layer"></div>
-
-        <div class="stage-hud-top">
-          <button id="btn-tod" class="hud-pill" type="button" title="Đổi ánh sáng theo khung giờ">🌤️ Sáng</button>
-          <button id="btn-reset-cam" class="hud-pill" type="button">🧭 Góc nhìn đảo</button>
-          <button id="btn-audio" class="hud-pill" type="button">🔊 Âm thanh</button>
+        <div id="map-host" class="map-host"></div>
+        <div id="island3d-wrap" class="island3d-wrap" style="display:none">
+          <div id="canvas-host"></div>
+          <div id="pin-layer" class="pin-layer"></div>
         </div>
 
-        <div class="villager-box">
-          <div id="villager-speaker" class="villager-speaker">🌿 Poko · Hướng dẫn viên</div>
-          <div class="villager-row">
-            <div id="villager-text" class="villager-text">
-              Chọn từng quán bên trái hoặc bấm trực tiếp lên nhà 3D trên đảo để bé Poko dẫn đường nhé!
-            </div>
-            <button id="btn-open-crew" class="btn-crew-log" type="button">🐾 Nhật ký 5 Agent</button>
+        <div class="stage-hud-top">
+          <div class="stage-mode-switch" role="tablist">
+            <button id="btn-mode-map" class="mode-switch-btn active" type="button">🗺️ Bản đồ thật</button>
+            <button id="btn-mode-3d" class="mode-switch-btn" type="button">🏝️ Đảo 3D</button>
           </div>
+          <button id="btn-tod" class="hud-pill" type="button" title="Đổi ánh sáng đảo 3D" style="display:none">🌤️ Sáng</button>
+          <button id="btn-reset-cam" class="hud-pill" type="button">🎯 Xem toàn tuyến</button>
+          <button id="btn-open-crew" class="hud-pill" type="button">🐾 5 Agent</button>
+          <button id="btn-audio" class="hud-pill" type="button">🔊</button>
+        </div>
+
+        <!-- Rich On-Map Stop Action Card: What to do right here + Next step + Quick navigation! -->
+        <div id="stop-action-card" class="stop-action-card">
+          <div class="sac-header">
+            <div class="sac-title-col">
+              <span id="sac-badge" class="sac-badge">🌿 PokoTrip</span>
+              <h3 id="sac-place-name">Chọn một điểm dừng trên bản đồ</h3>
+              <div id="sac-meta" class="sac-meta">Xem đường đi thực tế, món nên ăn và chặng tiếp theo ngay tại đây</div>
+            </div>
+            <div class="sac-nav-btns">
+              <button id="btn-prev-stop" class="sac-step-btn" type="button" title="Điểm trước">◀</button>
+              <button id="btn-next-stop" class="sac-step-btn primary" type="button" title="Điểm kế tiếp">Tiếp ▶</button>
+            </div>
+          </div>
+          <div id="sac-body" class="sac-body"></div>
+          <div id="sac-footer" class="sac-footer"></div>
         </div>
       </section>
     </div>
@@ -273,13 +292,57 @@ function mountShell(): void {
     </div>
   `;
 
-  islandScene = new CozyIslandScene(
-    document.getElementById("canvas-host")!,
-    document.getElementById("pin-layer")!,
-    (slotId) => selectSlot(slotId, true)
+  realMap = new CozyRealMap(
+    document.getElementById("map-host")!,
+    (slotId) => selectSlot(slotId, true),
+    (slotId, backupPlaceId) => void performSwapBackup(slotId, backupPlaceId)
   );
 
   bindGlobalControls();
+}
+
+function ensure3DIsland(): CozyIslandScene {
+  if (!islandScene) {
+    islandScene = new CozyIslandScene(
+      document.getElementById("canvas-host")!,
+      document.getElementById("pin-layer")!,
+      (slotId) => selectSlot(slotId, true)
+    );
+  }
+  return islandScene;
+}
+
+function switchStageMode(mode: "map" | "island3d"): void {
+  state.stageMode = mode;
+  const mapHost = document.getElementById("map-host")!;
+  const wrap3d = document.getElementById("island3d-wrap")!;
+  const todBtn = document.getElementById("btn-tod")!;
+  const btnMap = document.getElementById("btn-mode-map")!;
+  const btn3d = document.getElementById("btn-mode-3d")!;
+
+  btnMap.classList.toggle("active", mode === "map");
+  btn3d.classList.toggle("active", mode === "island3d");
+
+  if (mode === "map") {
+    mapHost.style.display = "block";
+    wrap3d.style.display = "none";
+    todBtn.style.display = "none";
+    realMap.invalidateSize();
+    const day = getCurrentDay();
+    if (day) {
+      realMap.loadDay(day, state.selectedSlotId ?? undefined);
+    }
+  } else {
+    mapHost.style.display = "none";
+    wrap3d.style.display = "block";
+    todBtn.style.display = "inline-flex";
+    const scene = ensure3DIsland();
+    const day = getCurrentDay();
+    if (day && state.currentTrip) {
+      scene.loadDay(day, state.currentTrip.island_theme, state.selectedSlotId ?? undefined);
+    }
+  }
+  audio.playPop(mode === "map" ? 640 : 560);
 }
 
 function bindGlobalControls(): void {
@@ -294,24 +357,31 @@ function bindGlobalControls(): void {
   };
   let todIdx = 0;
 
+  document.getElementById("btn-mode-map")!.addEventListener("click", () => switchStageMode("map"));
+  document.getElementById("btn-mode-3d")!.addEventListener("click", () => switchStageMode("island3d"));
+
   document.getElementById("btn-tod")!.addEventListener("click", () => {
     todIdx = (todIdx + 1) % todOrder.length;
     const tod = todOrder[todIdx];
-    islandScene.setTimeOfDay(tod);
+    islandScene?.setTimeOfDay(tod);
     document.getElementById("btn-tod")!.textContent = todLabels[tod];
     audio.playPop(620);
   });
 
   document.getElementById("btn-reset-cam")!.addEventListener("click", () => {
-    islandScene.resetCamera();
+    if (state.stageMode === "map") realMap.fitFullRoute(true);
+    else islandScene?.resetCamera();
     audio.playPop(500);
   });
 
   document.getElementById("btn-audio")!.addEventListener("click", (e) => {
     audio.enabled = !audio.enabled;
-    (e.currentTarget as HTMLButtonElement).textContent = audio.enabled ? "🔊 Âm thanh" : "🔇 Đã tắt tiếng";
+    (e.currentTarget as HTMLButtonElement).textContent = audio.enabled ? "🔊" : "🔇";
     if (audio.enabled) audio.playPop(660);
   });
+
+  document.getElementById("btn-prev-stop")!.addEventListener("click", () => stepSlot(-1));
+  document.getElementById("btn-next-stop")!.addEventListener("click", () => stepSlot(1));
 
   // Planner Modal
   const plannerModal = document.getElementById("planner-modal")!;
@@ -727,31 +797,35 @@ function renderTimeline(): void {
   container.querySelectorAll<HTMLButtonElement>(".btn-swap-now").forEach((btn) => {
     btn.addEventListener("click", async (e) => {
       e.stopPropagation();
-      if (!state.currentTrip) return;
-      const dayObj = getCurrentDay();
-      if (!dayObj) return;
       const sid = btn.dataset.slotId!;
       const bid = btn.dataset.backupId!;
       btn.textContent = "Đang đổi...";
       btn.disabled = true;
-
-      try {
-        const updated = await api.swapBackup(state.currentTrip, dayObj.day, sid, bid);
-        state.currentTrip = updated;
-        audio.playSwapChime();
-        renderAllCurrentDay(sid);
-        const swappedSlot = getCurrentDay()?.slots.find((s) => s.slot_id === sid);
-        if (swappedSlot) {
-          setVillagerDialogue(
-            "🧭 Tama · Dẫn đường",
-            `Đã đổi sang ${swappedSlot.primary.name} và tự động tính lại đường đi tuyến tính (${getCurrentDay()?.linearity_score ?? 92}% độ thẳng)!`
-          );
-        }
-      } catch (err) {
-        alert((err as Error).message);
-      }
+      await performSwapBackup(sid, bid);
     });
   });
+}
+
+async function performSwapBackup(sid: string, bid: string): Promise<void> {
+  if (!state.currentTrip) return;
+  const dayObj = getCurrentDay();
+  if (!dayObj) return;
+  try {
+    const updated = await api.swapBackup(state.currentTrip, dayObj.day, sid, bid);
+    state.currentTrip = updated;
+    audio.playSwapChime();
+    renderAllCurrentDay(sid);
+  } catch (err) {
+    alert((err as Error).message);
+  }
+}
+
+function stepSlot(delta: number): void {
+  const day = getCurrentDay();
+  if (!day || day.slots.length === 0) return;
+  const curIdx = Math.max(0, day.slots.findIndex((s) => s.slot_id === state.selectedSlotId));
+  const nextIdx = (curIdx + delta + day.slots.length) % day.slots.length;
+  selectSlot(day.slots[nextIdx].slot_id, true);
 }
 
 function selectSlot(slotId: string, scrollCardIntoView: boolean): void {
@@ -761,7 +835,11 @@ function selectSlot(slotId: string, scrollCardIntoView: boolean): void {
   if (!slot) return;
 
   state.selectedSlotId = slotId;
-  islandScene.focusSlot(slotId, false);
+  if (state.stageMode === "map") {
+    realMap.focusSlot(slotId, false);
+  } else {
+    islandScene?.focusSlot(slotId, false);
+  }
   updateTodPill(slot.time_of_day);
   audio.playPop(560 + slot.order * 24);
 
@@ -770,18 +848,80 @@ function selectSlot(slotId: string, scrollCardIntoView: boolean): void {
     el.classList.toggle("active", el.dataset.slotId === slotId);
   });
 
-  if (scrollCardIntoView) {
+  if (scrollCardIntoView && state.activeTab === "day") {
     const card = document.querySelector<HTMLElement>(`.slot-card[data-slot-id="${slotId}"]`);
     card?.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 
-  const legMsg = slot.route_to_next
-    ? ` Tiếp theo: ${slot.route_to_next.tip}`
-    : " Đây là điểm chốt ngày cực chill rồi đó!";
-  setVillagerDialogue(
-    `${CATEGORY_META[slot.category].emoji} Điểm ${slot.order}: ${slot.primary.name}`,
-    `${slot.why_picked}${legMsg}`
-  );
+  renderStopActionCard(day, slot);
+}
+
+function renderStopActionCard(day: DayPlan, slot: AgendaSlot): void {
+  const meta = CATEGORY_META[slot.category];
+  const p = slot.primary;
+  const idx = day.slots.findIndex((s) => s.slot_id === slot.slot_id);
+  const nextSlot = idx >= 0 && idx < day.slots.length - 1 ? day.slots[idx + 1] : null;
+
+  const badgeEl = document.getElementById("sac-badge")!;
+  badgeEl.textContent = `${meta.emoji} Chặng #${slot.order}/${day.slots.length} · ${slot.start_time}–${slot.end_time}`;
+  badgeEl.style.background = meta.bg;
+  badgeEl.style.color = meta.color;
+
+  document.getElementById("sac-place-name")!.textContent = p.name;
+  const ratingTxt = p.rating ? `⭐ ${p.rating.toFixed(1)}` : "📍 OSM";
+  const departTxt = slot.leave_prev_at ? `⏰ Xuất phát ${slot.leave_prev_at}` : "";
+  document.getElementById("sac-meta")!.textContent = [departTxt, ratingTxt, p.estimated_cost_vnd, p.address].filter(Boolean).join(" · ");
+
+  // Concrete "What to do / eat right here" bullets!
+  const todos: string[] = [];
+  if (p.signature_items.length > 0) {
+    todos.push(`<strong>Nên thử ngay:</strong> ${escapeHtml(p.signature_items.slice(0, 3).join(" · "))}`);
+  }
+  if (slot.recommended_combo) {
+    todos.push(
+      `<strong>${escapeHtml(slot.recommended_combo.title)} (${escapeHtml(slot.recommended_combo.per_person_vnd)}):</strong> ${escapeHtml(slot.recommended_combo.items.slice(0, 2).join(", "))}`
+    );
+  } else {
+    todos.push(`<strong>Hoạt động:</strong> ${escapeHtml(slot.why_picked)}`);
+  }
+  if (slot.insider_tip) {
+    todos.push(`<strong>💡 Mẹo:</strong> ${escapeHtml(slot.insider_tip)}`);
+  }
+
+  const nextHtml = nextSlot && slot.route_to_next
+    ? `<div class="sac-next-row">
+        <span>➡️ <strong>Tiếp theo (#${nextSlot.order} ${escapeHtml(nextSlot.primary.name)}):</strong>
+          ${slot.route_to_next.mode === "walk" ? "🚶 Đi bộ" : slot.route_to_next.mode === "transit" ? "🚆 Tàu/Bus" : slot.route_to_next.mode === "car" ? "🚗 Ô tô" : slot.route_to_next.mode === "scooter" ? "🛵 Xe máy" : "🚕 Taxi"}
+          <strong>${slot.route_to_next.duration_min} phút</strong> (${slot.route_to_next.distance_km} km) · tới lúc ${escapeHtml(nextSlot.start_time)}
+        </span>
+      </div>`
+    : `<div class="sac-next-row"><span>✨ <strong>Điểm cuối trong ngày!</strong> Nghỉ ngơi nạp pin sau ${escapeHtml(slot.end_time)}.</span></div>`;
+
+  document.getElementById("sac-body")!.innerHTML = `
+    <ul class="sac-todo-list">${todos.map((t) => `<li>${t}</li>`).join("")}</ul>
+    ${nextHtml}
+  `;
+
+  const dirBtn =
+    slot.route_to_next
+      ? `<a class="sac-btn-link primary" href="${escapeHtml(slot.route_to_next.directions_url)}" target="_blank" rel="noopener noreferrer">🧭 Chỉ đường sang #${slot.order + 1} ↗</a>`
+      : `<a class="sac-btn-link primary" href="${escapeHtml(p.maps_url)}" target="_blank" rel="noopener noreferrer">🗺️ Mở Google Maps ↗</a>`;
+
+  const backupHint =
+    slot.backups.length > 0
+      ? `<span class="sac-backup-hint">🔄 Có ${slot.backups.length} quán dự phòng (pin tím trên bản đồ)</span>`
+      : "";
+
+  document.getElementById("sac-footer")!.innerHTML = `
+    <div class="sac-footer-left">
+      ${dirBtn}
+      <a class="sac-btn-link" href="${escapeHtml(p.maps_url)}" target="_blank" rel="noopener noreferrer">📍 Xem quán ↗</a>
+    </div>
+    ${backupHint}
+  `;
+
+  const nextBtn = document.getElementById("btn-next-stop") as HTMLButtonElement;
+  nextBtn.textContent = nextSlot ? `Sang #${nextSlot.order} ▶` : "Về #1 ↻";
 }
 
 function updateTodPill(tod: TimeOfDay): void {
@@ -796,11 +936,6 @@ function updateTodPill(tod: TimeOfDay): void {
   document.getElementById("btn-tod")!.textContent = labels[tod];
 }
 
-function setVillagerDialogue(speaker: string, text: string): void {
-  document.getElementById("villager-speaker")!.textContent = speaker;
-  document.getElementById("villager-text")!.textContent = text;
-}
-
 function renderAllCurrentDay(keepSlotId?: string): void {
   const trip = state.currentTrip;
   const day = getCurrentDay();
@@ -812,15 +947,17 @@ function renderAllCurrentDay(keepSlotId?: string): void {
   renderTripSwitcher();
   renderDayControls();
   renderTimeline();
-  islandScene.loadDay(day, trip.island_theme, targetSlot ?? undefined);
+
+  if (state.stageMode === "map") {
+    realMap.loadDay(day, targetSlot ?? undefined);
+  } else {
+    ensure3DIsland().loadDay(day, trip.island_theme, targetSlot ?? undefined);
+  }
 
   const active = day.slots.find((s) => s.slot_id === targetSlot);
   if (active) {
     updateTodPill(active.time_of_day);
-    setVillagerDialogue(
-      `🌿 Poko · ${trip.destination} Ngày ${day.day}`,
-      `${day.route_flow_summary}! Đang dừng ở điểm #${active.order} ${active.primary.name}. Bấm "Đi thử tuyến" để xem bé Poko chạy dọc tuyến nha!`
-    );
+    renderStopActionCard(day, active);
   }
 }
 
