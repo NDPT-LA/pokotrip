@@ -84,14 +84,36 @@ async def scout_social_trends(
     vibes: list[str],
     settings: Settings,
     max_signals: int = 16,
+    cafe_style: str = "both",
+    cuisine_prefs: list[str] | None = None,
 ) -> list[SocialSignal]:
-    """Search public web/TikTok/Threads/Google Maps trend discussions for a destination."""
+    """Search public web/TikTok/Threads/Google Maps trend discussions tailored to user preferences."""
+    cafe_kw = (
+        "cafe view đẹp sống ảo"
+        if cafe_style == "view"
+        else "specialty coffee quán cà phê ngon"
+        if cafe_style == "quality"
+        else "quán cafe hot đẹp ngon"
+    )
+    cuisine_map = {
+        "noodle_soup": "phở bún mì món nước ngon",
+        "japanese": "quán nhật ramen sushi izakaya ngon",
+        "western": "quán âu bistro steak pasta brunch ngon",
+        "bbq_seafood": "quán nướng lẩu hải sản ngon",
+        "street_food": "ăn vặt chợ đêm ngon",
+        "local": "đặc sản địa phương ngon",
+    }
+    extra_cuisines = [cuisine_map[c] for c in (cuisine_prefs or []) if c in cuisine_map]
+    food_kw = extra_cuisines[0] if extra_cuisines else "ăn gì quán ngon địa phương"
+
     queries = [
-        f"tiktok quán cafe hot {destination} review",
-        f"tiktok ăn gì ở {destination} quán ngon địa phương",
+        f"tiktok {cafe_kw} {destination} review",
+        f"tiktok {food_kw} ở {destination} review",
         f"top quán đánh giá cao google maps {destination}",
     ]
-    if "nightlife" in vibes or "hidden_gem" in vibes:
+    if len(extra_cuisines) > 1:
+        queries.append(f"review {extra_cuisines[1]} {destination}")
+    elif "nightlife" in vibes or "hidden_gem" in vibes:
         queries.append(f"threads hidden gem chill tối {destination}")
 
     headers = {

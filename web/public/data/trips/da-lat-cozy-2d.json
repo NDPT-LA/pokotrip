@@ -3,7 +3,7 @@
   "title": "Đà Lạt 2 Ngày: Săn Quán Hot & Tuyến Thẳng Không Vòng Ngược",
   "subtitle": "Từ Túi Mơ To xuôi Ga cổ, Hồ Xuân Hương tới Đồi Thông & Lẩu Gà Lá É — có sẵn option trú mưa!",
   "destination": "Đà Lạt",
-  "created_at": "2026-12-29T02:26:32.478765+00:00",
+  "created_at": "2026-12-29T06:15:58.928318+00:00",
   "center": {
     "destination": "Đà Lạt",
     "display_name": "Đà Lạt, Lâm Đồng, Việt Nam",
@@ -13,6 +13,15 @@
     "bbox": []
   },
   "island_theme": "highland_pine",
+  "group_size": 2,
+  "cafe_style": "both",
+  "cuisine_prefs": [
+    "local",
+    "street_food",
+    "bbq_seafood"
+  ],
+  "stay_style": "homestay",
+  "custom_notes": "",
   "vibes": [
     "hot_tiktok",
     "cozy_cafe",
@@ -21,6 +30,59 @@
   ],
   "budget": "moderate",
   "transport": "scooter",
+  "practical_guide": {
+    "best_area_summary": "Ưu tiên ở **Phường 1, Phường 2 hoặc đầu Phường 10 (quanh Hồ Xuân Hương / Yersin)** — nằm đúng trục giữa tuyến Bắc → Nam nên sáng đi Túi Mơ To, chiều xuống Đồi Thông đều cực gần, không phải chạy ngược dốc.",
+    "stay_options": [
+      {
+        "name": "LengKeng / Cú Trên Cây Homestay",
+        "area": "Phường 3 – view đồi thông chill",
+        "style": "homestay",
+        "price_per_night_vnd": "550k – 850k/đêm",
+        "why_fit": "Nhà gỗ ấm áp chuẩn vibe Pokopia, săn mây sáng ngay ban công. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=LengKeng+%2F+C%C3%BA+Tr%C3%AAn+C%C3%A2y+Homestay+%C4%90%C3%A0+L%E1%BA%A1t",
+        "rating": 4.7
+      },
+      {
+        "name": "Ana Mandara / Dalat Wonder Resort",
+        "area": "Khu biệt thự cổ / Hồ Tuyền Lâm",
+        "style": "resort",
+        "price_per_night_vnd": "1.8tr – 2.9tr/đêm",
+        "why_fit": "Yên tĩnh giữa rừng thông, rất hợp cặp đôi hoặc nhóm muốn nghỉ dưỡng xịn. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Ana+Mandara+%2F+Dalat+Wonder+Resort+%C4%90%C3%A0+L%E1%BA%A1t",
+        "rating": 4.7
+      },
+      {
+        "name": "Colline / MerPerle Dalat Hotel",
+        "area": "Phường 1 – sát Chợ Đêm & Hồ",
+        "style": "hotel",
+        "price_per_night_vnd": "1.1tr – 1.7tr/đêm",
+        "why_fit": "Ngay trung tâm đi bộ ra chợ đêm, có bãi đậu xe rộng và ăn sáng buffet. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Colline+%2F+MerPerle+Dalat+Hotel+%C4%90%C3%A0+L%E1%BA%A1t",
+        "rating": 4.6
+      }
+    ],
+    "rental_guide": {
+      "recommended_vehicle": "Thuê 1 xe máy tay ga (1 xe đi 2)",
+      "price_per_day_vnd": "130k – 160k/ngày (1 xe)",
+      "fuel_or_transit_note": "Cộng thêm xăng & gửi xe khoảng ~45k/ngày → chia ra cực rẻ!",
+      "per_person_per_day_vnd": "88k – 110k/người/ngày",
+      "tips": [
+        "Đà Lạt nhiều dốc cao: chọn xe tay ga 125cc (AirBlade/NVX) hoặc xe số khoẻ nếu đi 2 người.",
+        "Nhận xe ngay tại homestay hoặc bến xe (thường miễn phí giao nhận trong P.1–P.3).",
+        "Mang theo áo khoác gió + áo mưa bộ mỏng vì chiều Đà Lạt hay có mưa bất chợt."
+      ]
+    },
+    "cost_breakdown": {
+      "group_size": 2,
+      "nights": 1,
+      "stay_per_person_vnd": "300k – 450k (1 đêm)",
+      "transport_per_person_vnd": "176k – 220k",
+      "food_cafe_per_person_vnd": "960k – 1.5tr",
+      "tickets_misc_per_person_vnd": "120k – 320k",
+      "total_per_person_vnd": "1.6tr – 2.5tr",
+      "total_group_vnd": "3.1tr – 5tr"
+    }
+  },
   "days": [
     {
       "day": 1,
@@ -85,6 +147,17 @@
           },
           "why_picked": "Đi sớm lúc nắng mới lên vừa vắng người chụp ảnh vườn cúc họa mi, vừa bắt đầu ở điểm cao nhất phía Đông Bắc để cả ngày xuôi một mạch về trung tâm.",
           "insider_tip": "Tới trước 8h15 để chọn bàn gỗ ngoài trời nhìn thẳng ra thung lũng.",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly Cà phê kem muối",
+              "1 ly Trà hoa cúc mật ong",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "132k – 180k",
+            "per_person_vnd": "~75k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
           "backups": [
             {
               "place": {
@@ -262,6 +335,17 @@
           },
           "why_picked": "Xuôi từ Sào Nam về đường Yersin đúng một trục thẳng, ghé làm ngay mẹt bánh căn trứng lòng đào chấm xíu mại nóng hổi.",
           "insider_tip": "Gọi thêm ly sữa đậu nành nóng uống cùng bánh căn cực hợp tiết trời se lạnh.",
+          "recommended_combo": {
+            "title": "Gợi ý gọi bữa sáng (2 người)",
+            "items": [
+              "2 phần Bánh căn trứng lòng đào",
+              "2 ly Xíu mại chấm mắm nêm",
+              "1 phần quẩy / topping gọi thêm chia chung"
+            ],
+            "estimated_total_vnd": "102k – 138k",
+            "per_person_vnd": "~60k/người",
+            "note": "Bữa sáng gọn ấm bụng, vừa đủ sức đi cafe và tham quan buổi sáng."
+          },
           "backups": [
             {
               "place": {
@@ -433,6 +517,7 @@
           },
           "why_picked": "Cách Bánh Căn Lệ chỉ vài trăm mét! Chụp ảnh toa tàu gỗ cổ rồi sang luôn Still Cafe kế bên không tốn xăng.",
           "insider_tip": "Ánh nắng tầm 10h30 chiếu xiên vào mái ngói nhà ga lên hình cực trong.",
+          "recommended_combo": null,
           "backups": [
             {
               "place": {
@@ -606,6 +691,17 @@
           },
           "why_picked": "Nằm gọn trong khu trung tâm, nem nướng giòn thơm cuốn bánh tráng rau tươi chấm tương đậu nóng ai đi Đà Lạt cũng mê.",
           "insider_tip": "Gọi phần vừa đủ ăn để chiều còn bụng uống trà và ăn bánh.",
+          "recommended_combo": {
+            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "items": [
+              "1 Nem nướng cuốn bánh tráng (size vừa)",
+              "1 phần Nước chấm tương đậu nóng",
+              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+            ],
+            "estimated_total_vnd": "343k – 475k",
+            "per_person_vnd": "~195k/người",
+            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+          },
           "backups": [
             {
               "place": {
@@ -779,6 +875,17 @@
           },
           "why_picked": "Bắt đầu xuôi xuống trục Hoàng Hoa Thám – phía Nam thành phố, ngồi thưởng trà ngắm nắng chiều đổ xuống thung lũng siêu chill.",
           "insider_tip": "Ngồi khu hiên gỗ tầng dưới đón nắng vàng xiên rất đẹp.",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly Trà đào cam sả",
+              "1 ly Bánh sừng bò nóng",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "132k – 180k",
+            "per_person_vnd": "~75k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
           "backups": [
             {
               "place": {
@@ -956,6 +1063,7 @@
           },
           "why_picked": "Tiếp tục xuôi xuống cụm Đống Đa – Đồi Robin cực thuận đường, đón trọn khoảnh khắc mặt trời lặn sau rặng thông xanh.",
           "insider_tip": "Nhớ mang áo khoác vì sau 17h30 gió trên đồi xuống nhiệt khá nhanh.",
+          "recommended_combo": null,
           "backups": [
             {
               "place": {
@@ -1083,6 +1191,17 @@
           },
           "why_picked": "Ngay chân đường 3/4 trên lối từ Đồi Robin chạy xuống! Nồi lẩu gà lá é thơm lừng cay nhẹ đúng đỉnh cao tối Đà Lạt.",
           "insider_tip": "Gọi thêm dĩa măng tươi và lá é, ăn 2 người gọi nồi nhỏ là no căng.",
+          "recommended_combo": {
+            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "items": [
+              "1 Lẩu gà lá é măng tươi (size vừa)",
+              "1 phần Gà nướng lu",
+              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+            ],
+            "estimated_total_vnd": "343k – 475k",
+            "per_person_vnd": "~195k/người",
+            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+          },
           "backups": [
             {
               "place": {
@@ -1208,6 +1327,17 @@
           },
           "why_picked": "Chạy thẳng một đường về lại trung tâm uống ly sữa đậu nành nóng, ăn bánh tráng nướng và khép lại ngày đầu siêu trọn vẹn.",
           "insider_tip": "Gửi xe sớm ở bãi gần đường Nguyễn Thị Minh Khai để đi bộ cho khỏe.",
+          "recommended_combo": {
+            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "items": [
+              "1 Bánh tráng nướng (size vừa)",
+              "1 phần Sữa đậu nành nóng + bánh su",
+              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+            ],
+            "estimated_total_vnd": "343k – 475k",
+            "per_person_vnd": "~195k/người",
+            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+          },
           "backups": [
             {
               "place": {
@@ -1266,11 +1396,11 @@
     },
     {
       "day": 2,
-      "title": "Ngày 2: Sáng chậm rãi specialty coffee, tổ hợp Ghibli & BBQ rừng thông",
-      "theme_summary": "Nhịp đi thong thả hơn theo cụm Tây → Trung tâm → Đông Nam: bánh mì xíu mại, cà phê rang xay La Viet, dạo hồ và đồ nướng dưới đèn vàng.",
-      "total_distance_km": 8.83,
-      "linearity_score": 64,
-      "route_flow_summary": "Tuyến chéo Bắc → Nam, Tây → Đông · 64% tuyến tính · Gọn theo cụm khu vực",
+      "title": "Ngày 2: Tuyến Tây → Trung tâm → Đông Nam (Xíu mại, Hồ Xuân Hương, Ghibli & BBQ)",
+      "theme_summary": "Xuôi một mạch từ Hoàng Diệu (Tây) qua Phan Đình Phùng, bờ Hồ Xuân Hương, tổ hợp gỗ Still Cafe rồi xuống thẳng rừng thông ăn BBQ — không một bước quay đầu.",
+      "total_distance_km": 7.8,
+      "linearity_score": 77,
+      "route_flow_summary": "Tuyến chéo Bắc → Nam, Tây → Đông · 77% tuyến tính · Gọn theo cụm khu vực",
       "estimated_budget": "520k – 790k / người",
       "slots": [
         {
@@ -1323,8 +1453,19 @@
             "website": "",
             "indoor": true
           },
-          "why_picked": "Mở đầu ngày 2 bằng chén xíu mại nóng hổi top 4.6★ Google Maps, chấm bánh mì giòn rụm.",
+          "why_picked": "Mở đầu ngày 2 ở điểm cực Tây bằng chén xíu mại nóng hổi top 4.6★ Google Maps, chấm bánh mì giòn rụm.",
           "insider_tip": "Nên đi trước 9h vì quán rất đông khách địa phương.",
+          "recommended_combo": {
+            "title": "Gợi ý gọi bữa sáng (2 người)",
+            "items": [
+              "2 phần Chén xíu mại da heo",
+              "2 ly Sữa đậu nành nóng",
+              "1 phần quẩy / topping gọi thêm chia chung"
+            ],
+            "estimated_total_vnd": "102k – 138k",
+            "per_person_vnd": "~60k/người",
+            "note": "Bữa sáng gọn ấm bụng, vừa đủ sức đi cafe và tham quan buổi sáng."
+          },
           "backups": [
             {
               "place": {
@@ -1402,8 +1543,8 @@
           "slot_id": "dl_d2_s2",
           "day": 2,
           "order": 2,
-          "start_time": "09:30",
-          "end_time": "11:00",
+          "start_time": "09:15",
+          "end_time": "10:45",
           "label": "Specialty Coffee chill",
           "category": "coffee",
           "time_of_day": "morning",
@@ -1450,8 +1591,19 @@
             "website": "",
             "indoor": true
           },
-          "why_picked": "Xưởng rang cà phê không gian rộng thoáng, cực kỳ lý tưởng để nhâm nhi Cold Brew Cầu Đất.",
+          "why_picked": "Tiến về phía Đông Bắc ghé xưởng rang La Viet không gian rộng thoáng, thưởng thức Cold Brew Cầu Đất.",
           "insider_tip": "Có bán hạt cà phê rang sẵn làm quà mang về rất xinh.",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly Cold Brew Cầu Đất",
+              "1 ly Pour Over Arabica",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "132k – 180k",
+            "per_person_vnd": "~75k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
           "backups": [
             {
               "place": {
@@ -1531,8 +1683,8 @@
           "slot_id": "dl_d2_s3",
           "day": 2,
           "order": 3,
-          "start_time": "11:45",
-          "end_time": "13:00",
+          "start_time": "11:30",
+          "end_time": "12:45",
           "label": "Ăn trưa bánh ướt lòng gà",
           "category": "lunch",
           "time_of_day": "midday",
@@ -1577,8 +1729,19 @@
             "website": "",
             "indoor": true
           },
-          "why_picked": "Xuôi từ Nguyễn Công Trứ xuống Phan Đình Phùng thẳng tắp, ăn tô bánh ướt lòng gà trứng non vừa ngon vừa nhẹ bụng.",
+          "why_picked": "Xuôi thẳng từ Nguyễn Công Trứ xuống Phan Đình Phùng, ăn tô bánh ướt lòng gà trứng non vừa ngon vừa nhẹ bụng.",
           "insider_tip": "Thêm ít nước mắm ớt gừng cho tròn vị.",
+          "recommended_combo": {
+            "title": "Combo ăn ngon cho 2 người",
+            "items": [
+              "1 phần Bánh ướt lòng gà trứng non",
+              "1 phần Gỏi gà xé phay",
+              "Cơm/bánh tráng cuốn + 2 nước mát địa phương"
+            ],
+            "estimated_total_vnd": "187k – 264k",
+            "per_person_vnd": "~110k/người",
+            "note": "Khẩu phần vừa vặn cho nhóm 2 người, đảm bảo no ngon mà vẫn còn bụng đi chặng tiếp theo."
+          },
           "backups": [
             {
               "place": {
@@ -1622,29 +1785,29 @@
                 "website": "",
                 "indoor": true
               },
-              "reason": "Đổi sang Nem Nướng Bà Hùng ngay cùng đường",
+              "reason": "Đổi sang Nem Nướng Bà Hùng ngay cùng trục đường",
               "distance_from_primary_km": 0.31,
               "extra_minutes": 2
             }
           ],
           "route_to_next": {
             "from_place_id": "dl_l2",
-            "to_place_id": "dl_c3",
+            "to_place_id": "dl_a2",
             "from_name": "Bánh Ướt Lòng Gà Long",
-            "to_name": "Still Cafe Nguyễn Trãi",
-            "distance_km": 2.19,
-            "duration_min": 6,
+            "to_name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
+            "distance_km": 0.9,
+            "duration_min": 2,
             "mode": "scooter",
-            "tip": "Chạy thẳng tầm 6 phút (2.2 km) dọc trục đường chính.",
-            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.943400%2C108.439100&destination=11.943800%2C108.455200&travelmode=two-wheeler",
+            "tip": "Chạy thẳng tầm 2 phút (0.9 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.943400%2C108.439100&destination=11.940800%2C108.445200&travelmode=two-wheeler",
             "polyline": [
               [
                 11.9434,
                 108.4391
               ],
               [
-                11.9438,
-                108.4552
+                11.9408,
+                108.4452
               ]
             ],
             "source": "haversine"
@@ -1656,11 +1819,139 @@
           "slot_id": "dl_d2_s4",
           "day": 2,
           "order": 4,
-          "start_time": "14:00",
-          "end_time": "16:00",
+          "start_time": "13:30",
+          "end_time": "14:45",
+          "label": "Dạo bờ Hồ Xuân Hương",
+          "category": "activity",
+          "time_of_day": "afternoon",
+          "primary": {
+            "place_id": "dl_a2",
+            "name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
+            "category": "activity",
+            "lat": 11.9408,
+            "lon": 108.4452,
+            "address": "Trần Quốc Toản, P.1, Đà Lạt",
+            "rating": 4.6,
+            "review_count": 14200,
+            "price_level": "$",
+            "estimated_cost_vnd": "0đ",
+            "opening_hours": "",
+            "signature_items": [
+              "Dạo bờ hồ",
+              "Check-in nụ hoa Atiso"
+            ],
+            "vibe_tags": [
+              "Không gian xanh",
+              "Tuyến đường thẳng"
+            ],
+            "source": "curated",
+            "trust_tier": "verified_map_and_social",
+            "social_buzz_score": 0.82,
+            "social_reason": "Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
+            "social_signals": [
+              {
+                "platform": "tiktok",
+                "title": "Review Hồ Xuân Hương & Quảng Trường Lâm Viên — Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
+                "snippet": "Must-try: Dạo bờ hồ, Check-in nụ hoa Atiso",
+                "url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
+                "buzz_tags": [
+                  "Không gian xanh",
+                  "Tuyến đường thẳng"
+                ],
+                "viral_score": 0.82
+              }
+            ],
+            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
+            "website": "",
+            "indoor": false
+          },
+          "why_picked": "Chạy thẳng tiếp xuống phía Đông Nam dạo nhẹ bờ hồ & Quảng Trường Lâm Viên đón gió mát.",
+          "insider_tip": "Mua thêm ly bắp nướng hoặc khoai mật nóng dọc bờ hồ cực vui.",
+          "recommended_combo": null,
+          "backups": [
+            {
+              "place": {
+                "place_id": "dl_c3",
+                "name": "Still Cafe Nguyễn Trãi",
+                "category": "afternoon_cafe",
+                "lat": 11.9438,
+                "lon": 108.4552,
+                "address": "59 Nguyễn Trãi, P.9, Đà Lạt",
+                "rating": 4.5,
+                "review_count": 2890,
+                "price_level": "$$",
+                "estimated_cost_vnd": "55k–85k",
+                "opening_hours": "",
+                "signature_items": [
+                  "Matcha Latte",
+                  "Bánh mì Totoro"
+                ],
+                "vibe_tags": [
+                  "Vibe Ghibli/Pokopia",
+                  "Hot TikTok",
+                  "Cute"
+                ],
+                "source": "curated",
+                "trust_tier": "verified_map_and_social",
+                "social_buzz_score": 0.92,
+                "social_reason": "Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                "social_signals": [
+                  {
+                    "platform": "tiktok",
+                    "title": "Review Still Cafe Nguyễn Trãi — Tổ hợp tiệm bánh, tiệm cà phê gỗ chuẩn vibe Ghibli & Animal Crossing siêu dễ thương",
+                    "snippet": "Must-try: Matcha Latte, Bánh mì Totoro",
+                    "url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                    "buzz_tags": [
+                      "Vibe Ghibli/Pokopia",
+                      "Hot TikTok",
+                      "Cute"
+                    ],
+                    "viral_score": 0.92
+                  }
+                ],
+                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
+                "website": "",
+                "indoor": true
+              },
+              "reason": "Trời nắng/mưa thì vào thẳng Still Cafe trú mát",
+              "distance_from_primary_km": 1.14,
+              "extra_minutes": 4
+            }
+          ],
+          "route_to_next": {
+            "from_place_id": "dl_a2",
+            "to_place_id": "dl_c3",
+            "from_name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
+            "to_name": "Still Cafe Nguyễn Trãi",
+            "distance_km": 1.42,
+            "duration_min": 4,
+            "mode": "scooter",
+            "tip": "Chạy thẳng tầm 4 phút (1.4 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.940800%2C108.445200&destination=11.943800%2C108.455200&travelmode=two-wheeler",
+            "polyline": [
+              [
+                11.9408,
+                108.4452
+              ],
+              [
+                11.9438,
+                108.4552
+              ]
+            ],
+            "source": "haversine"
+          },
+          "island_x": -0.2233,
+          "island_z": 0.0186
+        },
+        {
+          "slot_id": "dl_d2_s5",
+          "day": 2,
+          "order": 5,
+          "start_time": "15:00",
+          "end_time": "17:15",
           "label": "Tổ hợp Ghibli & Trà chiều",
           "category": "afternoon_cafe",
-          "time_of_day": "afternoon",
+          "time_of_day": "sunset",
           "primary": {
             "place_id": "dl_c3",
             "name": "Still Cafe Nguyễn Trãi",
@@ -1704,8 +1995,19 @@
             "website": "",
             "indoor": true
           },
-          "why_picked": "Khu nhà gỗ nhỏ xinh có tiệm bánh, tiệm đồ lưu niệm và mèo lười ngủ nắng chuẩn phong cách Pokopia.",
-          "insider_tip": "Thử bánh mì phô mai nướng mới ra lò buổi chiều.",
+          "why_picked": "Đi tiếp về phía Đông tới khu nhà gỗ nhỏ xinh có tiệm bánh, mèo lười ngủ nắng chuẩn phong cách Pokopia.",
+          "insider_tip": "Thử bánh mì phô mai nướng mới ra lò buổi chiều và ngắm ánh nắng vàng qua hiên gỗ.",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly Matcha Latte",
+              "1 ly Bánh mì Totoro",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "132k – 180k",
+            "per_person_vnd": "~75k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
           "backups": [
             {
               "place": {
@@ -1751,152 +2053,25 @@
                 "website": "",
                 "indoor": true
               },
-              "reason": "Muốn đổi sang view thung lũng rộng mở",
+              "reason": "Muốn đổi sang view thung lũng rộng mở hơn",
               "distance_from_primary_km": 1.5,
               "extra_minutes": 5
             }
           ],
           "route_to_next": {
             "from_place_id": "dl_c3",
-            "to_place_id": "dl_a2",
+            "to_place_id": "dl_d2",
             "from_name": "Still Cafe Nguyễn Trãi",
-            "to_name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
-            "distance_km": 1.42,
-            "duration_min": 4,
+            "to_name": "Tiệm Nướng Khói Thông",
+            "distance_km": 1.68,
+            "duration_min": 5,
             "mode": "scooter",
-            "tip": "Chạy thẳng tầm 4 phút (1.4 km) dọc trục đường chính.",
-            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.943800%2C108.455200&destination=11.940800%2C108.445200&travelmode=two-wheeler",
+            "tip": "Chạy thẳng tầm 5 phút (1.7 km) dọc trục đường chính.",
+            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.943800%2C108.455200&destination=11.932400%2C108.451200&travelmode=two-wheeler",
             "polyline": [
               [
                 11.9438,
                 108.4552
-              ],
-              [
-                11.9408,
-                108.4452
-              ]
-            ],
-            "source": "haversine"
-          },
-          "island_x": 0.073,
-          "island_z": -0.1471
-        },
-        {
-          "slot_id": "dl_d2_s5",
-          "day": 2,
-          "order": 5,
-          "start_time": "16:30",
-          "end_time": "17:45",
-          "label": "Dạo bờ Hồ Xuân Hương",
-          "category": "sunset",
-          "time_of_day": "sunset",
-          "primary": {
-            "place_id": "dl_a2",
-            "name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
-            "category": "activity",
-            "lat": 11.9408,
-            "lon": 108.4452,
-            "address": "Trần Quốc Toản, P.1, Đà Lạt",
-            "rating": 4.6,
-            "review_count": 14200,
-            "price_level": "$",
-            "estimated_cost_vnd": "0đ",
-            "opening_hours": "",
-            "signature_items": [
-              "Dạo bờ hồ",
-              "Check-in nụ hoa Atiso"
-            ],
-            "vibe_tags": [
-              "Không gian xanh",
-              "Tuyến đường thẳng"
-            ],
-            "source": "curated",
-            "trust_tier": "verified_map_and_social",
-            "social_buzz_score": 0.82,
-            "social_reason": "Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
-            "social_signals": [
-              {
-                "platform": "tiktok",
-                "title": "Review Hồ Xuân Hương & Quảng Trường Lâm Viên — Điểm nối tự nhiên từ khu Ga Đà Lạt về trung tâm ăn trưa",
-                "snippet": "Must-try: Dạo bờ hồ, Check-in nụ hoa Atiso",
-                "url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
-                "buzz_tags": [
-                  "Không gian xanh",
-                  "Tuyến đường thẳng"
-                ],
-                "viral_score": 0.82
-              }
-            ],
-            "maps_url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
-            "website": "",
-            "indoor": false
-          },
-          "why_picked": "Đi dạo nhẹ nhàng ngắm nắng tắt dần phản chiếu trên mặt hồ ngay trên đường xuôi về khu ăn tối.",
-          "insider_tip": "Mua thêm bắp nướng hoặc khoai mật nóng dọc bờ hồ cực vui.",
-          "backups": [
-            {
-              "place": {
-                "place_id": "dl_s1",
-                "name": "Đồi Robin / Tiệm Cafe Hoàng Hôn Chiều",
-                "category": "sunset",
-                "lat": 11.9228,
-                "lon": 108.4455,
-                "address": "Đống Đa, P.3, Đà Lạt",
-                "rating": 4.6,
-                "review_count": 3500,
-                "price_level": "$$",
-                "estimated_cost_vnd": "60k–90k",
-                "opening_hours": "",
-                "signature_items": [
-                  "Ngắm hoàng hôn rừng thông",
-                  "Trà gừng ấm"
-                ],
-                "vibe_tags": [
-                  "Săn hoàng hôn",
-                  "View 360°",
-                  "Hot TikTok"
-                ],
-                "source": "curated",
-                "trust_tier": "verified_map_and_social",
-                "social_buzz_score": 0.93,
-                "social_reason": "Điểm bắt trọn hoàng hôn đỏ rực trên đồi thông, nằm cuối trục phía Nam",
-                "social_signals": [
-                  {
-                    "platform": "tiktok",
-                    "title": "Review Đồi Robin / Tiệm Cafe Hoàng Hôn Chiều — Điểm bắt trọn hoàng hôn đỏ rực trên đồi thông, nằm cuối trục phía Nam",
-                    "snippet": "Must-try: Ngắm hoàng hôn rừng thông, Trà gừng ấm",
-                    "url": "https://www.google.com/maps/search/?api=1&query=11.922800,108.445500",
-                    "buzz_tags": [
-                      "Săn hoàng hôn",
-                      "View 360°",
-                      "Hot TikTok"
-                    ],
-                    "viral_score": 0.93
-                  }
-                ],
-                "maps_url": "https://www.google.com/maps/search/?api=1&query=11.922800,108.445500",
-                "website": "",
-                "indoor": false
-              },
-              "reason": "Lên Đồi Robin nếu muốn view toàn cảnh trên cao",
-              "distance_from_primary_km": 2.0,
-              "extra_minutes": 6
-            }
-          ],
-          "route_to_next": {
-            "from_place_id": "dl_a2",
-            "to_place_id": "dl_d2",
-            "from_name": "Hồ Xuân Hương & Quảng Trường Lâm Viên",
-            "to_name": "Tiệm Nướng Khói Thông",
-            "distance_km": 1.42,
-            "duration_min": 4,
-            "mode": "scooter",
-            "tip": "Chạy thẳng tầm 4 phút (1.4 km) dọc trục đường chính.",
-            "directions_url": "https://www.google.com/maps/dir/?api=1&origin=11.940800%2C108.445200&destination=11.932400%2C108.451200&travelmode=two-wheeler",
-            "polyline": [
-              [
-                11.9408,
-                108.4452
               ],
               [
                 11.9324,
@@ -1905,15 +2080,15 @@
             ],
             "source": "haversine"
           },
-          "island_x": -0.2233,
-          "island_z": 0.0186
+          "island_x": 0.073,
+          "island_z": -0.1471
         },
         {
           "slot_id": "dl_d2_s6",
           "day": 2,
           "order": 6,
-          "start_time": "18:30",
-          "end_time": "20:30",
+          "start_time": "18:00",
+          "end_time": "20:15",
           "label": "BBQ nướng rừng thông",
           "category": "dinner",
           "time_of_day": "night",
@@ -1958,8 +2133,19 @@
             "website": "",
             "indoor": true
           },
-          "why_picked": "Khép lại chuyến đi bằng bữa nướng thịt tảng nóng xèo xèo dưới ánh đèn dây vàng cực ấm cúng.",
+          "why_picked": "Từ Nguyễn Trãi chạy thẳng xuống Đặng Thái Thân là tới tiệm nướng thịt tảng nóng xèo xèo dưới ánh đèn dây vàng siêu ấm cúng.",
           "insider_tip": "Đặt bàn trước 30 phút để ngồi hàng ghế hướng ra đồi thông.",
+          "recommended_combo": {
+            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "items": [
+              "1 Ba chỉ nướng sốt tiêu xanh (size vừa)",
+              "1 phần Bò tảng nướng đá",
+              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+            ],
+            "estimated_total_vnd": "343k – 475k",
+            "per_person_vnd": "~195k/người",
+            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+          },
           "backups": [
             {
               "place": {
@@ -2019,7 +2205,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T02:26:32.478598+00:00",
+      "timestamp": "2026-12-29T06:15:58.928093+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -2028,7 +2214,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.478757+00:00",
+      "timestamp": "2026-12-29T06:15:58.928311+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -2037,7 +2223,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.478760+00:00",
+      "timestamp": "2026-12-29T06:15:58.928313+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -2046,7 +2232,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.478761+00:00",
+      "timestamp": "2026-12-29T06:15:58.928314+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -2055,7 +2241,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.478762+00:00",
+      "timestamp": "2026-12-29T06:15:58.928316+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

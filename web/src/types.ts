@@ -11,6 +11,52 @@ export type SlotCategory =
 export type TimeOfDay = "morning" | "midday" | "afternoon" | "sunset" | "night";
 export type TravelMode = "walk" | "scooter" | "taxi";
 export type IslandTheme = "highland_pine" | "sunny_street" | "sakura_town" | "coastal_breeze";
+export type CafeStyle = "view" | "quality" | "both";
+export type StayStyle = "homestay" | "hotel" | "resort" | "budget";
+
+export interface MenuComboSuggestion {
+  title: string;
+  items: string[];
+  estimated_total_vnd: string;
+  per_person_vnd: string;
+  note: string;
+}
+
+export interface StayOption {
+  name: string;
+  area: string;
+  style: StayStyle;
+  price_per_night_vnd: string;
+  why_fit: string;
+  maps_url: string;
+  rating: number | null;
+}
+
+export interface RentalGuide {
+  recommended_vehicle: string;
+  price_per_day_vnd: string;
+  fuel_or_transit_note: string;
+  per_person_per_day_vnd: string;
+  tips: string[];
+}
+
+export interface CostBreakdown {
+  group_size: number;
+  nights: number;
+  stay_per_person_vnd: string;
+  transport_per_person_vnd: string;
+  food_cafe_per_person_vnd: string;
+  tickets_misc_per_person_vnd: string;
+  total_per_person_vnd: string;
+  total_group_vnd: string;
+}
+
+export interface TripPracticalGuide {
+  best_area_summary: string;
+  stay_options: StayOption[];
+  rental_guide: RentalGuide;
+  cost_breakdown: CostBreakdown;
+}
 
 export interface GeoCenter {
   destination: string;
@@ -87,6 +133,7 @@ export interface AgendaSlot {
   primary: PlaceCandidate;
   why_picked: string;
   insider_tip: string;
+  recommended_combo?: MenuComboSuggestion | null;
   backups: BackupOption[];
   route_to_next: RouteLeg | null;
   island_x: number;
@@ -122,9 +169,15 @@ export interface TripAgenda {
   created_at: string;
   center: GeoCenter;
   island_theme: IslandTheme;
+  group_size?: number;
+  cafe_style?: CafeStyle;
+  cuisine_prefs?: string[];
+  stay_style?: StayStyle;
+  custom_notes?: string;
   vibes: string[];
   budget: string;
   transport: TravelMode;
+  practical_guide?: TripPracticalGuide | null;
   days: DayPlan[];
   crew_log: AgentEvent[];
   data_sources: string[];
@@ -146,10 +199,15 @@ export interface TripSummary {
 export interface TripRequestPayload {
   destination: string;
   days: number;
+  group_size: number;
   vibes: string[];
+  cafe_style: CafeStyle;
+  cuisine_prefs: string[];
+  stay_style: StayStyle;
   budget: "budget" | "moderate" | "treat";
   pace: "chill" | "balanced" | "packed";
   transport: TravelMode;
+  custom_notes: string;
 }
 
 export const CATEGORY_META: Record<

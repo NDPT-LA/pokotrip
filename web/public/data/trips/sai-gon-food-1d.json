@@ -3,7 +3,7 @@
   "title": "Sài Gòn 1 Ngày: Ăn Sập, Cafe Chung Cư & Hoàng Hôn Waterbus",
   "subtitle": "Tuyến đường thẳng gọn từ Q.3 xuôi trung tâm Q.1 ra thẳng Bến Bạch Đằng & Phố Nhật.",
   "destination": "Sài Gòn",
-  "created_at": "2026-12-29T02:26:32.479168+00:00",
+  "created_at": "2026-12-29T06:15:58.928715+00:00",
   "center": {
     "destination": "Sài Gòn",
     "display_name": "Thành phố Hồ Chí Minh, Việt Nam",
@@ -13,6 +13,15 @@
     "bbox": []
   },
   "island_theme": "sunny_street",
+  "group_size": 2,
+  "cafe_style": "both",
+  "cuisine_prefs": [
+    "noodle_soup",
+    "local",
+    "japanese"
+  ],
+  "stay_style": "hotel",
+  "custom_notes": "",
   "vibes": [
     "hot_tiktok",
     "local_food",
@@ -21,6 +30,59 @@
   ],
   "budget": "moderate",
   "transport": "walk",
+  "practical_guide": {
+    "best_area_summary": "Nên chọn **Quận 1 (phường Bến Nghé / Đa Kao) hoặc Quận 3 (gần Pasteur – Võ Văn Tần)** — đi bộ tới hầu hết các quán cafe chung cư, Bến Bạch Đằng và Phố Nhật chỉ 5–10 phút.",
+    "stay_options": [
+      {
+        "name": "The Myst Đồng Khởi / Silverland Ben Thanh",
+        "area": "Bến Nghé, Quận 1",
+        "style": "hotel",
+        "price_per_night_vnd": "1.4tr – 2.4tr/đêm",
+        "why_fit": "Vị trí kim cương ngay trục đi bộ, có hồ bơi tầng thượng cực chill. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=The+Myst+%C4%90%E1%BB%93ng+Kh%E1%BB%9Fi+%2F+Silverland+Ben+Thanh+S%C3%A0i+G%C3%B2n",
+        "rating": 4.6
+      },
+      {
+        "name": "Cozy Studio / Maison de Camille Boutique",
+        "area": "Quận 1 / Bình Thạnh sát cầu",
+        "style": "homestay",
+        "price_per_night_vnd": "650k – 1.0tr/đêm",
+        "why_fit": "Phòng thiết kế gỗ pastel xinh xắn, gần các quán cafe hot. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Cozy+Studio+%2F+Maison+de+Camille+Boutique+S%C3%A0i+G%C3%B2n",
+        "rating": 4.6
+      },
+      {
+        "name": "Park Hyatt / Mia Saigon Luxury",
+        "area": "Quận 1 / Thảo Điền ven sông",
+        "style": "resort",
+        "price_per_night_vnd": "3.2tr – 5.5tr/đêm",
+        "why_fit": "Không gian xanh tách biệt giữa lòng thành phố, có tàu riêng ra Bến Bạch Đằng. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Park+Hyatt+%2F+Mia+Saigon+Luxury+S%C3%A0i+G%C3%B2n",
+        "rating": 4.8
+      }
+    ],
+    "rental_guide": {
+      "recommended_vehicle": "Đi bộ kết hợp Grab/Taxi ngắn (2 người)",
+      "price_per_day_vnd": "100k – 240k/ngày (cả nhóm)",
+      "fuel_or_transit_note": "Các chặng cách nhau ngắn, đi bộ kết hợp bắt xe khi mỏi chân rất hợp lý.",
+      "per_person_per_day_vnd": "50k – 120k/người/ngày",
+      "tips": [
+        "Đi cụm Quận 1–Quận 3 nên kết hợp đi bộ + GrabBike/GrabCar để đỡ tốn công tìm bãi gửi xe.",
+        "Nếu thuê xe máy tự chạy, nhớ hỏi trước phí gửi xe ở chung cư cafe cũ (thường 5k–10k/lượt).",
+        "Tránh khung giờ cao điểm 17h30–18h45 ở các nút giao trung tâm bằng cách ngồi cafe ngắm hoàng hôn."
+      ]
+    },
+    "cost_breakdown": {
+      "group_size": 2,
+      "nights": 0,
+      "stay_per_person_vnd": "0đ (đi về trong ngày)",
+      "transport_per_person_vnd": "50k – 120k",
+      "food_cafe_per_person_vnd": "480k – 750k",
+      "tickets_misc_per_person_vnd": "60k – 160k",
+      "total_per_person_vnd": "590k – 1tr",
+      "total_group_vnd": "1.2tr – 2.1tr"
+    }
+  },
   "days": [
     {
       "day": 1,
@@ -83,6 +145,17 @@
           },
           "why_picked": "Khởi động nhẹ nhàng ở Q.3 bằng tô phở nước dùng đậm đà chuẩn danh sách Michelin Bib Gourmand.",
           "insider_tip": "Gọi thêm đĩa giá trụng và chén hành trần cho chuẩn gu Sài Gòn.",
+          "recommended_combo": {
+            "title": "Gợi ý gọi bữa sáng (2 người)",
+            "items": [
+              "2 phần Phở tái nạm gầu",
+              "2 ly Bánh quẩy & trà đá",
+              "1 phần quẩy / topping gọi thêm chia chung"
+            ],
+            "estimated_total_vnd": "102k – 138k",
+            "per_person_vnd": "~60k/người",
+            "note": "Bữa sáng gọn ấm bụng, vừa đủ sức đi cafe và tham quan buổi sáng."
+          },
           "backups": [
             {
               "place": {
@@ -208,6 +281,7 @@
           },
           "why_picked": "Xuôi từ Pasteur xuống trung tâm Q.1 chỉ 5 phút, buổi sáng đường sách mát rượi và cực nhiều góc cute.",
           "insider_tip": "Ghé quầy bưu thiếp vẽ tay làm kỷ niệm siêu dễ thương.",
+          "recommended_combo": null,
           "backups": [
             {
               "place": {
@@ -335,6 +409,17 @@
           },
           "why_picked": "Đi thẳng xuống trục Lê Lợi, thưởng thức cà phê trứng béo mịn và check-in góc cầu thang xoắn viral TikTok.",
           "insider_tip": "Chọn bàn sát ban công tầng trên nhìn xuống đại lộ Lê Lợi rất đẹp.",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly Egg Coffee béo mịn",
+              "1 ly Cold Brew cam quế",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "132k – 180k",
+            "per_person_vnd": "~75k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
           "backups": [
             {
               "place": {
@@ -462,6 +547,17 @@
           },
           "why_picked": "Đi bộ 4 phút từ Okkio qua con hẻm nhỏ xinh cạnh chợ Bến Thành, cơm Việt chuẩn vị siêu đưa cơm.",
           "insider_tip": "Món bánh xèo giòn và cơm chiên trái thơm là best-seller.",
+          "recommended_combo": {
+            "title": "Combo ăn ngon cho 2 người",
+            "items": [
+              "1 phần Bánh xèo giòn rụm",
+              "1 phần Cơm chiên trái thơm",
+              "Cơm/bánh tráng cuốn + 2 nước mát địa phương"
+            ],
+            "estimated_total_vnd": "187k – 264k",
+            "per_person_vnd": "~110k/người",
+            "note": "Khẩu phần vừa vặn cho nhóm 2 người, đảm bảo no ngon mà vẫn còn bụng đi chặng tiếp theo."
+          },
           "backups": [
             {
               "place": {
@@ -589,6 +685,17 @@
           },
           "why_picked": "Tiếp tục đi về phía Đông tới chung cư Tôn Thất Đạm tránh nắng đầu giờ chiều, nạp matcha mát lạnh.",
           "insider_tip": "Nằm sát bờ sông nên 16h30 bước ra Bến Bạch Đằng chỉ mất 4 phút đi bộ.",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly Matcha kem cheese",
+              "1 ly Bánh tiramisu",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "132k – 180k",
+            "per_person_vnd": "~75k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
           "backups": [
             {
               "place": {
@@ -714,6 +821,7 @@
           },
           "why_picked": "Trend 15k cực hot trên TikTok: ngồi tàu buýt sông đón gió mát và ngắm hoàng hôn tím hồng sau Landmark 81.",
           "insider_tip": "Đặt vé Waterbus online từ sáng để chắc suất chuyến 17h00.",
+          "recommended_combo": null,
           "backups": [
             {
               "place": {
@@ -844,6 +952,17 @@
           },
           "why_picked": "Từ Bến Bạch Đằng rẽ thẳng vào Ngô Văn Năm, thưởng thức bữa tối cơm Việt tinh tế trong căn nhà gỗ ấm áp.",
           "insider_tip": "Gỏi bưởi tôm thịt và thịt kho trứng ở đây được chấm 4.6★ Google Maps.",
+          "recommended_combo": {
+            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "items": [
+              "1 Thịt kho trứng cút (size vừa)",
+              "1 phần Canh chua cá lóc",
+              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+            ],
+            "estimated_total_vnd": "343k – 475k",
+            "per_person_vnd": "~195k/người",
+            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+          },
           "backups": [
             {
               "place": {
@@ -974,6 +1093,17 @@
           },
           "why_picked": "Đi bộ 2 phút từ Quán Bụi sang hẻm đèn lồng 15B Lê Thánh Tôn ăn kem matcha hoặc nhâm nhi highball chốt ngày!",
           "insider_tip": "Hẻm đẹp nhất sau 20h30 khi đèn lồng đỏ bật sáng đồng loạt.",
+          "recommended_combo": {
+            "title": "Gợi ý gọi món Nhật (2 người)",
+            "items": [
+              "2 phần chính (Ramen đêm)",
+              "1 đĩa Kem Matcha Nhật ăn chung",
+              "2 trà xanh lạnh hoặc Highball"
+            ],
+            "estimated_total_vnd": "408k – 576k",
+            "per_person_vnd": "~240k/người",
+            "note": "Chọn mỗi người 1 vị nước dùng/sốt khác nhau để thử chéo cho đã."
+          },
           "backups": [
             {
               "place": {
@@ -1031,7 +1161,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T02:26:32.479161+00:00",
+      "timestamp": "2026-12-29T06:15:58.928707+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1040,7 +1170,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.479162+00:00",
+      "timestamp": "2026-12-29T06:15:58.928709+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1049,7 +1179,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.479164+00:00",
+      "timestamp": "2026-12-29T06:15:58.928711+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1058,7 +1188,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.479165+00:00",
+      "timestamp": "2026-12-29T06:15:58.928712+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1067,7 +1197,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.479166+00:00",
+      "timestamp": "2026-12-29T06:15:58.928713+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

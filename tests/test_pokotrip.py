@@ -91,18 +91,37 @@ async def test_orchestrator_offline_creates_verified_linear_trip(tmp_path: Path)
     async def collect(ev):
         events.append(ev)
 
-    req = TripRequest(destination="Đà Lạt", days=2, pace="balanced", transport="scooter")
+    req = TripRequest(
+        destination="Đà Lạt",
+        days=2,
+        group_size=4,
+        cafe_style="view",
+        cuisine_prefs=["local", "bbq_seafood"],
+        stay_style="homestay",
+        pace="balanced",
+        transport="scooter",
+    )
     trip = await orch.plan_trip(req, on_event=collect, use_live_network=False)
 
     assert trip.destination == "Đà Lạt"
+    assert trip.group_size == 4
+    assert trip.practical_guide is not None
+    assert len(trip.practical_guide.stay_options) >= 2
+    assert "2 xe máy" in trip.practical_guide.rental_guide.recommended_vehicle
+    assert trip.practical_guide.cost_breakdown.group_size == 4
     assert len(trip.days) == 2
     assert len(events) >= 5
     assert store.get_trip(trip.trip_id) is not None
-    # Every chosen primary ID must exist in provenance store
+    # Every chosen primary ID must exist in provenance store, and food/cafe slots have combos for 4 people
     candidates = store.get_candidates(trip.trip_id)
+    combos_found = 0
     for d in trip.days:
         for s in d.slots:
             assert s.primary.place_id in candidates
+            if s.recommended_combo:
+                assert "4 người" in s.recommended_combo.title
+                combos_found += 1
+    assert combos_found >= 4
 
 
 def test_api_list_get_and_live_backup_swap(tmp_path: Path) -> None:

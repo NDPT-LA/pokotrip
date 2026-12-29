@@ -9,6 +9,7 @@ from typing import Awaitable, Callable
 
 from pokotrip.agents.navigator import NavigatorAgent
 from pokotrip.agents.planner import PlannerAgent
+from pokotrip.agents.practical import build_practical_guide
 from pokotrip.agents.scouts import MapScoutAgent, SocialScoutAgent
 from pokotrip.agents.verifier import VerifierAgent
 from pokotrip.config import Settings
@@ -86,8 +87,9 @@ class TripOrchestrator:
         navigator = NavigatorAgent(emit)
 
         data_sources: list[str] = []
+        osm_stays = []
         if use_live_network:
-            (signals, (map_places, map_sources)) = await asyncio.gather(
+            (signals, (map_places, osm_stays, map_sources)) = await asyncio.gather(
                 social_scout.run(request, center, self.settings),
                 map_scout.run(request, center, self.settings),
             )
@@ -111,17 +113,24 @@ class TripOrchestrator:
         days = await planner.run(request, center, verified, llm)
         days = await navigator.run(days, request.transport, self.settings, use_live_osrm=use_live_network)
 
+        practical_guide = build_practical_guide(request, center, days, osm_stays=osm_stays)
         theme = _pick_island_theme(request.destination, center)
         trip = TripAgenda(
             trip_id=trip_id,
-            title=f"Chuyến du hí {center.destination} {request.days} ngày",
-            subtitle=f"Quán hot TikTok, cafe xinh & ăn ngon chuẩn Google Maps — có sẵn option đổi quán!",
+            title=f"Chuyến du hí {center.destination} {request.days} ngày ({request.group_size} người)",
+            subtitle=f"Cá nhân hoá gu ăn uống, cafe, gợi ý combo, phòng ở & giá thuê xe — lộ trình tuyến tính gọn!",
             destination=center.destination,
             center=center,
             island_theme=theme,
+            group_size=request.group_size,
+            cafe_style=request.cafe_style,
+            cuisine_prefs=request.cuisine_prefs,
+            stay_style=request.stay_style,
+            custom_notes=request.custom_notes,
             vibes=request.vibes,
             budget=request.budget,
             transport=request.transport,
+            practical_guide=practical_guide,
             days=days,
             crew_log=crew_log,
             data_sources=list(dict.fromkeys(data_sources)) or ["OpenStreetMap", "OSRM Routing"],

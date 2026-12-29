@@ -15,6 +15,7 @@ from fastapi.staticfiles import StaticFiles
 
 from pokotrip.agents.navigator import evaluate_day_linearity, project_slots_to_island
 from pokotrip.agents.orchestrator import TripOrchestrator
+from pokotrip.agents.practical import build_menu_combo
 from pokotrip.config import Settings, get_settings
 from pokotrip.models import AgentEvent, BackupOption, SwapSlotRequest, TripAgenda, TripRequest
 from pokotrip.seed_trips import build_showcase_trips
@@ -143,6 +144,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         chosen_backup = slot.backups[backup_idx]
         slot.primary = chosen_backup.place
         slot.why_picked = f"Đã đổi sang phương án thay thế: {chosen_backup.reason}."
+        slot.recommended_combo = build_menu_combo(
+            slot.primary, trip.group_size, slot.category, trip.budget
+        )
 
         dist_back = round(haversine_km(slot.primary.lat, slot.primary.lon, old_primary.lat, old_primary.lon), 2)
         slot.backups[backup_idx] = BackupOption(

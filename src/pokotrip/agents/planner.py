@@ -11,6 +11,7 @@ import json
 from dataclasses import dataclass
 
 from pokotrip.agents.base import BaseCrewAgent
+from pokotrip.agents.practical import build_menu_combo
 from pokotrip.llm import LLMProviderChain
 from pokotrip.models import (
     AgendaSlot,
@@ -131,11 +132,11 @@ class PlannerAgent(BaseCrewAgent):
         # Try LLM curation first if any provider key is configured
         llm_plan = await self._try_llm_plan(request, center, verified_places, templates, llm)
         if llm_plan:
-            days = self._materialize_llm_plan(llm_plan, by_id, verified_places, templates, request.days)
+            days = self._materialize_llm_plan(llm_plan, by_id, verified_places, templates, request)
             if days:
                 await self.say(
                     "plan",
-                    f"Hoàn tất lịch trình {len(days)} ngày bằng {llm.last_provider.upper()} với 100% địa điểm đã xác thực ID!",
+                    f"Hoàn tất lịch trình {len(days)} ngày cho nhóm {request.group_size} người bằng {llm.last_provider.upper()} với 100% địa điểm đã xác thực ID!",
                     {"provider": llm.last_provider},
                 )
                 return days
@@ -143,7 +144,7 @@ class PlannerAgent(BaseCrewAgent):
         days = self._build_deterministic_plan(request, center, verified_places, templates)
         await self.say(
             "plan",
-            f"Đã xếp xong {len(days)} ngày đi chơi gọn gàng, kèm quán thay thế thông minh cho từng khung giờ!",
+            f"Đã xếp xong {len(days)} ngày chuẩn gu cho {request.group_size} người, kèm gợi ý gọi combo & quán thay thế từng khung giờ!",
             {"provider": "deterministic"},
         )
         return days
@@ -186,8 +187,13 @@ class PlannerAgent(BaseCrewAgent):
             {
                 "destination": center.destination,
                 "days": request.days,
+                "group_size": request.group_size,
+                "cafe_style": request.cafe_style,
+                "cuisine_prefs": request.cuisine_prefs,
+                "stay_style": request.stay_style,
                 "vibes": request.vibes,
                 "budget": request.budget,
+                "custom_notes": request.custom_notes,
                 "slots_per_day": slot_spec,
                 "candidates": compact_places,
                 "output_schema": {
@@ -221,7 +227,7 @@ class PlannerAgent(BaseCrewAgent):
         by_id: dict[str, PlaceCandidate],
         all_places: list[PlaceCandidate],
         templates: list[SlotTemplate],
-        num_days: int,
+        request: TripRequest,
     ) -> list[DayPlan]:
         raw_days = raw.get("days")
         if not isinstance(raw_days, list) or not raw_days:
@@ -230,7 +236,7 @@ class PlannerAgent(BaseCrewAgent):
         used_primary: set[str] = set()
         result_days: list[DayPlan] = []
 
-        for day_idx in range(1, num_days + 1):
+        for day_idx in range(1, request.days + 1):
             rday = raw_days[day_idx - 1] if day_idx - 1 < len(raw_days) else {}
             rslots = rday.get("slots") if isinstance(rday, dict) else []
             slots: list[AgendaSlot] = []
@@ -240,7 +246,7 @@ class PlannerAgent(BaseCrewAgent):
                 pid = rslot.get("primary_id") if isinstance(rslot, dict) else None
                 primary = by_id.get(pid) if isinstance(pid, str) else None
                 if not primary or primary.place_id in used_primary:
-                    primary = self._pick_best_candidate(all_places, tmpl, used_primary)
+                    primary = self._pick_best_candidate(all_places, tmpl, used_primary, request=request)
                 if not primary:
                     continue
                 used_primary.add(primary.place_id)
@@ -279,6 +285,7 @@ class PlannerAgent(BaseCrewAgent):
                         primary=primary,
                         why_picked=str(rslot.get("why_picked") or _make_why_picked(primary, tmpl)),
                         insider_tip=str(rslot.get("insider_tip") or _make_insider_tip(primary, tmpl)),
+                        recommended_combo=build_menu_combo(primary, request.group_size, tmpl.category, request.budget),
                         backups=backups,
                     )
                 )
@@ -342,6 +349,7 @@ class PlannerAgent(BaseCrewAgent):
                     anchor=anchor,
                     prev_anchor=prev_anchor,
                     corridor_target=(target_lat, target_lon),
+                    request=request,
                 )
                 if not primary:
                     continue
@@ -370,6 +378,7 @@ class PlannerAgent(BaseCrewAgent):
                         primary=primary,
                         why_picked=_make_why_picked(primary, tmpl),
                         insider_tip=_make_insider_tip(primary, tmpl),
+                        recommended_combo=build_menu_combo(primary, request.group_size, tmpl.category, request.budget),
                         backups=backups,
                     )
                 )
@@ -428,11 +437,48 @@ class PlannerAgent(BaseCrewAgent):
         anchor: PlaceCandidate | None = None,
         prev_anchor: PlaceCandidate | None = None,
         corridor_target: tuple[float, float] | None = None,
+        request: TripRequest | None = None,
     ) -> PlaceCandidate | None:
         categories = (tmpl.category,) + tmpl.fallback_categories
 
+        def preference_bonus(p: PlaceCandidate) -> float:
+            if request is None:
+                return 0.0
+            bonus = 0.0
+            text = f"{p.name} {' '.join(p.vibe_tags)} {' '.join(p.signature_items)} {p.social_reason}".lower()
+
+            # Cafe preference: scenic view vs specialty quality
+            if p.category in {"coffee", "afternoon_cafe"}:
+                if request.cafe_style == "view":
+                    if (not p.indoor) or any(k in text for k in ("view", "đồi", "thung lũng", "vườn", "sống ảo", "ban công", "hoàng hôn", "ghibli")):
+                        bonus += 0.95
+                elif request.cafe_style == "quality":
+                    if any(k in text for k in ("specialty", "rang", "pour over", "omakase", "matcha", "cold brew", "roastery", "4.7", "4.8")) or (p.rating or 0) >= 4.6:
+                        bonus += 0.95
+
+            # Cuisine preferences
+            cuisine_keywords = {
+                "noodle_soup": ("phở", "bún", "mì", "ramen", "udon", "hủ tiếu", "bánh canh", "lẩu"),
+                "japanese": ("nhật", "ramen", "sushi", "gyukatsu", "izakaya", "matcha", "omakase", "udon", "yuzu"),
+                "western": ("âu", "steak", "pasta", "pizza", "bistro", "brunch", "pancake", "hotcake", "sourdough", "burger", "bakery"),
+                "bbq_seafood": ("nướng", "bbq", "lẩu", "hải sản", "ốc", "grill", "seafood"),
+                "street_food": ("bánh tráng", "bánh căn", "bánh mì", "xíu mại", "chợ đêm", "ăn vặt", "bánh ướt"),
+                "local": ("đặc sản", "local", "gia truyền", "nem nướng", "cơm", "bánh xèo", "truyền thống"),
+            }
+            for pref in request.cuisine_prefs:
+                kws = cuisine_keywords.get(pref, ())
+                if kws and any(k in text for k in kws):
+                    bonus += 0.75
+
+            # Budget preference
+            if request.budget == "budget" and p.price_level == "$":
+                bonus += 0.45
+            elif request.budget == "treat" and p.price_level in {"$$", "$$$"}:
+                bonus += 0.35
+            return bonus
+
         def score(p: PlaceCandidate) -> float:
-            s = p.social_buzz_score * 1.15 + ((p.rating or 4.3) / 5.0) * 1.1
+            s = p.social_buzz_score * 1.15 + ((p.rating or 4.3) / 5.0) * 1.1 + preference_bonus(p)
             if corridor_target is not None:
                 corr_dist = haversine_km(corridor_target[0], corridor_target[1], p.lat, p.lon)
                 s -= min(corr_dist, 12.0) * 0.22

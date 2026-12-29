@@ -6,7 +6,7 @@ import hashlib
 import httpx
 
 from pokotrip.config import Settings
-from pokotrip.models import GeoCenter, PlaceCandidate, SlotCategory
+from pokotrip.models import GeoCenter, PlaceCandidate, SlotCategory, StayOption, StayStyle
 
 OVERPASS_ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
@@ -265,3 +265,63 @@ async def fetch_google_places_optional(
                 continue
 
     return results
+
+
+async def fetch_osm_stays(
+    center: GeoCenter,
+    settings: Settings,
+    preferred_style: StayStyle = "homestay",
+    radius_m: int = 3200,
+) -> list[StayOption]:
+    """Fetch real hotels/homestays/hostels near the destination center from OpenStreetMap."""
+    query = f"""
+    [out:json][timeout:10];
+    (
+      node["tourism"~"^(hotel|guest_house|hostel|motel|chalet)$"]["name"](around:{radius_m},{center.lat},{center.lon});
+    );
+    out 12;
+    """
+    headers = {"User-Agent": settings.pokotrip_user_agent}
+    elements: list[dict] = []
+    async with httpx.AsyncClient(timeout=min(settings.http_timeout_seconds, 8.0), headers=headers) as client:
+        for endpoint in OVERPASS_ENDPOINTS:
+            try:
+                resp = await client.post(endpoint, data={"data": query})
+                resp.raise_for_status()
+                elements = resp.json().get("elements", [])
+                if elements:
+                    break
+            except Exception:
+                continue
+
+    stays: list[StayOption] = []
+    seen: set[str] = set()
+    for el in elements:
+        tags = el.get("tags") or {}
+        name = tags.get("name", "").strip()
+        if not name or name.lower() in seen:
+            continue
+        seen.add(name.lower())
+        tourism = tags.get("tourism", "hotel")
+        style: StayStyle = (
+            "budget"
+            if tourism == "hostel"
+            else "homestay"
+            if tourism in {"guest_house", "chalet"}
+            else "hotel"
+        )
+        addr = _format_address(tags, center.destination)
+        maps_q = httpx.QueryParams({"api": "1", "query": f"{name} {center.destination}"})
+        stays.append(
+            StayOption(
+                name=name,
+                area=addr,
+                style=style,
+                price_per_night_vnd="",
+                why_fit=f"Chỗ ở thực tế ngay khu vực {addr}, thuận tiện di chuyển dọc tuyến lịch trình.",
+                maps_url=f"https://www.google.com/maps/search/?{maps_q}",
+            )
+        )
+
+    stays.sort(key=lambda s: 0 if s.style == preferred_style else 1)
+    return stays[:4]

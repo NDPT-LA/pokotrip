@@ -7,6 +7,7 @@ immediately experience non-backtracking travel routes in Đà Lạt, Sài Gòn, 
 from __future__ import annotations
 
 from pokotrip.agents.navigator import evaluate_day_linearity, project_slots_to_island
+from pokotrip.agents.practical import build_menu_combo, build_practical_guide
 from pokotrip.models import (
     AgendaSlot,
     AgentEvent,
@@ -17,6 +18,7 @@ from pokotrip.models import (
     RouteLeg,
     SocialSignal,
     TripAgenda,
+    TripRequest,
 )
 from pokotrip.tools.routing import build_google_maps_directions_url, haversine_km
 
@@ -589,4 +591,22 @@ def build_showcase_trips() -> list[TripAgenda]:
     )
     project_slots_to_island(tokyo_trip.days)
 
-    return [dalat_trip, saigon_trip, tokyo_trip]
+    trips = [dalat_trip, saigon_trip, tokyo_trip]
+    # Enrich every showcase trip with group-aware menu combos & practical stay/rental/budget guide
+    configs = [
+        (dalat_trip, TripRequest(destination="Đà Lạt", days=2, group_size=2, cafe_style="both", cuisine_prefs=["local", "street_food", "bbq_seafood"], stay_style="homestay", budget="moderate", transport="scooter")),
+        (saigon_trip, TripRequest(destination="Sài Gòn", days=1, group_size=2, cafe_style="both", cuisine_prefs=["noodle_soup", "local", "japanese"], stay_style="hotel", budget="moderate", transport="walk")),
+        (tokyo_trip, TripRequest(destination="Tokyo", days=1, group_size=2, cafe_style="quality", cuisine_prefs=["japanese", "western", "noodle_soup"], stay_style="hotel", budget="treat", transport="walk")),
+    ]
+    for trip, req in configs:
+        trip.group_size = req.group_size
+        trip.cafe_style = req.cafe_style
+        trip.cuisine_prefs = req.cuisine_prefs
+        trip.stay_style = req.stay_style
+        for d in trip.days:
+            for s in d.slots:
+                if s.recommended_combo is None:
+                    s.recommended_combo = build_menu_combo(s.primary, req.group_size, s.category, req.budget)
+        trip.practical_guide = build_practical_guide(req, trip.center, trip.days)
+
+    return trips

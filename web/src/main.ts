@@ -6,7 +6,9 @@ import {
   CATEGORY_META,
   type AgendaSlot,
   type AgentEvent,
+  type CafeStyle,
   type DayPlan,
+  type StayStyle,
   type TimeOfDay,
   type TravelMode,
   type TripAgenda,
@@ -20,6 +22,7 @@ interface AppState {
   summaries: TripSummary[];
   currentTrip: TripAgenda | null;
   currentDayIndex: number;
+  activeTab: "day" | "practical";
   selectedSlotId: string | null;
   openBackupSlots: Set<string>;
   tourTimer: number | null;
@@ -30,6 +33,7 @@ const state: AppState = {
   summaries: [],
   currentTrip: null,
   currentDayIndex: 0,
+  activeTab: "day",
   selectedSlotId: null,
   openBackupSlots: new Set(),
   tourTimer: null,
@@ -111,8 +115,29 @@ function mountShell(): void {
                 <option value="1">1 ngày</option>
                 <option value="2" selected>2 ngày</option>
                 <option value="3">3 ngày</option>
+                <option value="4">4 ngày</option>
               </select>
             </div>
+            <div class="form-group">
+              <label for="inp-group">Số người đi</label>
+              <select id="inp-group" class="select-input">
+                <option value="1">🧑 1 người</option>
+                <option value="2" selected>👫 2 người</option>
+                <option value="4">👯 4 người</option>
+                <option value="6">👨‍👩‍👧‍👦 6 người</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="inp-budget">Ngân sách</label>
+              <select id="inp-budget" class="select-input">
+                <option value="budget">💸 Tiết kiệm</option>
+                <option value="moderate" selected>💰 Vừa phải</option>
+                <option value="treat">✨ Thoải mái</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-3">
             <div class="form-group">
               <label for="inp-pace">Nhịp đi chơi</label>
               <select id="inp-pace" class="select-input">
@@ -125,25 +150,59 @@ function mountShell(): void {
               <label for="inp-transport">Di chuyển</label>
               <select id="inp-transport" class="select-input">
                 <option value="scooter" selected>🛵 Xe máy</option>
-                <option value="walk">🚶 Đi bộ</option>
-                <option value="taxi">🚕 Taxi/Grab</option>
+                <option value="walk">🚶 Đi bộ / Tàu</option>
+                <option value="taxi">🚕 Taxi / Ô tô</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="inp-stay">Chỗ ở ưu tiên</label>
+              <select id="inp-stay" class="select-input">
+                <option value="homestay" selected>🏡 Homestay</option>
+                <option value="hotel">🏨 Khách sạn</option>
+                <option value="resort">🌴 Resort / Villa</option>
+                <option value="budget">🎒 Gọn tiết kiệm</option>
               </select>
             </div>
           </div>
 
           <div class="form-group">
-            <label>Gu đi chơi & ăn uống</label>
+            <label>Gu quán Cà phê</label>
+            <div class="vibe-chips" id="cafe-style-chips">
+              <button type="button" class="chip-btn" data-cafe="view">🏞️ Lấy view đẹp / sống ảo</button>
+              <button type="button" class="chip-btn" data-cafe="quality">☕ Quán ngon / Specialty</button>
+              <button type="button" class="chip-btn selected" data-cafe="both">✨ Cả view lẫn ngon</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Gu Ăn uống (chọn nhiều)</label>
+            <div class="vibe-chips" id="cuisine-chips">
+              <button type="button" class="chip-btn selected" data-cuisine="local">🥢 Đặc sản local</button>
+              <button type="button" class="chip-btn selected" data-cuisine="noodle_soup">🍜 Món nước</button>
+              <button type="button" class="chip-btn" data-cuisine="japanese">🍣 Món Nhật</button>
+              <button type="button" class="chip-btn" data-cuisine="western">🍝 Món Âu / Brunch</button>
+              <button type="button" class="chip-btn" data-cuisine="bbq_seafood">🔥 Nướng / Hải sản</button>
+              <button type="button" class="chip-btn" data-cuisine="street_food">🍡 Ăn vặt / Đêm</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Gu đi chơi & không khí</label>
             <div class="vibe-chips" id="vibe-chips">
               <button type="button" class="chip-btn selected" data-vibe="hot_tiktok">🔥 Hot TikTok</button>
-              <button type="button" class="chip-btn selected" data-vibe="cozy_cafe">☕ Cafe sống ảo</button>
-              <button type="button" class="chip-btn selected" data-vibe="local_food">🍜 Ăn sập local</button>
+              <button type="button" class="chip-btn selected" data-vibe="cozy_cafe">☕ Cafe chill</button>
               <button type="button" class="chip-btn" data-vibe="sunset">🌅 Ngắm hoàng hôn</button>
               <button type="button" class="chip-btn" data-vibe="nightlife">🏮 Chill đêm</button>
             </div>
           </div>
 
+          <div class="form-group">
+            <label for="inp-notes">Ghi chú sở thích thêm (tuỳ chọn)</label>
+            <input id="inp-notes" class="text-input" placeholder="VD: không ăn cay, thích quán ngồi mát, cần chỗ đậu ô tô..." />
+          </div>
+
           <button id="btn-submit-plan" class="btn-submit-plan" type="submit">
-            🐾 Bắt đầu lên lộ trình tuyến tính!
+            🐾 Lên lịch + Phòng ở + Thuê xe + Combo!
           </button>
         </form>
         <div id="crew-console" class="crew-console" style="display:none"></div>
@@ -217,10 +276,18 @@ function bindGlobalControls(): void {
     });
   });
 
-  document.querySelectorAll<HTMLButtonElement>("#vibe-chips .chip-btn").forEach((btn) => {
+  document.querySelectorAll<HTMLButtonElement>("#vibe-chips .chip-btn, #cuisine-chips .chip-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       btn.classList.toggle("selected");
       audio.playPop(580);
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>("#cafe-style-chips .chip-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#cafe-style-chips .chip-btn").forEach((b) => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      audio.playPop(610);
     });
   });
 
@@ -298,33 +365,54 @@ function renderDayControls(): void {
   const tabs = trip.days
     .map(
       (d, idx) =>
-        `<button type="button" class="day-tab ${idx === state.currentDayIndex ? "active" : ""}" data-day-idx="${idx}">Ngày ${d.day}</button>`
+        `<button type="button" class="day-tab ${state.activeTab === "day" && idx === state.currentDayIndex ? "active" : ""}" data-day-idx="${idx}">Ngày ${d.day}</button>`
     )
     .join("");
 
+  const practicalTab = trip.practical_guide
+    ? `<button type="button" id="btn-practical-tab" class="day-tab practical-tab ${state.activeTab === "practical" ? "active" : ""}">🏡 Phòng · Xe · Chi phí</button>`
+    : "";
+
   const playing = state.tourTimer !== null;
+  const groupCount = trip.group_size ?? 2;
+
+  const bannerHtml =
+    state.activeTab === "practical" && trip.practical_guide
+      ? `
+      <div class="day-meta-banner">
+        <strong>🏡 Cẩm nang Phòng ở, Thuê xe & Dự trù (${groupCount} người)</strong>
+        <span>${formatBoldText(trip.practical_guide.best_area_summary)}</span>
+        <div class="linearity-pills">
+          <span class="pill-mini linear-good">💰 Tổng/người: ${escapeHtml(trip.practical_guide.cost_breakdown.total_per_person_vnd)}</span>
+          <span class="pill-mini">👥 Cả nhóm (${groupCount}N): ${escapeHtml(trip.practical_guide.cost_breakdown.total_group_vnd)}</span>
+        </div>
+      </div>`
+      : `
+      <div class="day-meta-banner">
+        <strong>${escapeHtml(day.title)}</strong>
+        <span>${escapeHtml(day.theme_summary)}</span>
+        <div class="linearity-pills">
+          <span class="pill-mini linear-good">🧭 ${escapeHtml(day.route_flow_summary)}</span>
+          <span class="pill-mini">📏 Tổng ${day.total_distance_km} km</span>
+          <span class="pill-mini">👥 Nhóm ${groupCount} người</span>
+          ${day.estimated_budget ? `<span class="pill-mini">💰 ${escapeHtml(day.estimated_budget)}</span>` : ""}
+        </div>
+      </div>`;
 
   el.innerHTML = `
     <div class="day-tabs-row">
-      <div class="day-tabs">${tabs}</div>
+      <div class="day-tabs">${tabs}${practicalTab}</div>
       <button type="button" id="btn-tour-toggle" class="btn-tour ${playing ? "playing" : ""}">
         ${playing ? "⏸ Dừng tour" : "▶ Đi thử tuyến"}
       </button>
     </div>
-    <div class="day-meta-banner">
-      <strong>${escapeHtml(day.title)}</strong>
-      <span>${escapeHtml(day.theme_summary)}</span>
-      <div class="linearity-pills">
-        <span class="pill-mini linear-good">🧭 ${escapeHtml(day.route_flow_summary)}</span>
-        <span class="pill-mini">📏 Tổng ${day.total_distance_km} km</span>
-        ${day.estimated_budget ? `<span class="pill-mini">💰 ${escapeHtml(day.estimated_budget)}</span>` : ""}
-      </div>
-    </div>
+    ${bannerHtml}
   `;
 
-  el.querySelectorAll<HTMLButtonElement>(".day-tab").forEach((btn) => {
+  el.querySelectorAll<HTMLButtonElement>(".day-tab[data-day-idx]").forEach((btn) => {
     btn.addEventListener("click", () => {
       stopTour();
+      state.activeTab = "day";
       state.currentDayIndex = Number(btn.dataset.dayIdx ?? 0);
       const nextDay = getCurrentDay();
       state.selectedSlotId = nextDay?.slots[0]?.slot_id ?? null;
@@ -333,7 +421,20 @@ function renderDayControls(): void {
     });
   });
 
+  document.getElementById("btn-practical-tab")?.addEventListener("click", () => {
+    stopTour();
+    state.activeTab = "practical";
+    audio.playPop(640);
+    renderDayControls();
+    renderTimeline();
+  });
+
   document.getElementById("btn-tour-toggle")!.addEventListener("click", () => {
+    if (state.activeTab !== "day") {
+      state.activeTab = "day";
+      renderDayControls();
+      renderTimeline();
+    }
     if (state.tourTimer !== null) stopTour();
     else startTour();
   });
@@ -341,6 +442,11 @@ function renderDayControls(): void {
 
 function renderTimeline(): void {
   const container = document.getElementById("timeline-scroll")!;
+  if (state.activeTab === "practical" && state.currentTrip?.practical_guide) {
+    renderPracticalGuidePanel(container, state.currentTrip);
+    return;
+  }
+
   const day = getCurrentDay();
   if (!day) {
     container.innerHTML = "";
@@ -396,6 +502,20 @@ function renderTimeline(): void {
         <div class="slot-address">📍 ${escapeHtml(p.address)}</div>
         <p class="slot-why">${escapeHtml(slot.why_picked)}</p>
         <div class="sig-tags">${sigChips}</div>
+        ${
+          slot.recommended_combo
+            ? `<div class="combo-box">
+                <div class="combo-head">
+                  <strong>🥢 ${escapeHtml(slot.recommended_combo.title)}</strong>
+                  <span class="combo-price">${escapeHtml(slot.recommended_combo.estimated_total_vnd)} (${escapeHtml(slot.recommended_combo.per_person_vnd)})</span>
+                </div>
+                <ul class="combo-list">
+                  ${slot.recommended_combo.items.map((it) => `<li>${escapeHtml(it)}</li>`).join("")}
+                </ul>
+                ${slot.recommended_combo.note ? `<div class="combo-note">${escapeHtml(slot.recommended_combo.note)}</div>` : ""}
+              </div>`
+            : ""
+        }
         ${slot.insider_tip ? `<div class="slot-tip">💡 ${escapeHtml(slot.insider_tip)}</div>` : ""}
 
         <div class="slot-actions">
@@ -590,8 +710,17 @@ function stopTour(): void {
 async function handleCreateTrip(): Promise<void> {
   const dest = (document.getElementById("inp-dest") as HTMLInputElement).value.trim();
   const days = Number((document.getElementById("inp-days") as HTMLSelectElement).value);
+  const groupSize = Number((document.getElementById("inp-group") as HTMLSelectElement).value);
+  const budget = (document.getElementById("inp-budget") as HTMLSelectElement).value as "budget" | "moderate" | "treat";
   const pace = (document.getElementById("inp-pace") as HTMLSelectElement).value as "chill" | "balanced" | "packed";
   const transport = (document.getElementById("inp-transport") as HTMLSelectElement).value as TravelMode;
+  const stayStyle = (document.getElementById("inp-stay") as HTMLSelectElement).value as StayStyle;
+  const customNotes = (document.getElementById("inp-notes") as HTMLInputElement).value.trim();
+
+  const cafeStyle = (document.querySelector<HTMLButtonElement>("#cafe-style-chips .chip-btn.selected")?.dataset.cafe ?? "both") as CafeStyle;
+  const cuisinePrefs = Array.from(document.querySelectorAll<HTMLButtonElement>("#cuisine-chips .chip-btn.selected"))
+    .map((b) => b.dataset.cuisine!)
+    .filter(Boolean);
   const vibes = Array.from(document.querySelectorAll<HTMLButtonElement>("#vibe-chips .chip-btn.selected"))
     .map((b) => b.dataset.vibe!)
     .filter(Boolean);
@@ -618,9 +747,14 @@ async function handleCreateTrip(): Promise<void> {
       {
         destination: dest,
         days,
+        group_size: groupSize,
+        cafe_style: cafeStyle,
+        cuisine_prefs: cuisinePrefs.length ? cuisinePrefs : ["local"],
+        stay_style: stayStyle,
         pace,
         transport,
-        budget: "moderate",
+        budget,
+        custom_notes: customNotes,
         vibes: vibes.length ? vibes : ["hot_tiktok", "cozy_cafe", "local_food"],
       },
       pushMsg
@@ -630,6 +764,7 @@ async function handleCreateTrip(): Promise<void> {
     state.summaries = await api.listTrips();
     state.currentTrip = trip;
     state.currentDayIndex = 0;
+    state.activeTab = "day";
     state.selectedSlotId = trip.days[0]?.slots[0]?.slot_id ?? null;
     state.openBackupSlots.clear();
     renderAllCurrentDay();
@@ -646,8 +781,77 @@ async function handleCreateTrip(): Promise<void> {
   } finally {
     state.planningBusy = false;
     submitBtn.disabled = false;
-    submitBtn.textContent = "🐾 Bắt đầu lên lộ trình tuyến tính!";
+    submitBtn.textContent = "🐾 Lên lịch + Phòng ở + Thuê xe + Combo!";
   }
+}
+
+function renderPracticalGuidePanel(container: HTMLElement, trip: TripAgenda): void {
+  const g = trip.practical_guide;
+  if (!g) return;
+  const cb = g.cost_breakdown;
+  const stayLabel: Record<string, string> = {
+    homestay: "🏡 Homestay",
+    hotel: "🏨 Khách sạn",
+    resort: "🌴 Resort",
+    budget: "🎒 Tiết kiệm",
+  };
+
+  const staysHtml = g.stay_options
+    .map(
+      (st) => `
+      <div class="practical-item">
+        <div class="practical-item-head">
+          <strong>${escapeHtml(st.name)}</strong>
+          <span class="badge-rating">${escapeHtml(st.price_per_night_vnd)}</span>
+        </div>
+        <div class="practical-sub">
+          <span>${stayLabel[st.style] ?? "🏡 Chỗ ở"}</span> · <span>📍 ${escapeHtml(st.area)}</span>
+          ${st.rating ? ` · <span>⭐ ${st.rating.toFixed(1)}</span>` : ""}
+        </div>
+        <p class="practical-desc">${escapeHtml(st.why_fit)}</p>
+        ${st.maps_url ? `<a class="btn-link-map" href="${escapeHtml(st.maps_url)}" target="_blank" rel="noopener noreferrer">🗺️ Xem vị trí trên Maps ↗</a>` : ""}
+      </div>`
+    )
+    .join("");
+
+  container.innerHTML = `
+    <section class="practical-card">
+      <h3>💰 Bảng dự trù chi phí (${cb.group_size} người · ${trip.days.length} ngày)</h3>
+      <div class="cost-grid">
+        <div class="cost-row"><span>🏡 Phòng ở / người</span><strong>${escapeHtml(cb.stay_per_person_vnd)}</strong></div>
+        <div class="cost-row"><span>🛵 Thuê xe & đi lại / người</span><strong>${escapeHtml(cb.transport_per_person_vnd)}</strong></div>
+        <div class="cost-row"><span>🍜 Ăn uống & Cafe / người</span><strong>${escapeHtml(cb.food_cafe_per_person_vnd)}</strong></div>
+        <div class="cost-row"><span>🎟️ Vé tham quan & phát sinh</span><strong>${escapeHtml(cb.tickets_misc_per_person_vnd)}</strong></div>
+        <div class="cost-row total"><span>✨ Tổng dự kiến / người</span><strong>${escapeHtml(cb.total_per_person_vnd)}</strong></div>
+        <div class="cost-row total-group"><span>👥 Tổng cả nhóm (${cb.group_size} người)</span><strong>${escapeHtml(cb.total_group_vnd)}</strong></div>
+      </div>
+    </section>
+
+    <section class="practical-card">
+      <h3>🛵 Thuê xe & Đi lại (${cb.group_size} người)</h3>
+      <div class="rental-highlight">
+        <strong>${escapeHtml(g.rental_guide.recommended_vehicle)}</strong>
+        <div class="linearity-pills">
+          <span class="pill-mini linear-good">💵 ${escapeHtml(g.rental_guide.price_per_day_vnd)}</span>
+          <span class="pill-mini">👤 ${escapeHtml(g.rental_guide.per_person_per_day_vnd)}</span>
+        </div>
+        <p class="practical-desc">${escapeHtml(g.rental_guide.fuel_or_transit_note)}</p>
+      </div>
+      <ul class="combo-list">
+        ${g.rental_guide.tips.map((t) => `<li>💡 ${escapeHtml(t)}</li>`).join("")}
+      </ul>
+    </section>
+
+    <section class="practical-card">
+      <h3>🏡 Gợi ý chỗ ở tiện tuyến đường</h3>
+      <p class="practical-desc" style="margin-bottom:10px">${formatBoldText(g.best_area_summary)}</p>
+      <div class="practical-list">${staysHtml}</div>
+    </section>
+  `;
+}
+
+function formatBoldText(raw: string): string {
+  return escapeHtml(raw).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 }
 
 function renderCrewLogModal(): void {
@@ -681,6 +885,7 @@ async function loadTripById(tripId: string): Promise<void> {
   state.openBackupSlots.clear();
   state.currentTrip = await api.getTrip(tripId);
   state.currentDayIndex = 0;
+  state.activeTab = "day";
   state.selectedSlotId = state.currentTrip.days[0]?.slots[0]?.slot_id ?? null;
   renderAllCurrentDay();
 }

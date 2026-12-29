@@ -32,6 +32,54 @@ TravelMode = Literal["walk", "scooter", "taxi"]
 
 IslandTheme = Literal["highland_pine", "sunny_street", "sakura_town", "coastal_breeze"]
 
+CafeStyle = Literal["view", "quality", "both"]
+
+StayStyle = Literal["homestay", "hotel", "resort", "budget"]
+
+
+class MenuComboSuggestion(BaseModel):
+    title: str               # e.g. "Combo chuẩn cho 2 người"
+    items: list[str] = Field(default_factory=list)
+    estimated_total_vnd: str = ""
+    per_person_vnd: str = ""
+    note: str = ""
+
+
+class StayOption(BaseModel):
+    name: str
+    area: str                # e.g. "Phường 1 – gần Hồ Xuân Hương"
+    style: StayStyle = "homestay"
+    price_per_night_vnd: str
+    why_fit: str
+    maps_url: str = ""
+    rating: float | None = None
+
+
+class RentalGuide(BaseModel):
+    recommended_vehicle: str
+    price_per_day_vnd: str
+    fuel_or_transit_note: str
+    per_person_per_day_vnd: str
+    tips: list[str] = Field(default_factory=list)
+
+
+class CostBreakdown(BaseModel):
+    group_size: int = 2
+    nights: int = 1
+    stay_per_person_vnd: str
+    transport_per_person_vnd: str
+    food_cafe_per_person_vnd: str
+    tickets_misc_per_person_vnd: str
+    total_per_person_vnd: str
+    total_group_vnd: str
+
+
+class TripPracticalGuide(BaseModel):
+    best_area_summary: str
+    stay_options: list[StayOption] = Field(default_factory=list)
+    rental_guide: RentalGuide
+    cost_breakdown: CostBreakdown
+
 
 class GeoCenter(BaseModel):
     destination: str
@@ -113,6 +161,7 @@ class AgendaSlot(BaseModel):
     primary: PlaceCandidate
     why_picked: str
     insider_tip: str = ""
+    recommended_combo: MenuComboSuggestion | None = None
     backups: list[BackupOption] = Field(default_factory=list)
     route_to_next: RouteLeg | None = None
     # Normalized 2D island coordinates in [-1, 1] computed from real lat/lon!
@@ -144,12 +193,19 @@ class AgentEvent(BaseModel):
 class TripRequest(BaseModel):
     destination: str = Field(..., min_length=2, max_length=120)
     days: int = Field(default=2, ge=1, le=5)
+    group_size: int = Field(default=2, ge=1, le=12)
     vibes: list[str] = Field(
         default_factory=lambda: ["hot_tiktok", "cozy_cafe", "local_food"]
     )
+    cafe_style: CafeStyle = "both"
+    cuisine_prefs: list[str] = Field(
+        default_factory=lambda: ["local", "noodle_soup"]
+    )
+    stay_style: StayStyle = "homestay"
     budget: Literal["budget", "moderate", "treat"] = "moderate"
     pace: Literal["chill", "balanced", "packed"] = "balanced"
     transport: TravelMode = "scooter"
+    custom_notes: str = Field(default="", max_length=300)
 
 
 class TripAgenda(BaseModel):
@@ -160,9 +216,15 @@ class TripAgenda(BaseModel):
     created_at: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     center: GeoCenter
     island_theme: IslandTheme = "sunny_street"
+    group_size: int = 2
+    cafe_style: CafeStyle = "both"
+    cuisine_prefs: list[str] = Field(default_factory=list)
+    stay_style: StayStyle = "homestay"
+    custom_notes: str = ""
     vibes: list[str] = Field(default_factory=list)
     budget: str = "moderate"
     transport: TravelMode = "scooter"
+    practical_guide: TripPracticalGuide | None = None
     days: list[DayPlan] = Field(default_factory=list)
     crew_log: list[AgentEvent] = Field(default_factory=list)
     data_sources: list[str] = Field(default_factory=list)

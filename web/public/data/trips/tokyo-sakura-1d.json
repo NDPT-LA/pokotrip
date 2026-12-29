@@ -3,7 +3,7 @@
   "title": "Tokyo 1 Ngày: Tuyến Thẳng Omotesando → Shibuya → Nakameguro",
   "subtitle": "Lộ trình Bắc → Nam đi bộ siêu mượt, kết hợp Matcha viral TikTok, Koffee Mameya & Shibuya Sky.",
   "destination": "Tokyo",
-  "created_at": "2026-12-29T02:26:32.479394+00:00",
+  "created_at": "2026-12-29T06:15:58.928956+00:00",
   "center": {
     "destination": "Tokyo",
     "display_name": "Shibuya, Tokyo, Japan",
@@ -13,6 +13,15 @@
     "bbox": []
   },
   "island_theme": "sakura_town",
+  "group_size": 2,
+  "cafe_style": "quality",
+  "cuisine_prefs": [
+    "japanese",
+    "western",
+    "noodle_soup"
+  ],
+  "stay_style": "hotel",
+  "custom_notes": "",
   "vibes": [
     "hot_tiktok",
     "cozy_cafe",
@@ -21,6 +30,59 @@
   ],
   "budget": "treat",
   "transport": "walk",
+  "practical_guide": {
+    "best_area_summary": "Ở quanh **Shibuya, Shinjuku hoặc Ebisu/Meguro** gần tuyến tàu Yamanote — nối thẳng Omotesando → Shibuya → Nakameguro chỉ trong 1–2 trạm tàu.",
+    "stay_options": [
+      {
+        "name": "Sequence Miyashita Park / Shibuya Stream",
+        "area": "Ngay trung tâm Shibuya",
+        "style": "hotel",
+        "price_per_night_vnd": "3.2tr – 4.8tr/đêm",
+        "why_fit": "Ngay cạnh Miyashita Park và ga Shibuya, đi bộ thẳng ra hầu hết các điểm trong lịch. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Sequence+Miyashita+Park+%2F+Shibuya+Stream+Tokyo",
+        "rating": 4.6
+      },
+      {
+        "name": "Mustard Hotel Shimokitazawa",
+        "area": "Shimokitazawa – khu indie cute",
+        "style": "homestay",
+        "price_per_night_vnd": "2.1tr – 3.2tr/đêm",
+        "why_fit": "Khu phố vintage siêu dễ thương, chỉ cách Shibuya 7 phút tàu. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Mustard+Hotel+Shimokitazawa+Tokyo",
+        "rating": 4.6
+      },
+      {
+        "name": "Trunk Hotel Yoyogi Park",
+        "area": "Tomigaya – sát công viên Yoyogi",
+        "style": "resort",
+        "price_per_night_vnd": "5.5tr – 8.0tr/đêm",
+        "why_fit": "Boutique resort siêu thẩm mỹ chuẩn gu Nhật hiện đại. Rất vừa vặn cho 2 người.",
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Trunk+Hotel+Yoyogi+Park+Tokyo",
+        "rating": 4.7
+      }
+    ],
+    "rental_guide": {
+      "recommended_vehicle": "Đi bộ kết hợp Tàu điện / Bus nội đô",
+      "price_per_day_vnd": "280k – 440k/ngày (cả nhóm)",
+      "fuel_or_transit_note": "Lộ trình tuyến tính gọn giúp tiết kiệm tối đa tiền tàu/xe.",
+      "per_person_per_day_vnd": "140k – 220k/người/ngày",
+      "tips": [
+        "Ở Tokyo đi tàu điện (thẻ Suica / Pasmo trên Apple Wallet) + đi bộ là nhanh và rẻ nhất (~150k–220k/người/ngày).",
+        "Mua Tokyo Subway 24h/48h Ticket (~140k–210k) nếu di chuyển hơn 4 chặng tàu/ngày.",
+        "Mang giày thể thao thật êm vì trung bình sẽ đi bộ 10.000–14.000 bước/ngày!"
+      ]
+    },
+    "cost_breakdown": {
+      "group_size": 2,
+      "nights": 0,
+      "stay_per_person_vnd": "0đ (đi về trong ngày)",
+      "transport_per_person_vnd": "140k – 220k",
+      "food_cafe_per_person_vnd": "1.9tr – 2.8tr",
+      "tickets_misc_per_person_vnd": "120k – 350k",
+      "total_per_person_vnd": "2.2tr – 3.4tr",
+      "total_group_vnd": "4.3tr – 6.7tr"
+    }
+  },
   "days": [
     {
       "day": 1,
@@ -83,6 +145,17 @@
           },
           "why_picked": "Khởi đầu ngày ở điểm cực Bắc tuyến đường với đĩa Ricotta Hotcakes mềm tan nổi tiếng khắp mạng xã hội.",
           "insider_tip": "Nên đặt bàn trước hoặc tới lúc 8h30 mở cửa để không phải xếp hàng.",
+          "recommended_combo": {
+            "title": "Gợi ý gọi bữa sáng (2 người)",
+            "items": [
+              "2 phần Ricotta Hotcakes bông xốp",
+              "2 ly Flat White",
+              "1 phần quẩy / topping gọi thêm chia chung"
+            ],
+            "estimated_total_vnd": "234k – 317k",
+            "per_person_vnd": "~138k/người",
+            "note": "Bữa sáng gọn ấm bụng, vừa đủ sức đi cafe và tham quan buổi sáng."
+          },
           "backups": [
             {
               "place": {
@@ -210,6 +283,17 @@
           },
           "why_picked": "Chỉ cách 5 phút đi bộ, nơi barista mặc áo blouse tư vấn hạt cà phê như nghệ nhân.",
           "insider_tip": "Thử menu flight 3 ly hoặc iced matcha pha thủ công.",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly Omakase Pour Over",
+              "1 ly Iced Matcha Shot",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "165k – 226k",
+            "per_person_vnd": "~94k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
           "backups": [
             {
               "place": {
@@ -335,6 +419,7 @@
           },
           "why_picked": "Con đường đi bộ duyên dáng dẫn thẳng từ Harajuku xuống Shibuya, đầy tiệm vintage, gacha và quán nhỏ xinh.",
           "insider_tip": "Ghé các con hẻm rẽ ngang có nhiều tiệm đồ chơi & stationery cực dễ thương.",
+          "recommended_combo": null,
           "backups": [
             {
               "place": {
@@ -462,6 +547,17 @@
           },
           "why_picked": "Ngay cuối trục Cat Street bước sang Shibuya, bát Yuzu Shio Ramen thanh mát giải ngấy tuyệt vời.",
           "insider_tip": "Chọn độ béo nước dùng 'Tanrei' nếu bạn thích vị thanh nhẹ.",
+          "recommended_combo": {
+            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "items": [
+              "1 Yuzu Shio Ramen thanh mát (size vừa)",
+              "1 phần Cơm thịt xá xíu nướng",
+              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+            ],
+            "estimated_total_vnd": "429k – 595k",
+            "per_person_vnd": "~244k/người",
+            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+          },
           "backups": [
             {
               "place": {
@@ -589,6 +685,17 @@
           },
           "why_picked": "Nằm ngay trên đường đi bộ tới Shibuya Scramble Square, nhâm nhi matcha organic và nghỉ chân trên thảm cỏ tầng mái.",
           "insider_tip": "Kem mềm Matcha ở đây ít ngọt, cực kỳ đậm vị trà xanh Nhật.",
+          "recommended_combo": {
+            "title": "Combo chill quán cho 2 người",
+            "items": [
+              "1 ly 100% Organic Matcha Latte",
+              "1 ly Kem mềm Matcha",
+              "1 phần bánh ngọt chia nhau chụp hình & nhâm nhi"
+            ],
+            "estimated_total_vnd": "165k – 226k",
+            "per_person_vnd": "~94k/người",
+            "note": "Gọi khác vị để đổi ly chụp ảnh đẹp và thử được nhiều món signature nhất."
+          },
           "backups": [
             {
               "place": {
@@ -716,6 +823,7 @@
           },
           "why_picked": "Đi bộ thẳng 5 phút là tới tháp kính 46 tầng, ngắm toàn cảnh Tokyo chuyển sắc hoàng hôn và giao lộ Shibuya bên dưới.",
           "insider_tip": "Đặt vé khung giờ sunset trước 2 tuần và nhớ cất mũ vào tủ locker trước khi lên mái.",
+          "recommended_combo": null,
           "backups": [
             {
               "place": {
@@ -843,6 +951,17 @@
           },
           "why_picked": "Ngay dưới chân Shibuya, tự tay áp chảo từng miếng bò Wagyu chín vừa tới trên bếp đá mini nóng hổi.",
           "insider_tip": "Đi khung 18h45 hoặc đặt hàng chờ sớm để đỡ đợi lâu.",
+          "recommended_combo": {
+            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "items": [
+              "1 Bò Gyukatsu nướng đá tại bàn (size vừa)",
+              "1 phần Sốt mù tạt mật ong",
+              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+            ],
+            "estimated_total_vnd": "429k – 595k",
+            "per_person_vnd": "~244k/người",
+            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+          },
           "backups": [
             {
               "place": {
@@ -970,6 +1089,16 @@
           },
           "why_picked": "Đi tiếp 1 trạm về phía Nam là tới bờ kênh rợp cây và đèn vàng ấm áp chuẩn vibe đảo Animal Crossing ban đêm.",
           "insider_tip": "Lên tầng 3 Starbucks Reserve Roastery có ban công nhìn thẳng xuống hàng cây bên kênh.",
+          "recommended_combo": {
+            "title": "Combo chill tối cho 2 người",
+            "items": [
+              "2 phần Cocktail Espresso Martini",
+              "1 phần Dạo kênh đèn lồng"
+            ],
+            "estimated_total_vnd": "360k – 508k",
+            "per_person_vnd": "~212k/người",
+            "note": "Nhẹ nhàng nhâm nhi khép lại ngày dài, vừa vui vừa không bị quá no trước khi về nghỉ."
+          },
           "backups": [
             {
               "place": {
@@ -1029,7 +1158,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T02:26:32.479387+00:00",
+      "timestamp": "2026-12-29T06:15:58.928950+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1038,7 +1167,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.479389+00:00",
+      "timestamp": "2026-12-29T06:15:58.928951+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1047,7 +1176,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.479390+00:00",
+      "timestamp": "2026-12-29T06:15:58.928952+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1056,7 +1185,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.479391+00:00",
+      "timestamp": "2026-12-29T06:15:58.928953+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1065,7 +1194,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T02:26:32.479392+00:00",
+      "timestamp": "2026-12-29T06:15:58.928955+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",
