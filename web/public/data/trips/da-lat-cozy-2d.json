@@ -3,7 +3,7 @@
   "title": "Đà Lạt 2 Ngày: Săn Quán Hot & Tuyến Thẳng Không Vòng Ngược",
   "subtitle": "Từ Túi Mơ To xuôi Ga cổ, Hồ Xuân Hương tới Đồi Thông & Lẩu Gà Lá É — có sẵn option trú mưa!",
   "destination": "Đà Lạt",
-  "created_at": "2026-12-29T06:19:39.398184+00:00",
+  "created_at": "2026-12-29T06:21:19.529660+00:00",
   "center": {
     "destination": "Đà Lạt",
     "display_name": "Đà Lạt, Lâm Đồng, Việt Nam",
@@ -1531,15 +1531,14 @@
           "insider_tip": "Gửi xe sớm ở bãi gần đường Nguyễn Thị Minh Khai để đi bộ cho khỏe.",
           "what_next_note": "Kết thúc ngày lúc 21:40: thong thả về phòng nghỉ ngơi nạp pin cho hành trình kế tiếp!",
           "recommended_combo": {
-            "title": "Combo lẩu/nướng chuẩn cho 2 người",
+            "title": "Combo chill tối cho 2 người",
             "items": [
-              "1 Bánh tráng nướng (size vừa)",
-              "1 phần Sữa đậu nành nóng + bánh su",
-              "Rau/măng/bún thêm + 2 đồ uống giải ngấy"
+              "2 phần Bánh tráng nướng",
+              "1 phần Sữa đậu nành nóng + bánh su"
             ],
-            "estimated_total_vnd": "343k – 475k",
-            "per_person_vnd": "~195k/người",
-            "note": "Đi nhóm từ 2–4 người gọi 1 nồi chính + 1 món nướng/gỏi ăn kèm là cân đối nhất, không bị ngán."
+            "estimated_total_vnd": "127k – 180k",
+            "per_person_vnd": "~75k/người",
+            "note": "Nhẹ nhàng nhâm nhi khép lại ngày dài, vừa vui vừa không bị quá no trước khi về nghỉ."
           },
           "backups": [
             {
@@ -2426,7 +2425,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:19:39.397924+00:00",
+      "timestamp": "2026-12-29T06:21:19.529394+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -2435,7 +2434,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.398175+00:00",
+      "timestamp": "2026-12-29T06:21:19.529652+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -2444,7 +2443,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.398178+00:00",
+      "timestamp": "2026-12-29T06:21:19.529654+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -2453,7 +2452,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.398179+00:00",
+      "timestamp": "2026-12-29T06:21:19.529655+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -2462,7 +2461,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.398180+00:00",
+      "timestamp": "2026-12-29T06:21:19.529657+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

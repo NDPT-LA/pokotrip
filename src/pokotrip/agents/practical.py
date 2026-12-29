@@ -94,6 +94,22 @@ def build_menu_combo(
             note="Bữa sáng gọn ấm bụng, vừa đủ sức đi cafe và tham quan buổi sáng.",
         )
 
+    if category == "nightlife":
+        is_bar = any(k in name_low for k in ("bar", "cocktail", "roastery", "izakaya", "lounge", "pub", "highball"))
+        per_p = int(round((170 if is_bar else 75) * scale_mult))
+        main = sigs[0] if sigs else ("Signature Cocktail / Mocktail" if is_bar else "Món ăn vặt chợ đêm")
+        side = sigs[1] if len(sigs) > 1 else ("Đồ nhắm nhẹ / Snack chia chung" if is_bar else "Sữa đậu nành nóng / Kem / Trà")
+        return MenuComboSuggestion(
+            title=f"Combo chill tối cho {g} người",
+            items=[
+                f"{g} phần {main}",
+                f"{max(1, math.ceil(g / 2))} phần {side}",
+            ],
+            estimated_total_vnd=_fmt_range(int(per_p * g * 0.85), int(per_p * g * 1.2)),
+            per_person_vnd=f"~{_fmt_k(per_p)}/người",
+            note="Nhẹ nhàng nhâm nhi khép lại ngày dài, vừa vui vừa không bị quá no trước khi về nghỉ.",
+        )
+
     if is_hotpot_bbq:
         pots = max(1, math.ceil(g / 3))
         per_p = int(round(195 * scale_mult))
@@ -156,22 +172,6 @@ def build_menu_combo(
             estimated_total_vnd=_fmt_range(int(per_p * g * 0.85), int(per_p * g * 1.15)),
             per_person_vnd=f"~{_fmt_k(per_p)}/người",
             note="Ăn nóng tại chỗ nước dùng đậm đà nhất, gọi thêm ít rau trụng/ớt chưng rất cuốn.",
-        )
-
-    if category == "nightlife":
-        is_bar = any(k in name_low for k in ("bar", "cocktail", "roastery", "izakaya", "lounge", "pub", "highball"))
-        per_p = int(round((170 if is_bar else 75) * scale_mult))
-        main = sigs[0] if sigs else ("Signature Cocktail / Mocktail" if is_bar else "Món ăn vặt chợ đêm")
-        side = sigs[1] if len(sigs) > 1 else ("Đồ nhắm nhẹ / Snack chia chung" if is_bar else "Sữa đậu nành nóng / Kem / Trà")
-        return MenuComboSuggestion(
-            title=f"Combo chill tối cho {g} người",
-            items=[
-                f"{g} phần {main}",
-                f"{max(1, math.ceil(g / 2))} phần {side}",
-            ],
-            estimated_total_vnd=_fmt_range(int(per_p * g * 0.85), int(per_p * g * 1.2)),
-            per_person_vnd=f"~{_fmt_k(per_p)}/người",
-            note="Nhẹ nhàng nhâm nhi khép lại ngày dài, vừa vui vừa không bị quá no trước khi về nghỉ.",
         )
 
     # Local Vietnamese lunch/dinner default

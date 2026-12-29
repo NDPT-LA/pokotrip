@@ -3,7 +3,7 @@
   "title": "Tokyo 1 Ngày: Tuyến Thẳng Omotesando → Shibuya → Nakameguro",
   "subtitle": "Lộ trình Bắc → Nam đi bộ siêu mượt, kết hợp Matcha viral TikTok, Koffee Mameya & Shibuya Sky.",
   "destination": "Tokyo",
-  "created_at": "2026-12-29T06:19:39.399074+00:00",
+  "created_at": "2026-12-29T06:21:19.530638+00:00",
   "center": {
     "destination": "Tokyo",
     "display_name": "Shibuya, Tokyo, Japan",
@@ -1184,7 +1184,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:19:39.399067+00:00",
+      "timestamp": "2026-12-29T06:21:19.530628+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1193,7 +1193,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.399069+00:00",
+      "timestamp": "2026-12-29T06:21:19.530631+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1202,7 +1202,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.399070+00:00",
+      "timestamp": "2026-12-29T06:21:19.530632+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1211,7 +1211,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.399071+00:00",
+      "timestamp": "2026-12-29T06:21:19.530633+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1220,7 +1220,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.399072+00:00",
+      "timestamp": "2026-12-29T06:21:19.530635+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",

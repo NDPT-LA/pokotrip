@@ -3,7 +3,7 @@
   "title": "Sài Gòn 1 Ngày: Ăn Sập, Cafe Chung Cư & Hoàng Hôn Waterbus",
   "subtitle": "Tuyến đường thẳng gọn từ Q.3 xuôi trung tâm Q.1 ra thẳng Bến Bạch Đằng & Phố Nhật.",
   "destination": "Sài Gòn",
-  "created_at": "2026-12-29T06:19:39.398816+00:00",
+  "created_at": "2026-12-29T06:21:19.530265+00:00",
   "center": {
     "destination": "Sài Gòn",
     "display_name": "Thành phố Hồ Chí Minh, Việt Nam",
@@ -1120,15 +1120,14 @@
           "insider_tip": "Hẻm đẹp nhất sau 20h30 khi đèn lồng đỏ bật sáng đồng loạt.",
           "what_next_note": "Kết thúc ngày lúc 21:45: thong thả về phòng nghỉ ngơi nạp pin cho hành trình kế tiếp!",
           "recommended_combo": {
-            "title": "Gợi ý gọi món Nhật (2 người)",
+            "title": "Combo chill tối cho 2 người",
             "items": [
-              "2 phần chính (Ramen đêm)",
-              "1 đĩa Kem Matcha Nhật ăn chung",
-              "2 trà xanh lạnh hoặc Highball"
+              "2 phần Ramen đêm",
+              "1 phần Kem Matcha Nhật"
             ],
-            "estimated_total_vnd": "408k – 576k",
-            "per_person_vnd": "~240k/người",
-            "note": "Chọn mỗi người 1 vị nước dùng/sốt khác nhau để thử chéo cho đã."
+            "estimated_total_vnd": "289k – 408k",
+            "per_person_vnd": "~170k/người",
+            "note": "Nhẹ nhàng nhâm nhi khép lại ngày dài, vừa vui vừa không bị quá no trước khi về nghỉ."
           },
           "backups": [
             {
@@ -1187,7 +1186,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T06:19:39.398744+00:00",
+      "timestamp": "2026-12-29T06:21:19.530254+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1196,7 +1195,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.398746+00:00",
+      "timestamp": "2026-12-29T06:21:19.530257+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1205,7 +1204,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.398748+00:00",
+      "timestamp": "2026-12-29T06:21:19.530259+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1214,7 +1213,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.398812+00:00",
+      "timestamp": "2026-12-29T06:21:19.530260+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1223,7 +1222,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T06:19:39.398814+00:00",
+      "timestamp": "2026-12-29T06:21:19.530263+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",
