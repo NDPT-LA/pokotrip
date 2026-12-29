@@ -1666,14 +1666,14 @@ body,
   }
 
   .layout.mobile-map {
-    grid-template-rows: 1fr 0px 52px;
+    grid-template-rows: 1fr 52px;
   }
   .layout.mobile-map .nook-panel {
     display: none;
   }
 
   .layout.mobile-agenda {
-    grid-template-rows: 0px 1fr 52px;
+    grid-template-rows: 1fr 52px;
   }
   .layout.mobile-agenda .stage-wrapper {
     display: none;
