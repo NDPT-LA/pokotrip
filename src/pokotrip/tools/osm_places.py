@@ -7,6 +7,7 @@ import httpx
 
 from pokotrip.config import Settings
 from pokotrip.models import GeoCenter, PlaceCandidate, SlotCategory, StayOption, StayStyle
+from pokotrip.tools.http_utils import make_async_client
 
 OVERPASS_ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
@@ -114,7 +115,7 @@ async def fetch_osm_places(
     headers = {"User-Agent": settings.pokotrip_user_agent}
     elements: list[dict] = []
 
-    async with httpx.AsyncClient(timeout=settings.http_timeout_seconds, headers=headers) as client:
+    async with make_async_client(timeout=settings.http_timeout_seconds, headers=headers) as client:
         for endpoint in OVERPASS_ENDPOINTS:
             try:
                 resp = await client.post(endpoint, data={"data": query})
@@ -205,7 +206,7 @@ async def fetch_google_places_optional(
     results: list[PlaceCandidate] = []
     seen_ids: set[str] = set()
 
-    async with httpx.AsyncClient(timeout=settings.http_timeout_seconds) as client:
+    async with make_async_client(timeout=settings.http_timeout_seconds) as client:
         for q in queries:
             try:
                 body = {
@@ -283,7 +284,7 @@ async def fetch_osm_stays(
     """
     headers = {"User-Agent": settings.pokotrip_user_agent}
     elements: list[dict] = []
-    async with httpx.AsyncClient(timeout=min(settings.http_timeout_seconds, 8.0), headers=headers) as client:
+    async with make_async_client(timeout=min(settings.http_timeout_seconds, 8.0), headers=headers) as client:
         for endpoint in OVERPASS_ENDPOINTS:
             try:
                 resp = await client.post(endpoint, data={"data": query})

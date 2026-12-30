@@ -5,10 +5,9 @@ from __future__ import annotations
 import math
 from urllib.parse import urlencode
 
-import httpx
-
 from pokotrip.config import Settings
 from pokotrip.models import PlaceCandidate, RouteLeg, TravelMode
+from pokotrip.tools.http_utils import make_async_client
 
 
 def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
@@ -90,7 +89,7 @@ async def compute_route_leg(
             "?overview=simplified&geometries=geojson"
         )
         try:
-            async with httpx.AsyncClient(
+            async with make_async_client(
                 timeout=min(settings.http_timeout_seconds, 6.0),
                 headers={"User-Agent": settings.pokotrip_user_agent},
             ) as client:

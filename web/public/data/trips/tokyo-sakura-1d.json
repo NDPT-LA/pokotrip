@@ -3,7 +3,7 @@
   "title": "Tokyo 1 Ngày: Tuyến Thẳng Omotesando → Shibuya → Nakameguro",
   "subtitle": "Lộ trình Bắc → Nam đi bộ siêu mượt, kết hợp Matcha viral TikTok, Koffee Mameya & Shibuya Sky.",
   "destination": "Tokyo",
-  "created_at": "2026-12-29T07:03:41.758354+00:00",
+  "created_at": "2026-12-30T07:45:14.343818+00:00",
   "center": {
     "destination": "Tokyo",
     "display_name": "Shibuya, Tokyo, Japan",
@@ -253,6 +253,73 @@
                 "viral_score": 0.9
               }
             ],
+            "photos": [
+              {
+                "url": "https://cdn.sanity.io/images/u58h7yn7/production/3ad8d1d35c6279b767c20a8ca62649f4c9fb277e-8256x5504.jpg?rect=0,595,8256,4314&w=1200&h=627&fit=crop",
+                "kind": "space",
+                "caption": "Ảnh thực tế tại Bills Omotesando",
+                "source_name": "Billsjapan",
+                "source_url": "https://www.billsjapan.com/en/locations/omotesando"
+              },
+              {
+                "url": "https://tblg.k-img.com/resize/660x370c/restaurant/images/Rvw/239337/9efdf6c0ca9ac19d44ec9ce9fa9b2577.jpg?token=40d1cda&api=v2",
+                "kind": "food",
+                "caption": "bills Toukyuu puraza omotesandou harajuku",
+                "source_name": "Tabelog",
+                "source_url": "https://tabelog.com/en/tokyo/A1306/A130601/13139698/"
+              },
+              {
+                "url": "https://tblg.k-img.com/resize/660x370c/restaurant/images/Rvw/137560/137560028.jpg?token=a698185&api=v2",
+                "kind": "food",
+                "caption": "bills Toukyuu puraza omotesandou harajuku",
+                "source_name": "Tabelog",
+                "source_url": "https://tabelog.com/en/tokyo/A1306/A130601/13139698/"
+              },
+              {
+                "url": "https://tblg.k-img.com/resize/660x370c/restaurant/images/Rvw/239337/c6705f0283c9adddc6499b653f5aec9b.jpg?token=f93ab5d&api=v2",
+                "kind": "food",
+                "caption": "bills Toukyuu puraza omotesandou harajuku",
+                "source_name": "Tabelog",
+                "source_url": "https://tabelog.com/en/tokyo/A1306/A130601/13139698/"
+              },
+              {
+                "url": "https://tblg.k-img.com/resize/660x370c/restaurant/images/Rvw/137560/137560174.jpg?token=3a4dbd5&api=v2",
+                "kind": "food",
+                "caption": "bills Toukyuu puraza omotesandou harajuku",
+                "source_name": "Tabelog",
+                "source_url": "https://tabelog.com/en/tokyo/A1306/A130601/13139698/"
+              },
+              {
+                "url": "https://tblg.k-img.com/resize/660x370c/restaurant/images/Rvw/239338/e650b5d6030831cda922464fcba64f5a.jpg?token=5a4c656&api=v2",
+                "kind": "food",
+                "caption": "bills Toukyuu puraza omotesandou harajuku",
+                "source_name": "Tabelog",
+                "source_url": "https://tabelog.com/en/tokyo/A1306/A130601/13139698/"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc bàn kính nhìn ra vườn cây tầng mái Tokyu Plaza",
+                "angle_tip": "Đặt đĩa Ricotta Hotcakes bông xốp cạnh ly Flat White ngay sát cửa sổ kính ngập sáng.",
+                "best_light": "08:30–09:45 sáng"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Tripadvisor",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "Bill Granger's outstanding upscale, but relaxed style, Australian brunch restaurant. I have been here a few times before and this place can get busy especially on the weekend so come…",
+                "url": "https://www.tripadvisor.com/Restaurant_Review-g1066456-d3157545-Reviews-Bills_Omotesando-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html"
+              },
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "I had heard a lot about bills before coming to Tokyo , and this location lived up to the hype.",
+                "url": "https://restaurantguru.com/bills-Omotesando-Shibuya-3"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=35.668700,139.705800",
             "website": "",
             "indoor": true
@@ -308,6 +375,43 @@
                       "Gần Cat Street"
                     ],
                     "viral_score": 0.87
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/399125/0bb7c68f4eabcdab3eee5e6eb5a52d8c.jpg?token=10bc48e&api=v2",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại The Little Bakery Tokyo",
+                    "source_name": "Tabelog",
+                    "source_url": "https://tabelog.com/tokyo/A1302/A130201/13326939/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Cận cảnh bàn đồ ăn nóng hổi (Donut kem matcha)",
+                    "angle_tip": "Chụp góc 45° hoặc từ trên xuống (top-down) ngay khi bưng món tại The Little Bakery Tokyo, zoom nhẹ 2x cho đồ ăn nổi khối.",
+                    "best_light": "Ánh sáng tự nhiên gần cửa / đèn vàng ấm buổi tối"
+                  },
+                  {
+                    "title": "Góc bảng hiệu & không khí quán địa phương",
+                    "angle_tip": "Chụp nhanh khoảnh khắc bếp đang chế biến hoặc bảng hiệu quán làm ảnh mở đầu story food-tour.",
+                    "best_light": "Lúc mới tới quán (trước giờ cao điểm đông khách)"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Thistokyo",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "The Little BAKERY Tokyo in Jingumae, near Shibuya: a New York-style bakery café with cupcakes and coffee. Atmosphere, menu and store info.",
+                    "url": "https://thistokyo.com/en/shibuya-ku/the-little-bakery-tokyo/"
+                  },
+                  {
+                    "author": "Tabelog",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "口コミや評価、写真など、ユーザーによるリアルな情報が満載です！ 地図や料理 メニュー などの詳細情報も充実。",
+                    "url": "https://tabelog.com/tokyo/A1302/A130201/13326939/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=35.667500,139.704200",
@@ -394,6 +498,38 @@
                 "viral_score": 0.95
               }
             ],
+            "photos": [
+              {
+                "url": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/77233/77233533.jpg?token=288771f&api=v2",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Koffee Mameya",
+                "source_name": "Tabelog",
+                "source_url": "https://tabelog.com/tokyo/A1306/A130602/13204760/"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc quầy bar tối giản đen-gỗ chuẩn Nhật (1-1 Barista)",
+                "angle_tip": "Chụp khoảnh khắc barista áo trắng rót Pour Over cực chỉn chu với phông nền tường tối giản.",
+                "best_light": "10:00–11:30 sáng"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Tabelog",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Review list for KOFFEE MAMEYA (Omote Sando/Coffee Stand) . Japan's largest gourmet site \"Tabelog\" currently features 234 reviews from KOFFEE MAMEYA .",
+                "url": "https://tabelog.com/en/tokyo/A1306/A130602/13204760/dtlrvwlst/"
+              },
+              {
+                "author": "Tripadvisor",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "We tried two different cold brews and both were excellent, complex, and unlike anything we'd tasted before. If you love coffee and are in Tokyo , be sure to come here.",
+                "url": "https://www.tripadvisor.com/Restaurant_Review-g1066456-d12965987-Reviews-Koffee_Mameya-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=35.666600,139.710700",
             "website": "",
             "indoor": true
@@ -449,6 +585,43 @@
                       "Gần Cat Street"
                     ],
                     "viral_score": 0.87
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/399125/0bb7c68f4eabcdab3eee5e6eb5a52d8c.jpg?token=10bc48e&api=v2",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại The Little Bakery Tokyo",
+                    "source_name": "Tabelog",
+                    "source_url": "https://tabelog.com/tokyo/A1302/A130201/13326939/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Cận cảnh bàn đồ ăn nóng hổi (Donut kem matcha)",
+                    "angle_tip": "Chụp góc 45° hoặc từ trên xuống (top-down) ngay khi bưng món tại The Little Bakery Tokyo, zoom nhẹ 2x cho đồ ăn nổi khối.",
+                    "best_light": "Ánh sáng tự nhiên gần cửa / đèn vàng ấm buổi tối"
+                  },
+                  {
+                    "title": "Góc bảng hiệu & không khí quán địa phương",
+                    "angle_tip": "Chụp nhanh khoảnh khắc bếp đang chế biến hoặc bảng hiệu quán làm ảnh mở đầu story food-tour.",
+                    "best_light": "Lúc mới tới quán (trước giờ cao điểm đông khách)"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Thistokyo",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "The Little BAKERY Tokyo in Jingumae, near Shibuya: a New York-style bakery café with cupcakes and coffee. Atmosphere, menu and store info.",
+                    "url": "https://thistokyo.com/en/shibuya-ku/the-little-bakery-tokyo/"
+                  },
+                  {
+                    "author": "Tabelog",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "口コミや評価、写真など、ユーザーによるリアルな情報が満載です！ 地図や料理 メニュー などの詳細情報も充実。",
+                    "url": "https://tabelog.com/tokyo/A1302/A130201/13326939/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=35.667500,139.704200",
@@ -533,6 +706,38 @@
                 "viral_score": 0.91
               }
             ],
+            "photos": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Decoration_in_Cat_Street%2C_Tokyo.jpg/960px-Decoration_in_Cat_Street%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Decoration in Cat Street, Tokyo",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Decoration_in_Cat_Street,_Tokyo.jpg"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc mặt tiền shop vintage & con phố đi bộ Cat Street",
+                "angle_tip": "Chụp góc candid bước dọc con phố sạch bong giữa hai hàng boutique tối giản cực chất Tokyo.",
+                "best_light": "10:30–12:00"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Youtube",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "An immersive 30-minute walking tour from the high-energy trendsetter hub of Shibuya to the iconic style capital of Harajuku, captured in stunning 【4K】 in 2026.",
+                "url": "https://www.youtube.com/watch?v=otLH0aZuloc"
+              },
+              {
+                "author": "Citybyday",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Forest silence to scramble chaos in four kilometers: the west side's whole argument, walked in an afternoon.",
+                "url": "https://citybyday.com/japan/tokyo/collections/meiji-jingu-to-shibuya-walk/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=35.666100,139.706100",
             "website": "",
             "indoor": false
@@ -580,6 +785,38 @@
                       "Công viên tầng mái"
                     ],
                     "viral_score": 0.94
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/351370/8b6f62ade0a96329a82c8c0780dff11b.jpg?token=b31f1f7&api=v2",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại The Matcha Tokyo Shibuya Miyashita",
+                    "source_name": "Tabelog",
+                    "source_url": "https://tabelog.com/tokyo/A1303/A130301/13262078/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc cầm ly Matcha đánh tay trên công viên mái Miyashita Park",
+                    "angle_tip": "Mang ly matcha xanh mướt ra thảm cỏ tầng mái chụp với nền skyline Shibuya phía sau.",
+                    "best_light": "14:30–16:00"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "The actual menu of the The Matcha Tokyo Miyashita Park cafe. Prices and visitors' opinions on dishes.",
+                    "url": "https://restaurantguru.com/The-Matcha-Tokyo-Miyashita-Park-Shibuya/menu"
+                  },
+                  {
+                    "author": "Tabelog",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "THE MATCHA TOKYO 渋谷MIYASHITA PARK/ザ マッチャ トウキョウ (渋谷/ティースタンド)の店舗情報は食べログでチェック！ 【禁煙】口コミや評価、写真など、ユーザーによるリアルな情報が満載です！ 地図や料理 メニュー などの詳細情報も充実。",
+                    "url": "https://tabelog.com/tokyo/A1303/A130301/13262078/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662000,139.702000",
@@ -664,6 +901,59 @@
                 "viral_score": 0.92
               }
             ],
+            "photos": [
+              {
+                "url": "https://wherebest.com/images/restaurants/afuri-harajuku-tokyo-interior.jpg",
+                "kind": "space",
+                "caption": "Inside AFURI: a clean white counter, a row of hanging Edison bulbs, the AFURI sign and an open kitchen",
+                "source_name": "Wherebest",
+                "source_url": "https://wherebest.com/en/restaurant-afuri-harajuku-tokyo"
+              },
+              {
+                "url": "https://wherebest.com/images/restaurants/afuri-harajuku-tokyo-dish.jpg",
+                "kind": "food",
+                "caption": "AFURI's yuzu shio ramen — clear pale-gold broth, charcoal-grilled chashu, a soft-boiled egg dusted with yuzu z",
+                "source_name": "Wherebest",
+                "source_url": "https://wherebest.com/en/restaurant-afuri-harajuku-tokyo"
+              },
+              {
+                "url": "https://wherebest.com/images/restaurants/afuri-harajuku-tokyo-sign.jpg",
+                "kind": "food",
+                "caption": "The Japanese 阿夫利 lettering on a white tiled wall inside AFURI, with the open kitchen behind",
+                "source_name": "Wherebest",
+                "source_url": "https://wherebest.com/en/restaurant-afuri-harajuku-tokyo"
+              },
+              {
+                "url": "https://wherebest.com/images/restaurants/afuri-harajuku-tokyo-context.jpg",
+                "kind": "food",
+                "caption": "AFURI",
+                "source_name": "Wherebest",
+                "source_url": "https://wherebest.com/en/restaurant-afuri-harajuku-tokyo"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Cận cảnh tô Yuzu Shio Ramen nước trong ánh vàng",
+                "angle_tip": "Chụp ngay tại quầy bar chữ L khi miếng thịt nướng than vừa đặt lên mặt tô ramen nóng.",
+                "best_light": "12:00–13:30"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Yelp",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "“ We waited about half an hour in line, purchased our ticket from the vending machine, and got seated not too long after. ” in 19 reviews .",
+                "url": "https://www.yelp.com/biz/afuri-%E5%8E%9F%E5%AE%BF-%E6%B8%8B%E8%B0%B7%E5%8C%BA-2"
+              },
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "AFURI Harajuku was hands down one of the highlights of my trip to Japan. I knew I had to try authentic ramen while I was there, and after a long, packed day in Shibuya, this spot was…",
+                "url": "https://restaurantguru.com/AFURI-Harajuku-Shibuya"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662600,139.701600",
             "website": "",
             "indoor": true
@@ -719,6 +1009,38 @@
                       "Hot TikTok"
                     ],
                     "viral_score": 0.93
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Beef_cutlet_%288567066968%29.jpg/960px-Beef_cutlet_%288567066968%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                    "kind": "food",
+                    "caption": "Bò Gyukatsu nướng đá nóng kiểu Tokyo",
+                    "source_name": "Wikipedia",
+                    "source_url": "https://en.wikipedia.org/wiki/Beef_katsu"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Cận cảnh miếng bò Gyukatsu xèo xèo trên đá nóng",
+                    "angle_tip": "Chụp góc gần lúc đặt lát bò tẩm bột giòn lên bếp đá mini bốc khói tại bàn.",
+                    "best_light": "18:30–20:00"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Yelp",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "The best thing abou t Gen ki Sushi is that the meals are delivered fast and you have a lot of options to choose from ” in 55 reviews.",
+                    "url": "https://www.yelp.com/biz/%E5%85%83%E6%B0%97%E5%AF%BF%E5%8F%B8-%E6%B8%8B%E8%B0%B7%E5%BA%97-%E6%B8%8B%E8%B0%B7%E5%8C%BA"
+                  },
+                  {
+                    "author": "Tripadvisor",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "We had dinner more than once in this place as it is close to our Shibuya area hotel.",
+                    "url": "https://www.tripadvisor.com/Restaurant_Review-g1066456-d3871559-Reviews-Uobei_Shibuya_Dogenzaka-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=35.657900,139.700300",
@@ -805,6 +1127,38 @@
                 "viral_score": 0.94
               }
             ],
+            "photos": [
+              {
+                "url": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/351370/8b6f62ade0a96329a82c8c0780dff11b.jpg?token=b31f1f7&api=v2",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại The Matcha Tokyo Shibuya Miyashita",
+                "source_name": "Tabelog",
+                "source_url": "https://tabelog.com/tokyo/A1303/A130301/13262078/"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc cầm ly Matcha đánh tay trên công viên mái Miyashita Park",
+                "angle_tip": "Mang ly matcha xanh mướt ra thảm cỏ tầng mái chụp với nền skyline Shibuya phía sau.",
+                "best_light": "14:30–16:00"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "The actual menu of the The Matcha Tokyo Miyashita Park cafe. Prices and visitors' opinions on dishes.",
+                "url": "https://restaurantguru.com/The-Matcha-Tokyo-Miyashita-Park-Shibuya/menu"
+              },
+              {
+                "author": "Tabelog",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "THE MATCHA TOKYO 渋谷MIYASHITA PARK/ザ マッチャ トウキョウ (渋谷/ティースタンド)の店舗情報は食べログでチェック！ 【禁煙】口コミや評価、写真など、ユーザーによるリアルな情報が満載です！ 地図や料理 メニュー などの詳細情報も充実。",
+                "url": "https://tabelog.com/tokyo/A1303/A130301/13262078/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662000,139.702000",
             "website": "",
             "indoor": true
@@ -862,6 +1216,38 @@
                       "Specialty"
                     ],
                     "viral_score": 0.95
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/77233/77233533.jpg?token=288771f&api=v2",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại Koffee Mameya",
+                    "source_name": "Tabelog",
+                    "source_url": "https://tabelog.com/tokyo/A1306/A130602/13204760/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc quầy bar tối giản đen-gỗ chuẩn Nhật (1-1 Barista)",
+                    "angle_tip": "Chụp khoảnh khắc barista áo trắng rót Pour Over cực chỉn chu với phông nền tường tối giản.",
+                    "best_light": "10:00–11:30 sáng"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Tabelog",
+                    "source": "review_web",
+                    "rating": 4.7,
+                    "text": "Review list for KOFFEE MAMEYA (Omote Sando/Coffee Stand) . Japan's largest gourmet site \"Tabelog\" currently features 234 reviews from KOFFEE MAMEYA .",
+                    "url": "https://tabelog.com/en/tokyo/A1306/A130602/13204760/dtlrvwlst/"
+                  },
+                  {
+                    "author": "Tripadvisor",
+                    "source": "review_web",
+                    "rating": 4.7,
+                    "text": "We tried two different cold brews and both were excellent, complex, and unlike anything we'd tasted before. If you love coffee and are in Tokyo , be sure to come here.",
+                    "url": "https://www.tripadvisor.com/Restaurant_Review-g1066456-d12965987-Reviews-Koffee_Mameya-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=35.666600,139.710700",
@@ -946,6 +1332,78 @@
                 "viral_score": 0.98
               }
             ],
+            "photos": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Shibuya_Hikarie_%E2%85%A1.JPG/960px-Shibuya_Hikarie_%E2%85%A1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "kind": "checkin",
+                "caption": "Ảnh thực tế Shibuya Hikarie",
+                "source_name": "Wikipedia",
+                "source_url": "https://en.wikipedia.org/wiki/Shibuya_Hikarie"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/SHIBUYA_SCRAMBLE_SQUARE_East_Tower.jpg/960px-SHIBUYA_SCRAMBLE_SQUARE_East_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "kind": "checkin",
+                "caption": "Ảnh thực tế Shibuya Scramble Square",
+                "source_name": "Wikipedia",
+                "source_url": "https://en.wikipedia.org/wiki/Shibuya_Scramble_Square"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Shibuya_Scramble_Square_building_14F_9.jpg/960px-Shibuya_Scramble_Square_building_14F_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "checkin",
+                "caption": "Shibuya Scramble Square building 14F 9",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_building_14F_9.jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Shibuya_Scramble_Square_building_14F_10.jpg/960px-Shibuya_Scramble_Square_building_14F_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "checkin",
+                "caption": "Shibuya Scramble Square building 14F 10",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_building_14F_10.jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/NHK_space_in_Shibuya_Hikarie.jpg/960px-NHK_space_in_Shibuya_Hikarie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "checkin",
+                "caption": "NHK space in Shibuya Hikarie",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:NHK_space_in_Shibuya_Hikarie.jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/NHK_space_in_Shibuya_Hikarie_3.jpg/960px-NHK_space_in_Shibuya_Hikarie_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "checkin",
+                "caption": "NHK space in Shibuya Hikarie 3",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:NHK_space_in_Shibuya_Hikarie_3.jpg"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc mũi nhọn kính Sky Edge (iconic Shibuya Sky)",
+                "angle_tip": "Xếp hàng sớm 15 phút để chụp tại góc kính 45° nhìn thẳng xuống ngã tư Shibuya và hướng núi Phú Sĩ phía xa.",
+                "best_light": "16:30–17:40 (khung hoàng hôn)"
+              },
+              {
+                "title": "Góc thang cuốn kính ngoài trời lên tầng 46",
+                "angle_tip": "Quay clip ngắn hoặc chụp từ phía sau khi thang cuốn trượt lên giữa bầu trời thành phố Tokyo.",
+                "best_light": "16:20–17:15"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Tripadvisor",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Shibuya Sky is an observation deck located on the top floor of Shibuya Scramble Square, offering a panoramic view of Tokyo .",
+                "url": "https://www.tripadvisor.com/ShowUserReviews-g1066456-d19274143-r967430661-Shibuya_Sky-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html"
+              },
+              {
+                "author": "Opentravelguide",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Shibuya Sky is the open-air observation deck at the top of the Shibuya Scramble Square tower, at 2-24-12 Shibuya in Shibuya Ward, Tokyo , Japan. It offers…",
+                "url": "https://opentravelguide.com/japan/tokyo/tokyo/photography/shibuya-sky-photo/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=35.658400,139.702200",
             "website": "",
             "indoor": false
@@ -993,6 +1451,73 @@
                       "Chốt tuyến Nam"
                     ],
                     "viral_score": 0.92
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/dji-round-one/giant-copper-coffee-cask-2000.webp",
+                    "kind": "food",
+                    "caption": "The giant copper cask covered in hammered copper flowers rising through the floors of Starbucks Reserve Roaste",
+                    "source_name": "Bernieandcream",
+                    "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+                  },
+                  {
+                    "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/shinjuku-city/cocktail-menu-page-1500.webp",
+                    "kind": "menu",
+                    "caption": "📍The cocktail menu, Starbucks Reserve Roastery Tokyo (May 2026)",
+                    "source_name": "Bernieandcream",
+                    "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+                  },
+                  {
+                    "url": "https://bernieandcream.com/assets/youtube/vi-xcMTzOPN2Dc-maxresdefault.5b75ed0581.jpg",
+                    "kind": "food",
+                    "caption": "We tried the barrel-aged cold brew and coffee cocktails at the Starbucks Reserve Roastery Tokyo.",
+                    "source_name": "Bernieandcream",
+                    "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+                  },
+                  {
+                    "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/dji-round-one/huge-coffee-roaster-in-roastery-cafe-2000.webp",
+                    "kind": "food",
+                    "caption": "A large copper coffee roaster on the first floor of Starbucks Reserve Roastery Tokyo, with tables and big wind",
+                    "source_name": "Bernieandcream",
+                    "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+                  },
+                  {
+                    "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/dji-round-one/pouring-cold-brew-over-ice-2000.webp",
+                    "kind": "food",
+                    "caption": "Pouring barrel-aged cold brew from a small carafe over a large ice cube in a rocks glass at Starbucks Reserve ",
+                    "source_name": "Bernieandcream",
+                    "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+                  },
+                  {
+                    "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/dji-round-one/cold-brew-coffee-flight-2000.webp",
+                    "kind": "food",
+                    "caption": "📍The two barrel-aged cold brews, Starbucks Reserve Roastery Tokyo",
+                    "source_name": "Bernieandcream",
+                    "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc tháp đồng rang cà phê 4 tầng Starbucks Reserve Roastery",
+                    "angle_tip": "Đứng từ ban công tầng 2–3 chụp trọn trụ đồng khổng lồ và bờ kênh Nakameguro lung linh đèn đêm.",
+                    "best_light": "20:00–21:30 tối"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "En",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Highlights: Starbucks Reserve Roastery , Sidewalk Stand, riverside design shops, and boutique wine bistros. Vibe: Serene, romantic, Parisian-Japanese canal ambiance.",
+                    "url": "https://en.rakurakujp.com/destinations/tokyo/nakameguro-travel-guide/"
+                  },
+                  {
+                    "author": "Tabelog",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "[No Smoking] Discover Japanese restaurants featuring detailed information such as menus and maps, along with user-posted reviews , ratings, and photos!",
+                    "url": "https://tabelog.com/en/tokyo/A1317/A131701/13231942/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=35.649200,139.692700",
@@ -1077,6 +1602,38 @@
                 "viral_score": 0.93
               }
             ],
+            "photos": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Beef_cutlet_%288567066968%29.jpg/960px-Beef_cutlet_%288567066968%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "kind": "food",
+                "caption": "Bò Gyukatsu nướng đá nóng kiểu Tokyo",
+                "source_name": "Wikipedia",
+                "source_url": "https://en.wikipedia.org/wiki/Beef_katsu"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Cận cảnh miếng bò Gyukatsu xèo xèo trên đá nóng",
+                "angle_tip": "Chụp góc gần lúc đặt lát bò tẩm bột giòn lên bếp đá mini bốc khói tại bàn.",
+                "best_light": "18:30–20:00"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Yelp",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "The best thing abou t Gen ki Sushi is that the meals are delivered fast and you have a lot of options to choose from ” in 55 reviews.",
+                "url": "https://www.yelp.com/biz/%E5%85%83%E6%B0%97%E5%AF%BF%E5%8F%B8-%E6%B8%8B%E8%B0%B7%E5%BA%97-%E6%B8%8B%E8%B0%B7%E5%8C%BA"
+              },
+              {
+                "author": "Tripadvisor",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "We had dinner more than once in this place as it is close to our Shibuya area hotel.",
+                "url": "https://www.tripadvisor.com/Restaurant_Review-g1066456-d3871559-Reviews-Uobei_Shibuya_Dogenzaka-Shibuya_Tokyo_Tokyo_Prefecture_Kanto.html"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=35.657900,139.700300",
             "website": "",
             "indoor": true
@@ -1132,6 +1689,59 @@
                       "Hot TikTok"
                     ],
                     "viral_score": 0.92
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://wherebest.com/images/restaurants/afuri-harajuku-tokyo-interior.jpg",
+                    "kind": "space",
+                    "caption": "Inside AFURI: a clean white counter, a row of hanging Edison bulbs, the AFURI sign and an open kitchen",
+                    "source_name": "Wherebest",
+                    "source_url": "https://wherebest.com/en/restaurant-afuri-harajuku-tokyo"
+                  },
+                  {
+                    "url": "https://wherebest.com/images/restaurants/afuri-harajuku-tokyo-dish.jpg",
+                    "kind": "food",
+                    "caption": "AFURI's yuzu shio ramen — clear pale-gold broth, charcoal-grilled chashu, a soft-boiled egg dusted with yuzu z",
+                    "source_name": "Wherebest",
+                    "source_url": "https://wherebest.com/en/restaurant-afuri-harajuku-tokyo"
+                  },
+                  {
+                    "url": "https://wherebest.com/images/restaurants/afuri-harajuku-tokyo-sign.jpg",
+                    "kind": "food",
+                    "caption": "The Japanese 阿夫利 lettering on a white tiled wall inside AFURI, with the open kitchen behind",
+                    "source_name": "Wherebest",
+                    "source_url": "https://wherebest.com/en/restaurant-afuri-harajuku-tokyo"
+                  },
+                  {
+                    "url": "https://wherebest.com/images/restaurants/afuri-harajuku-tokyo-context.jpg",
+                    "kind": "food",
+                    "caption": "AFURI",
+                    "source_name": "Wherebest",
+                    "source_url": "https://wherebest.com/en/restaurant-afuri-harajuku-tokyo"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Cận cảnh tô Yuzu Shio Ramen nước trong ánh vàng",
+                    "angle_tip": "Chụp ngay tại quầy bar chữ L khi miếng thịt nướng than vừa đặt lên mặt tô ramen nóng.",
+                    "best_light": "12:00–13:30"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Yelp",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "“ We waited about half an hour in line, purchased our ticket from the vending machine, and got seated not too long after. ” in 19 reviews .",
+                    "url": "https://www.yelp.com/biz/afuri-%E5%8E%9F%E5%AE%BF-%E6%B8%8B%E8%B0%B7%E5%8C%BA-2"
+                  },
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "AFURI Harajuku was hands down one of the highlights of my trip to Japan. I knew I had to try authentic ramen while I was there, and after a long, packed day in Shibuya, this spot was…",
+                    "url": "https://restaurantguru.com/AFURI-Harajuku-Shibuya"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662600,139.701600",
@@ -1218,6 +1828,73 @@
                 "viral_score": 0.92
               }
             ],
+            "photos": [
+              {
+                "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/dji-round-one/giant-copper-coffee-cask-2000.webp",
+                "kind": "food",
+                "caption": "The giant copper cask covered in hammered copper flowers rising through the floors of Starbucks Reserve Roaste",
+                "source_name": "Bernieandcream",
+                "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+              },
+              {
+                "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/shinjuku-city/cocktail-menu-page-1500.webp",
+                "kind": "menu",
+                "caption": "📍The cocktail menu, Starbucks Reserve Roastery Tokyo (May 2026)",
+                "source_name": "Bernieandcream",
+                "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+              },
+              {
+                "url": "https://bernieandcream.com/assets/youtube/vi-xcMTzOPN2Dc-maxresdefault.5b75ed0581.jpg",
+                "kind": "food",
+                "caption": "We tried the barrel-aged cold brew and coffee cocktails at the Starbucks Reserve Roastery Tokyo.",
+                "source_name": "Bernieandcream",
+                "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+              },
+              {
+                "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/dji-round-one/huge-coffee-roaster-in-roastery-cafe-2000.webp",
+                "kind": "food",
+                "caption": "A large copper coffee roaster on the first floor of Starbucks Reserve Roastery Tokyo, with tables and big wind",
+                "source_name": "Bernieandcream",
+                "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+              },
+              {
+                "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/dji-round-one/pouring-cold-brew-over-ice-2000.webp",
+                "kind": "food",
+                "caption": "Pouring barrel-aged cold brew from a small carafe over a large ice cube in a rocks glass at Starbucks Reserve ",
+                "source_name": "Bernieandcream",
+                "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+              },
+              {
+                "url": "https://assets.bernieandcream.com/_sizes/content/jp/tokyo/dji-round-one/cold-brew-coffee-flight-2000.webp",
+                "kind": "food",
+                "caption": "📍The two barrel-aged cold brews, Starbucks Reserve Roastery Tokyo",
+                "source_name": "Bernieandcream",
+                "source_url": "https://bernieandcream.com/starbucks-reserve-roastery-tokyo"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc tháp đồng rang cà phê 4 tầng Starbucks Reserve Roastery",
+                "angle_tip": "Đứng từ ban công tầng 2–3 chụp trọn trụ đồng khổng lồ và bờ kênh Nakameguro lung linh đèn đêm.",
+                "best_light": "20:00–21:30 tối"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "En",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Highlights: Starbucks Reserve Roastery , Sidewalk Stand, riverside design shops, and boutique wine bistros. Vibe: Serene, romantic, Parisian-Japanese canal ambiance.",
+                "url": "https://en.rakurakujp.com/destinations/tokyo/nakameguro-travel-guide/"
+              },
+              {
+                "author": "Tabelog",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "[No Smoking] Discover Japanese restaurants featuring detailed information such as menus and maps, along with user-posted reviews , ratings, and photos!",
+                "url": "https://tabelog.com/en/tokyo/A1317/A131701/13231942/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=35.649200,139.692700",
             "website": "",
             "indoor": true
@@ -1276,6 +1953,38 @@
                     "viral_score": 0.94
                   }
                 ],
+                "photos": [
+                  {
+                    "url": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/351370/8b6f62ade0a96329a82c8c0780dff11b.jpg?token=b31f1f7&api=v2",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại The Matcha Tokyo Shibuya Miyashita",
+                    "source_name": "Tabelog",
+                    "source_url": "https://tabelog.com/tokyo/A1303/A130301/13262078/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc cầm ly Matcha đánh tay trên công viên mái Miyashita Park",
+                    "angle_tip": "Mang ly matcha xanh mướt ra thảm cỏ tầng mái chụp với nền skyline Shibuya phía sau.",
+                    "best_light": "14:30–16:00"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "The actual menu of the The Matcha Tokyo Miyashita Park cafe. Prices and visitors' opinions on dishes.",
+                    "url": "https://restaurantguru.com/The-Matcha-Tokyo-Miyashita-Park-Shibuya/menu"
+                  },
+                  {
+                    "author": "Tabelog",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "THE MATCHA TOKYO 渋谷MIYASHITA PARK/ザ マッチャ トウキョウ (渋谷/ティースタンド)の店舗情報は食べログでチェック！ 【禁煙】口コミや評価、写真など、ユーザーによるリアルな情報が満載です！ 地図や料理 メニュー などの詳細情報も充実。",
+                    "url": "https://tabelog.com/tokyo/A1303/A130301/13262078/"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=35.662000,139.702000",
                 "website": "",
                 "indoor": true
@@ -1294,7 +2003,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T07:03:41.758347+00:00",
+      "timestamp": "2026-12-30T07:45:14.343810+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1303,7 +2012,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758349+00:00",
+      "timestamp": "2026-12-30T07:45:14.343812+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1312,7 +2021,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758350+00:00",
+      "timestamp": "2026-12-30T07:45:14.343814+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1321,7 +2030,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758351+00:00",
+      "timestamp": "2026-12-30T07:45:14.343815+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1330,12 +2039,21 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758352+00:00",
+      "timestamp": "2026-12-30T07:45:14.343816+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",
       "phase": "route",
       "message": "Đạt 98% độ tuyến tính Bắc → Nam, không một bước quay đầu!",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-30T07:45:14.346235+00:00",
+      "agent": "Yuzu",
+      "role": "Media & Photo Scout",
+      "emoji": "📸",
+      "phase": "media",
+      "message": "Sưu tầm 26 ảnh thực tế (không gian, món ăn, menu, góc check-in), trích đoạn review & mẹo góc chụp nổi bật cho từng điểm dừng!",
       "detail": {}
     }
   ],
@@ -1343,7 +2061,8 @@
     "OpenStreetMap",
     "OSRM Routing",
     "TikTok / MXH Scout",
-    "PokoTrip Verified Gems"
+    "PokoTrip Verified Gems",
+    "Real Venue Photos (Review Web & Wikimedia)"
   ],
   "llm_provider_used": "curated_showcase"
 }

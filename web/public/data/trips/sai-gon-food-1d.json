@@ -3,7 +3,7 @@
   "title": "Sài Gòn 1 Ngày: Ăn Sập, Cafe Chung Cư & Hoàng Hôn Waterbus",
   "subtitle": "Tuyến đường thẳng gọn từ Q.3 xuôi trung tâm Q.1 ra thẳng Bến Bạch Đằng & Phố Nhật.",
   "destination": "Sài Gòn",
-  "created_at": "2026-12-29T07:03:41.758108+00:00",
+  "created_at": "2026-12-30T07:45:14.343502+00:00",
   "center": {
     "destination": "Sài Gòn",
     "display_name": "Thành phố Hồ Chí Minh, Việt Nam",
@@ -243,6 +243,73 @@
                 "viral_score": 0.88
               }
             ],
+            "photos": [
+              {
+                "url": "https://img02.restaurantguru.com/cc1a-Restaurant-Pho-Hoa-Pasteur-design.jpg",
+                "kind": "space",
+                "caption": "Không gian bên trong Phở Hòa Pasteur",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Pho-Hoa-Pasteur-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/cf71-Restaurant-Pho-Hoa-Pasteur-dessert.jpg",
+                "kind": "food",
+                "caption": "Phở Hòa Pasteur provides a range of desserts",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Pho-Hoa-Pasteur-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://cdn.vinaspot.com/venue/pho-hoa-pasteur/interior-menu-1-08.jpg",
+                "kind": "menu",
+                "caption": "Tô phở bò tại Phở Hòa — tô thường 95.000đ, giá theo bảng 1 tại quán.",
+                "source_name": "Vinaspot",
+                "source_url": "https://www.vinaspot.com/vi/v/pho-hoa-pasteur/menu"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c4fe-Restaurant-Pho-Hoa-Pasteur-meals.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Phở Hòa Pasteur",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Pho-Hoa-Pasteur-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c7d6-Pho-Hoa-Pasteur-Ho-Chi-Minh-City-interior.jpg",
+                "kind": "space",
+                "caption": "Không gian bên trong Phở Hòa Pasteur",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Pho-Hoa-Pasteur-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://cdn.vinaspot.com/venue/pho-hoa-pasteur/storefront-day-01.jpg",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Phở Hòa Pasteur",
+                "source_name": "Vinaspot",
+                "source_url": "https://www.vinaspot.com/vi/v/pho-hoa-pasteur/menu"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Cận cảnh tô phở tái nạm gầu & rổ rau đặc trưng Sài Gòn",
+                "angle_tip": "Chụp góc 45° với tô phở đầy đặn, đĩa giá trụng, quế và chén tương đen ớt đỏ đặc trưng miền Nam.",
+                "best_light": "07:30–09:00 sáng"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "Phở Hòa Pasteur in Ho Chi Minh City rated 5 out of 5 on Restaurant Guru: 7925 reviews by visitors, 52 photos. Explore menu , check opening hours.",
+                "url": "https://restaurantguru.com/Pho-Hoa-Pasteur-Ho-Chi-Minh-City"
+              },
+              {
+                "author": "Tripadvisor",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "Phở Hòa Pasteur is one of Saigon 's most famous pho restaurants, and last year marked my third visit. I ordered the mixed beef pho, which came in a very generous portion.",
+                "url": "https://www.tripadvisor.com/Restaurant_Review-g293925-d1232846-Reviews-Pho_Hoa_Pasteur-Ho_Chi_Minh_City.html"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=10.785200,106.688900",
             "website": "",
             "indoor": true
@@ -298,6 +365,45 @@
                       "Ổ bánh mì khổng lồ"
                     ],
                     "viral_score": 0.93
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế Bánh mì Việt Nam",
+                    "source_name": "Wikipedia",
+                    "source_url": "https://vi.wikipedia.org/wiki/Bánh_mì_Việt_Nam"
+                  },
+                  {
+                    "url": "https://img.restaurantguru.com/w550/h367/ra0a-Banh-Mi-Huynh-Hoa-food-2024-05-2.jpg",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại Bánh Mì Huynh Hoa",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Banh-Mi-Huynh-Hoa-Ho-Chi-Minh-City/menu"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc cầm ổ bánh mì Huynh Hoa cắt đôi lộ tầng nhân dày",
+                    "angle_tip": "Cầm hai nửa bánh mì sát nhau chụp 2x rõ lớp pate, bơ béo và chả lụa ngập tràn.",
+                    "best_light": "Sáng hoặc xế chiều"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Angibaygio",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Đánh giá chi tiết Bánh mì Huỳnh Hoa 26 Lê Thị Riêng Quận 1: Ổ bánh mì đắt nhất Sài Gòn với 5 lớp giò chả thịt nguội, pate bơ béo ngậy thơm nức mũi.",
+                    "url": "https://angibaygio.net/blog/review-quan-banh-mi-huynh-hoa-sai-gon-o-banh-mi-o-long-khung"
+                  },
+                  {
+                    "author": "Vietnamline",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Bánh mì Huỳnh Hoa nổi bật với ổ bánh “siêu nhiều nhân”, đặc trưng bởi pate, bơ và thịt nguội.",
+                    "url": "https://vietnamline.org/uncategorized/banh-mi-huynh-hoa-review/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=10.771200,106.692400",
@@ -382,6 +488,78 @@
                 "viral_score": 0.86
               }
             ],
+            "photos": [
+              {
+                "url": "https://static.vinwonders.com/production/duong-sach-nguyen-van-binh-1.jpg",
+                "kind": "food",
+                "caption": "Ghé thăm đường sách TP. Hồ Chí Minh",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/duong-sach-nguyen-van-binh-sai-gon/"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Ho_Chi_Minh_City_Skyline_at_Night.jpg/960px-Ho_Chi_Minh_City_Skyline_at_Night.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "kind": "food",
+                "caption": "Ảnh thực tế Thành phố Hồ Chí Minh",
+                "source_name": "Wikipedia",
+                "source_url": "https://vi.wikipedia.org/wiki/Thành_phố_Hồ_Chí_Minh"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/duong-sach-nguyen-van-binh-7.jpg",
+                "kind": "checkin",
+                "caption": "Khung cảnh check in của du khách",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/duong-sach-nguyen-van-binh-sai-gon/"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/duong-sach-nguyen-van-binh-12.jpg",
+                "kind": "food",
+                "caption": "Phố đi bộ Nguyễn Huệ khi về đêm",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/duong-sach-nguyen-van-binh-sai-gon/"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/duong-sach-nguyen-van-binh-2.jpg",
+                "kind": "food",
+                "caption": "Các gian hàng sách nổi tiếng tại đường sách",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/duong-sach-nguyen-van-binh-sai-gon/"
+              },
+              {
+                "url": "https://cemjqsfu7xw4zjzp.public.blob.vercel-storage.com/content-images/ho-chi-minh-city-book-street-charming-row-book-stalls-under.jpg",
+                "kind": "food",
+                "caption": "Hàng gian sách dưới mái hiên, trưng bày đầy sách và trang trí bằng cây treo cùng túi vải đầy màu sắc trên Đườn",
+                "source_name": "Nomadotravel",
+                "source_url": "https://www.nomadotravel.app/vi/attractions/ho-chi-minh-city-book-street"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc dãy gian hàng sách rợp bóng cây xanh",
+                "angle_tip": "Đứng giữa lối đi lát gạch, chụp 1x theo trục dẫn sâu giữa hai hàng tiệm sách và vòm cây.",
+                "best_light": "08:30–10:00 sáng nắng lọt tán lá"
+              },
+              {
+                "title": "Góc mặt tiền vàng cổ điển Bưu Điện Thành Phố",
+                "angle_tip": "Chụp từ vỉa hè đối diện lấy trọn mái vòm vàng và đồng hồ cổ ngay trung tâm.",
+                "best_light": "09:00–10:30 sáng"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "VinWonders",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Đường sách Nguyễn Văn Bình là một trong những điểm tham quan, check in cực HOT tại Sài Gòn . Với các mọt sách chính hiệu thì đây chính là địa điểm lý tưởng để bạn thỏa mãn niềm đam mê…",
+                "url": "https://vinwonders.com/vi/wonderpedia/news/duong-sach-nguyen-van-binh-sai-gon/"
+              },
+              {
+                "author": "Vinpearl",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Giữa lòng Sài Gòn náo nhiệt, bạn vẫn có thể tìm thấy một nơi yên bình, thanh tĩnh là đường sách Nguyễn Văn Bình .",
+                "url": "https://vinpearl.com/vi/me-man-duong-sach-nguyen-van-binh-chup-anh-cuc-ao-dao-choi-cuc-vui"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=10.779800,106.699900",
             "website": "",
             "indoor": false
@@ -427,6 +605,30 @@
                       "Hidden hẻm"
                     ],
                     "viral_score": 0.91
+                  }
+                ],
+                "photos": [],
+                "photo_spots": [
+                  {
+                    "title": "Góc quầy pha cà phê trứng & ban công hẻm gỗ ấm",
+                    "angle_tip": "Chụp cận ly cà phê trứng vẽ hình xinh xắn trên bàn gỗ trầm.",
+                    "best_light": "09:00–11:30"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.8,
+                    "text": "Little HaNoi Egg Coffee in Ho Chi Minh City rated 4.9 out of 5 on Restaurant Guru: 1749 reviews by visitors, 30 photos. Explore menu , check opening hours.",
+                    "url": "https://restaurantguru.com/Little-Hanoi-Egg-Coffee-Ho-Chi-Minh-City"
+                  },
+                  {
+                    "author": "Tripadvisor",
+                    "source": "review_web",
+                    "rating": 4.8,
+                    "text": "Little HaNoi Egg Coffee , Ho Chi Minh City: See 690 unbiased reviews of Little HaNoi Egg Coffee , rated 4.9 of 5 on Tripadvisor and ranked #94 of 5,212 restaurants in Ho Chi Minh City.",
+                    "url": "https://www.tripadvisor.com/Restaurant_Review-g293925-d11827161-Reviews-Little_HaNoi_Egg_Coffee-Ho_Chi_Minh_City.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=10.768900,106.696800",
@@ -513,6 +715,78 @@
                 "viral_score": 0.94
               }
             ],
+            "photos": [
+              {
+                "url": "https://img02.restaurantguru.com/ccde-Restaurant-OKKIO-spaghetti-carbonara.jpg",
+                "kind": "food",
+                "caption": "Spaghetti carbonara at OKKIO Thao Dien",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Okkio-Coffee-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c444-Restaurant-OKKIO-food.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Okkio Caffe Xuân Thủy",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Okkio-Coffee-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://images.thaodien.app/images/okkio/google_maps/089fa5be05d3d807.jpg",
+                "kind": "space",
+                "caption": "Ảnh thực tế tại Okkio Caffe Xuân Thủy",
+                "source_name": "Sai-gon",
+                "source_url": "https://sai-gon.app/venue/okkio"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c7fe-Restaurant-OKKIO-meals.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Okkio Caffe Xuân Thủy",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Okkio-Coffee-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/cee1-Restaurant-OKKIO-chocolate-mousse.jpg",
+                "kind": "food",
+                "caption": "Chocolate mousse at OKKIO Thao Dien",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Okkio-Coffee-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c211-Restaurant-OKKIO-dishes.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Okkio Caffe Xuân Thủy",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Okkio-Coffee-Ho-Chi-Minh-City"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc cầu thang xoắn ốc tầng 2 (iconic TikTok)",
+                "angle_tip": "Đứng ở chiếu nghỉ giữa cầu thang chụp từ trên xuống hoặc từ dưới lên theo đường cong xoắn cực nghệ.",
+                "best_light": "09:30–11:30 sáng"
+              },
+              {
+                "title": "Góc ban công & khung cửa kính retro nhìn ra Lê Lợi",
+                "angle_tip": "Ngồi bên cửa sổ gỗ với ly cà phê trứng, chụp 2x tận dụng ánh sáng tự nhiên chiếu xiên.",
+                "best_light": "10:00–11:30 sáng"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Coool",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "📃 About OKKIO Caffe - Thảo Điền is a modern and chic café in Thảo Điền, Quan 2, Hồ Chí Minh , Vietnam. Rated 4.5/5 on Google (608 reviews ). Open every day.",
+                "url": "https://coool.cafe/cafe/okkio-caffe-thao-dien-ho-chi-minh"
+              },
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Explore menu , check opening hours and order delivery.",
+                "url": "https://restaurantguru.com/Okkio-Coffee-Ho-Chi-Minh-City"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=10.773400,106.701400",
             "website": "",
             "indoor": true
@@ -568,6 +842,30 @@
                       "Hidden hẻm"
                     ],
                     "viral_score": 0.91
+                  }
+                ],
+                "photos": [],
+                "photo_spots": [
+                  {
+                    "title": "Góc quầy pha cà phê trứng & ban công hẻm gỗ ấm",
+                    "angle_tip": "Chụp cận ly cà phê trứng vẽ hình xinh xắn trên bàn gỗ trầm.",
+                    "best_light": "09:00–11:30"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.8,
+                    "text": "Little HaNoi Egg Coffee in Ho Chi Minh City rated 4.9 out of 5 on Restaurant Guru: 1749 reviews by visitors, 30 photos. Explore menu , check opening hours.",
+                    "url": "https://restaurantguru.com/Little-Hanoi-Egg-Coffee-Ho-Chi-Minh-City"
+                  },
+                  {
+                    "author": "Tripadvisor",
+                    "source": "review_web",
+                    "rating": 4.8,
+                    "text": "Little HaNoi Egg Coffee , Ho Chi Minh City: See 690 unbiased reviews of Little HaNoi Egg Coffee , rated 4.9 of 5 on Tripadvisor and ranked #94 of 5,212 restaurants in Ho Chi Minh City.",
+                    "url": "https://www.tripadvisor.com/Restaurant_Review-g293925-d11827161-Reviews-Little_HaNoi_Egg_Coffee-Ho_Chi_Minh_City.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=10.768900,106.696800",
@@ -654,6 +952,38 @@
                 "viral_score": 0.92
               }
             ],
+            "photos": [
+              {
+                "url": "https://comtambaghien.online/assets/og.png",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Cơm Tấm Ba Ghiền",
+                "source_name": "Comtambaghien",
+                "source_url": "https://comtambaghien.online/menu/"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc mẹt cơm nhà & bánh xèo giòn trong con hẻm nhỏ",
+                "angle_tip": "Chụp top-down mâm đồ Việt bài trí mộc mạc với bánh xèo vàng giòn và cơm chiên trái thơm.",
+                "best_light": "12:00–13:15 trưa"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Ghiensaigon",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Điểm đặc biệt là menu khổ lớn được treo trên tường với hình ảnh minh họa và giá cả rõ ràng. Các món cơm tấm được đánh số từ 1 đến 6, giúp bạn dễ dàng chọn món mà không cần chờ nhân…",
+                "url": "https://ghiensaigon.com/com-tam-ba-ghien/"
+              },
+              {
+                "author": "Comtambaghien",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Thực đơn Cơm Tấm Ba Ghiền : 89 món cơm tấm, giá 5.000đ–369.000đ, chia 5 nhóm. Đặt online qua ShopeeFood, nhận hoàn tiền mỗi đơn qua HoanTien365.",
+                "url": "https://comtambaghien.online/menu/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=10.772800,106.698200",
             "website": "",
             "indoor": true
@@ -709,6 +1039,43 @@
                       "Quán local"
                     ],
                     "viral_score": 0.79
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Rice_vermicelli.jpg/960px-Rice_vermicelli.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế Bún",
+                    "source_name": "Wikipedia",
+                    "source_url": "https://vi.wikipedia.org/wiki/Bún"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Cận cảnh bàn đồ ăn nóng hổi (Bún thịt nướng chả giò đầy đủ)",
+                    "angle_tip": "Chụp góc 45° hoặc từ trên xuống (top-down) ngay khi bưng món tại Bún Thịt Nướng Kiều Bảo, zoom nhẹ 2x cho đồ ăn nổi khối.",
+                    "best_light": "Ánh sáng tự nhiên gần cửa / đèn vàng ấm buổi tối"
+                  },
+                  {
+                    "title": "Góc bảng hiệu & không khí quán địa phương",
+                    "angle_tip": "Chụp nhanh khoảnh khắc bếp đang chế biến hoặc bảng hiệu quán làm ảnh mở đầu story food-tour.",
+                    "best_light": "Lúc mới tới quán (trước giờ cao điểm đông khách)"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Food",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Đặt món Bún Thịt Nướng Kiều Bảo - Đề Thám trên beFood. Bún/Phở/Mỳ/Cháo. Xem menu , giá và chọn món. 4.9⭐ (13415 đánh giá).",
+                    "url": "https://food.be.com.vn/ho-chi-minh/bun-thit-nuong-kieu-bao-de-tham-6055"
+                  },
+                  {
+                    "author": "Shopeefood",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Xem menu & đặt món trực tuyến từ Bún Thịt Nướng Kiều Bảo - Đề Thám rất dễ dàng. Giao hàng tận nơi trong vòng ít phút.",
+                    "url": "https://shopeefood.vn/ho-chi-minh/bun-thit-nuong-kieu-bao-de-tham"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=10.774500,106.694100",
@@ -795,6 +1162,73 @@
                 "viral_score": 0.91
               }
             ],
+            "photos": [
+              {
+                "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-1-65fc173796579a57a185e89b.webp",
+                "kind": "space",
+                "caption": "Hình ảnh không gian phía ngoài của Sori Garden",
+                "source_name": "Spacet",
+                "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+              },
+              {
+                "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-2-65fc173896579a57a185e8a0.webp",
+                "kind": "space",
+                "caption": "Hình ảnh món đồ uống tại Sori Garden",
+                "source_name": "Spacet",
+                "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+              },
+              {
+                "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-3-65fc173896579a57a185e8a8.webp",
+                "kind": "space",
+                "caption": "Hình ảnh các món ăn của Sori Garden",
+                "source_name": "Spacet",
+                "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+              },
+              {
+                "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-4-65fc173996579a57a185e8b0.webp",
+                "kind": "space",
+                "caption": "Hình ảnh không gian bên trong quán Sori Garden",
+                "source_name": "Spacet",
+                "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+              },
+              {
+                "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-5-65fc173996579a57a185e8b5.webp",
+                "kind": "space",
+                "caption": "Hình ảnh không gian bên trong quán cà phê Sori Garden",
+                "source_name": "Spacet",
+                "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+              },
+              {
+                "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-6-65fc173996579a57a185e8c8.webp",
+                "kind": "space",
+                "caption": "Hình ảnh không gian bên trong khi “lên đèn” tại Sori Garden Quận 3",
+                "source_name": "Spacet",
+                "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc hành lang chung cư cũ Tôn Thất Đạm & ban công",
+                "angle_tip": "Chụp dọc hành lang cổ điển hoặc bên khung cửa sắt nhìn xuống phố Q.1.",
+                "best_light": "14:30–16:00 chiều"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Meetup",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Thực đơn tại Katinat Saigon Kafe đã trở thành một điểm nhấn đáng chú ý trong bức tranh ẩm thực đa dạng của Thành phố Hồ Chí Minh, thu hút một lượng lớn người yêu cà phê và những ai tìm…",
+                "url": "https://meetup.vn/menu/katinat-saigon-kafe-menu/"
+              },
+              {
+                "author": "Vietnammm",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Katinat , tên đầy đủ là Katinat Saigon Kafe, là chuỗi cà phê và trà sữa cao cấp thành lập năm 2016, lấy cảm hứng từ con đường Catinat của Sài Gòn xưa, nổi bật với gam màu xanh cổ vịt…",
+                "url": "https://vietnammm.com/katinat-review/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=10.771500,106.703900",
             "website": "",
             "indoor": true
@@ -850,6 +1284,30 @@
                       "Hidden hẻm"
                     ],
                     "viral_score": 0.91
+                  }
+                ],
+                "photos": [],
+                "photo_spots": [
+                  {
+                    "title": "Góc quầy pha cà phê trứng & ban công hẻm gỗ ấm",
+                    "angle_tip": "Chụp cận ly cà phê trứng vẽ hình xinh xắn trên bàn gỗ trầm.",
+                    "best_light": "09:00–11:30"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.8,
+                    "text": "Little HaNoi Egg Coffee in Ho Chi Minh City rated 4.9 out of 5 on Restaurant Guru: 1749 reviews by visitors, 30 photos. Explore menu , check opening hours.",
+                    "url": "https://restaurantguru.com/Little-Hanoi-Egg-Coffee-Ho-Chi-Minh-City"
+                  },
+                  {
+                    "author": "Tripadvisor",
+                    "source": "review_web",
+                    "rating": 4.8,
+                    "text": "Little HaNoi Egg Coffee , Ho Chi Minh City: See 690 unbiased reviews of Little HaNoi Egg Coffee , rated 4.9 of 5 on Tripadvisor and ranked #94 of 5,212 restaurants in Ho Chi Minh City.",
+                    "url": "https://www.tripadvisor.com/Restaurant_Review-g293925-d11827161-Reviews-Little_HaNoi_Egg_Coffee-Ho_Chi_Minh_City.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=10.768900,106.696800",
@@ -934,6 +1392,78 @@
                 "viral_score": 0.95
               }
             ],
+            "photos": [
+              {
+                "url": "https://static.vinwonders.com/production/ben-bach-dang-4.jpeg",
+                "kind": "space",
+                "caption": "Không gian xanh mát, thoáng đãng tại bến Bạch Đằng thích hợp cho du khách tản bộ",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/ben-bach-dang-sai-gon/"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/ben-bach-dang-1.jpeg",
+                "kind": "food",
+                "caption": "Bến Bạch Đằng là một trong những địa điểm du lịch nổi tiếng tại Thành phố Hồ Chí Minh",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/ben-bach-dang-sai-gon/"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bach_Dang_Quay_%2852681370568%29.jpg/960px-Bach_Dang_Quay_%2852681370568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "checkin",
+                "caption": "Bach Dang Quay (52681370568)",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Bach_Dang_Quay_(52681370568).jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bach_Dang_Quay_%2852681154979%29.jpg/960px-Bach_Dang_Quay_%2852681154979%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "checkin",
+                "caption": "Bach Dang Quay (52681154979)",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Bach_Dang_Quay_(52681154979).jpg"
+              },
+              {
+                "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2024/07/7FfeEtH4-trai-nghiem-sai-gon-watergo-23-1024x575.webp",
+                "kind": "food",
+                "caption": "ngắm nhìn cầu Thủ Thiêm bên thành phố Thủ Đức với diện mạo mới",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/gns-review-saigon-watergo/397085"
+              },
+              {
+                "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2024/07/trai-nghiem-sai-gon-watergo-9-1024x575.webp",
+                "kind": "space",
+                "caption": "Không gian bên trong tàu",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/gns-review-saigon-watergo/397085"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc boong tàu Waterbus ngắm hoàng hôn & Landmark 81",
+                "angle_tip": "Ngồi hàng ghế sát mạn tàu phía sau, chụp góc rộng 1x lấy trọn vệt sóng nước và tòa tháp dưới nền trời cam tím.",
+                "best_light": "17:05–17:50 (chuyến tàu 17h00)"
+              },
+              {
+                "title": "Góc công viên Bến Bạch Đằng ngắm cầu Ba Son lên đèn",
+                "angle_tip": "Chụp ngược về phía cầu Ba Son khi ánh đèn LED bắt đầu phản chiếu xuống mặt sông Sài Gòn.",
+                "best_light": "17:50–18:25"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Facebook",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "🌇 Ngắm hoàng hôn trên Waterbus là một trải nghiệm thú vị khi ghé thăm TP. Hồ Chí Minh. Xuất phát từ bến Bạch Đằng , tuyến buýt đường sông đưa du khách dọc theo sông Sài Gòn , đi qua…",
+                "url": "https://www.facebook.com/muongthanh.vn/videos/-ng%E1%BA%AFm-ho%C3%A0ng-h%C3%B4n-tr%C3%AAn-waterbus-l%C3%A0-m%E1%BB%99t-tr%E1%BA%A3i-nghi%E1%BB%87m-th%C3%BA-v%E1%BB%8B-khi-gh%C3%A9-th%C4%83m-tp-h%E1%BB%93-ch%C3%AD-m/2021030115941291/"
+              },
+              {
+                "author": "VinWonders",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Bến Bạch Đằng là một trong những địa điểm du lịch nổi tiếng tại Thành phố Hồ Chí Minh. Hãy cùng VinWonders tìm hiểu kinh nghiệm khám phá địa danh này từ A - Z qua bài viết dưới đây.",
+                "url": "https://vinwonders.com/vi/wonderpedia/news/ben-bach-dang-sai-gon/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=10.773600,106.706900",
             "website": "",
             "indoor": false
@@ -981,6 +1511,73 @@
                       "Chill chiều"
                     ],
                     "viral_score": 0.91
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-1-65fc173796579a57a185e89b.webp",
+                    "kind": "space",
+                    "caption": "Hình ảnh không gian phía ngoài của Sori Garden",
+                    "source_name": "Spacet",
+                    "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+                  },
+                  {
+                    "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-2-65fc173896579a57a185e8a0.webp",
+                    "kind": "space",
+                    "caption": "Hình ảnh món đồ uống tại Sori Garden",
+                    "source_name": "Spacet",
+                    "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+                  },
+                  {
+                    "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-3-65fc173896579a57a185e8a8.webp",
+                    "kind": "space",
+                    "caption": "Hình ảnh các món ăn của Sori Garden",
+                    "source_name": "Spacet",
+                    "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+                  },
+                  {
+                    "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-4-65fc173996579a57a185e8b0.webp",
+                    "kind": "space",
+                    "caption": "Hình ảnh không gian bên trong quán Sori Garden",
+                    "source_name": "Spacet",
+                    "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+                  },
+                  {
+                    "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-5-65fc173996579a57a185e8b5.webp",
+                    "kind": "space",
+                    "caption": "Hình ảnh không gian bên trong quán cà phê Sori Garden",
+                    "source_name": "Spacet",
+                    "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+                  },
+                  {
+                    "url": "https://spacet-release.s3.ap-southeast-1.amazonaws.com/img/blog/2024-03-21/review-khong-gian-va-do-uong-sori-garden-6-65fc173996579a57a185e8c8.webp",
+                    "kind": "space",
+                    "caption": "Hình ảnh không gian bên trong khi “lên đèn” tại Sori Garden Quận 3",
+                    "source_name": "Spacet",
+                    "source_url": "https://spacet.vn/blog/nguon-cam-hung/review-khong-gian-va-do-uong-sori-garden"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc hành lang chung cư cũ Tôn Thất Đạm & ban công",
+                    "angle_tip": "Chụp dọc hành lang cổ điển hoặc bên khung cửa sắt nhìn xuống phố Q.1.",
+                    "best_light": "14:30–16:00 chiều"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Meetup",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Thực đơn tại Katinat Saigon Kafe đã trở thành một điểm nhấn đáng chú ý trong bức tranh ẩm thực đa dạng của Thành phố Hồ Chí Minh, thu hút một lượng lớn người yêu cà phê và những ai tìm…",
+                    "url": "https://meetup.vn/menu/katinat-saigon-kafe-menu/"
+                  },
+                  {
+                    "author": "Vietnammm",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Katinat , tên đầy đủ là Katinat Saigon Kafe, là chuỗi cà phê và trà sữa cao cấp thành lập năm 2016, lấy cảm hứng từ con đường Catinat của Sài Gòn xưa, nổi bật với gam màu xanh cổ vịt…",
+                    "url": "https://vietnammm.com/katinat-review/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=10.771500,106.703900",
@@ -1068,6 +1665,38 @@
                 "viral_score": 0.9
               }
             ],
+            "photos": [
+              {
+                "url": "https://static.riviu.vn/image/2019/11/03/18a66a53ff04aeb85f3f9c0e0292a601_output.jpeg",
+                "kind": "space",
+                "caption": "Ảnh thực tế tại Ốc Đào Nguyễn Trãi",
+                "source_name": "Riviu",
+                "source_url": "https://riviu.vn/oc-dao"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc mâm cơm Việt truyền thống trong nhà gỗ cổ",
+                "angle_tip": "Chụp góc 45° dưới ánh đèn vàng ấm, nổi bật nồi thịt kho, tô canh chua và đĩa gỏi bưởi.",
+                "best_light": "18:45–20:00 tối"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Vietnammm",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Ốc Đào , Sài Gòn có gốc trong hẻm 212B Nguyễn Trãi , ốc tươi giòn, sốt độc quyền, món từ khoảng 50.000đ. Đạt 7,5/10, hợp lai rai; giá nhỉnh hơn quán ốc khác.",
+                "url": "https://vietnammm.com/oc-dao-sai-gon/"
+              },
+              {
+                "author": "Tripadvisor",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Nơi tốt nhất để có hải sản và chủ yếu là ốc trong thị trấn! Giá rẻ, dịch vụ tốt, hương vị chỗ ngồi thực sự tốt đẹp và ấm cúng!",
+                "url": "https://www.tripadvisor.com.vn/Restaurant_Review-g293925-d7061378-Reviews-Oc_Dao-Ho_Chi_Minh_City.html"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=10.779600,106.705100",
             "website": "",
             "indoor": true
@@ -1125,6 +1754,38 @@
                       "Hot TikTok"
                     ],
                     "viral_score": 0.92
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://comtambaghien.online/assets/og.png",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại Cơm Tấm Ba Ghiền",
+                    "source_name": "Comtambaghien",
+                    "source_url": "https://comtambaghien.online/menu/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc mẹt cơm nhà & bánh xèo giòn trong con hẻm nhỏ",
+                    "angle_tip": "Chụp top-down mâm đồ Việt bài trí mộc mạc với bánh xèo vàng giòn và cơm chiên trái thơm.",
+                    "best_light": "12:00–13:15 trưa"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Ghiensaigon",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Điểm đặc biệt là menu khổ lớn được treo trên tường với hình ảnh minh họa và giá cả rõ ràng. Các món cơm tấm được đánh số từ 1 đến 6, giúp bạn dễ dàng chọn món mà không cần chờ nhân…",
+                    "url": "https://ghiensaigon.com/com-tam-ba-ghien/"
+                  },
+                  {
+                    "author": "Comtambaghien",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Thực đơn Cơm Tấm Ba Ghiền : 89 món cơm tấm, giá 5.000đ–369.000đ, chia 5 nhóm. Đặt online qua ShopeeFood, nhận hoàn tiền mỗi đơn qua HoanTien365.",
+                    "url": "https://comtambaghien.online/menu/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=10.772800,106.698200",
@@ -1212,6 +1873,52 @@
                 "viral_score": 0.93
               }
             ],
+            "photos": [
+              {
+                "url": "https://ak-d.tripcdn.com/images/0ww2j120008ym4i9020EE_C_880_350_R5.jpg_.webp",
+                "kind": "food",
+                "caption": "Lê Thánh Tôn",
+                "source_name": "Vn",
+                "source_url": "https://vn.trip.com/travel-guide/destination/le-thanh-ton-2040085/"
+              },
+              {
+                "url": "https://ak-d.tripcdn.com/images/0ww2j120008ym4i9020EE_D_1180_558.jpg",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Phố Nhật Lê Thánh Tôn",
+                "source_name": "Vn",
+                "source_url": "https://vn.trip.com/travel-guide/destination/le-thanh-ton-2040085/"
+              },
+              {
+                "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMzMTU0L2Jsb2dzLzYzNDA4L2U0YTE4M2RmLTg3OTEtNDU0Ni1iYjliLTBhNGU0M2RlM2NiM18zMGJiY2EzMDExNGZlMzY3ZTc4OC5wbmciXSxbInAiLCJ0aHVtYiIsIjUwMHg1MDAiXV0.png?sha=70312f4581550763",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Japan Town Le Thanh Ton",
+                "source_name": "Lanytrip",
+                "source_url": "https://www.lanytrip.com/en/blogs/south-vietnam-attractions/ho-chi-minh-japan-town-guide"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc hẻm đèn lồng đỏ 15B Lê Thánh Tôn (Little Tokyo)",
+                "angle_tip": "Đứng đầu con hẻm nhỏ chụp sâu vào trong với hai hàng đèn lồng đỏ và bảng hiệu tiếng Nhật rực sáng.",
+                "best_light": "20:30–22:00 tối"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Tripadvisor",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "For the authentic \"Little Japan\" experience, head to the Le Thanh Ton neighborhood in District 1.",
+                "url": "https://www.tripadvisor.com/ShowUserReviews-g293925-d33316308-r1045897586-Saigon_Japan_Town-Ho_Chi_Minh_City.html"
+              },
+              {
+                "author": "Lanytrip",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Ho Chi Minh City ’ s Japan Town is also known as Saigon Japan Town , Little Japan or Little Tokyo.",
+                "url": "https://www.lanytrip.com/en/blogs/south-vietnam-attractions/ho-chi-minh-japan-town-guide"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=10.779100,106.704200",
             "website": "",
             "indoor": true
@@ -1268,6 +1975,78 @@
                     "viral_score": 0.95
                   }
                 ],
+                "photos": [
+                  {
+                    "url": "https://static.vinwonders.com/production/ben-bach-dang-4.jpeg",
+                    "kind": "space",
+                    "caption": "Không gian xanh mát, thoáng đãng tại bến Bạch Đằng thích hợp cho du khách tản bộ",
+                    "source_name": "VinWonders",
+                    "source_url": "https://vinwonders.com/vi/wonderpedia/news/ben-bach-dang-sai-gon/"
+                  },
+                  {
+                    "url": "https://static.vinwonders.com/production/ben-bach-dang-1.jpeg",
+                    "kind": "food",
+                    "caption": "Bến Bạch Đằng là một trong những địa điểm du lịch nổi tiếng tại Thành phố Hồ Chí Minh",
+                    "source_name": "VinWonders",
+                    "source_url": "https://vinwonders.com/vi/wonderpedia/news/ben-bach-dang-sai-gon/"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bach_Dang_Quay_%2852681370568%29.jpg/960px-Bach_Dang_Quay_%2852681370568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "checkin",
+                    "caption": "Bach Dang Quay (52681370568)",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Bach_Dang_Quay_(52681370568).jpg"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bach_Dang_Quay_%2852681154979%29.jpg/960px-Bach_Dang_Quay_%2852681154979%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "checkin",
+                    "caption": "Bach Dang Quay (52681154979)",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Bach_Dang_Quay_(52681154979).jpg"
+                  },
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2024/07/7FfeEtH4-trai-nghiem-sai-gon-watergo-23-1024x575.webp",
+                    "kind": "food",
+                    "caption": "ngắm nhìn cầu Thủ Thiêm bên thành phố Thủ Đức với diện mạo mới",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/gns-review-saigon-watergo/397085"
+                  },
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2024/07/trai-nghiem-sai-gon-watergo-9-1024x575.webp",
+                    "kind": "space",
+                    "caption": "Không gian bên trong tàu",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/gns-review-saigon-watergo/397085"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc boong tàu Waterbus ngắm hoàng hôn & Landmark 81",
+                    "angle_tip": "Ngồi hàng ghế sát mạn tàu phía sau, chụp góc rộng 1x lấy trọn vệt sóng nước và tòa tháp dưới nền trời cam tím.",
+                    "best_light": "17:05–17:50 (chuyến tàu 17h00)"
+                  },
+                  {
+                    "title": "Góc công viên Bến Bạch Đằng ngắm cầu Ba Son lên đèn",
+                    "angle_tip": "Chụp ngược về phía cầu Ba Son khi ánh đèn LED bắt đầu phản chiếu xuống mặt sông Sài Gòn.",
+                    "best_light": "17:50–18:25"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Facebook",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "🌇 Ngắm hoàng hôn trên Waterbus là một trải nghiệm thú vị khi ghé thăm TP. Hồ Chí Minh. Xuất phát từ bến Bạch Đằng , tuyến buýt đường sông đưa du khách dọc theo sông Sài Gòn , đi qua…",
+                    "url": "https://www.facebook.com/muongthanh.vn/videos/-ng%E1%BA%AFm-ho%C3%A0ng-h%C3%B4n-tr%C3%AAn-waterbus-l%C3%A0-m%E1%BB%99t-tr%E1%BA%A3i-nghi%E1%BB%87m-th%C3%BA-v%E1%BB%8B-khi-gh%C3%A9-th%C4%83m-tp-h%E1%BB%93-ch%C3%AD-m/2021030115941291/"
+                  },
+                  {
+                    "author": "VinWonders",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Bến Bạch Đằng là một trong những địa điểm du lịch nổi tiếng tại Thành phố Hồ Chí Minh. Hãy cùng VinWonders tìm hiểu kinh nghiệm khám phá địa danh này từ A - Z qua bài viết dưới đây.",
+                    "url": "https://vinwonders.com/vi/wonderpedia/news/ben-bach-dang-sai-gon/"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=10.773600,106.706900",
                 "website": "",
                 "indoor": false
@@ -1286,7 +2065,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T07:03:41.758099+00:00",
+      "timestamp": "2026-12-30T07:45:14.343485+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1295,7 +2074,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758102+00:00",
+      "timestamp": "2026-12-30T07:45:14.343490+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1304,7 +2083,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758103+00:00",
+      "timestamp": "2026-12-30T07:45:14.343496+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1313,7 +2092,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758105+00:00",
+      "timestamp": "2026-12-30T07:45:14.343498+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1322,12 +2101,21 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758106+00:00",
+      "timestamp": "2026-12-30T07:45:14.343499+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",
       "phase": "route",
       "message": "Hoàn thiện tuyến Tây → Đông siêu gọn, 6/7 chặng có thể đi bộ thong thả!",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-30T07:45:14.345962+00:00",
+      "agent": "Yuzu",
+      "role": "Media & Photo Scout",
+      "emoji": "📸",
+      "phase": "media",
+      "message": "Sưu tầm 35 ảnh thực tế (không gian, món ăn, menu, góc check-in), trích đoạn review & mẹo góc chụp nổi bật cho từng điểm dừng!",
       "detail": {}
     }
   ],
@@ -1335,7 +2123,8 @@
     "OpenStreetMap",
     "OSRM Routing",
     "TikTok / MXH Scout",
-    "PokoTrip Verified Gems"
+    "PokoTrip Verified Gems",
+    "Real Venue Photos (Review Web & Wikimedia)"
   ],
   "llm_provider_used": "curated_showcase"
 }

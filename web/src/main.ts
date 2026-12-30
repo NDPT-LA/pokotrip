@@ -12,6 +12,9 @@ import {
   type CafeStyle,
   type DayPlan,
   type MustTryItem,
+  type PhotoKind,
+  type PlaceCandidate,
+  type PlacePhoto,
   type StartScheduleMode,
   type StayStyle,
   type TimeOfDay,
@@ -32,10 +35,23 @@ interface AppState {
   stageMode: "map" | "island3d";
   selectedSlotId: string | null;
   openBackupSlots: Set<string>;
+  slotPhotoFilter: Record<string, "all" | PhotoKind>;
+  lightbox: {
+    placeName: string;
+    photos: PlacePhoto[];
+    index: number;
+  } | null;
   stampedMustTry: Set<string>;
   tourTimer: number | null;
   planningBusy: boolean;
 }
+
+const PHOTO_KIND_META: Record<PhotoKind, { emoji: string; label: string; cls: string }> = {
+  space: { emoji: "🏠", label: "Không gian", cls: "pk-space" },
+  food: { emoji: "🍜", label: "Món & Nước", cls: "pk-food" },
+  menu: { emoji: "📋", label: "Menu", cls: "pk-menu" },
+  checkin: { emoji: "📸", label: "Check-in", cls: "pk-checkin" },
+};
 
 function loadStampedItems(): Set<string> {
   try {
@@ -63,6 +79,8 @@ const state: AppState = {
   stageMode: "map",
   selectedSlotId: null,
   openBackupSlots: new Set(),
+  slotPhotoFilter: {},
+  lightbox: null,
   stampedMustTry: loadStampedItems(),
   tourTimer: null,
   planningBusy: false,
@@ -110,7 +128,7 @@ function mountShell(): void {
           </div>
           <button id="btn-tod" class="hud-pill" type="button" title="Đổi ánh sáng đảo 3D" style="display:none">🌤️ Sáng</button>
           <button id="btn-reset-cam" class="hud-pill" type="button">🎯 Xem toàn tuyến</button>
-          <button id="btn-open-crew" class="hud-pill" type="button">🐾 5 Agent</button>
+          <button id="btn-open-crew" class="hud-pill" type="button">🐾 6 Agent</button>
           <button id="btn-audio" class="hud-pill" type="button">🔊</button>
         </div>
 
@@ -147,7 +165,7 @@ function mountShell(): void {
     <div id="planner-modal" class="modal-backdrop">
       <div class="modal-card">
         <div class="modal-head">
-          <h2>✨ Triệu hồi 5 Agent lên lịch mới</h2>
+          <h2>✨ Triệu hồi 6 Agent lên lịch mới</h2>
           <button id="btn-close-planner" class="btn-close" type="button">✕</button>
         </div>
         <div id="static-mode-warning" class="static-notice" style="display:none">
@@ -296,10 +314,34 @@ function mountShell(): void {
     <div id="crew-modal" class="modal-backdrop">
       <div class="modal-card">
         <div class="modal-head">
-          <h2>🐾 Nhật ký làm việc của đội 5 Agent</h2>
+          <h2>🐾 Nhật ký làm việc của đội 6 Agent</h2>
           <button id="btn-close-crew" class="btn-close" type="button">✕</button>
         </div>
         <div id="crew-log-body" class="crew-console" style="max-height:58vh"></div>
+      </div>
+    </div>
+
+    <!-- Modal: Cozy Photo Lightbox -->
+    <div id="photo-lightbox" class="modal-backdrop lightbox-backdrop">
+      <div class="lightbox-card">
+        <div class="lightbox-head">
+          <div class="lightbox-title-wrap">
+            <span id="lb-kind-badge" class="photo-kind-pill pk-space">🏠 Không gian</span>
+            <h3 id="lb-place-name">Ảnh thực tế</h3>
+            <span id="lb-counter" class="lb-counter">1 / 1</span>
+          </div>
+          <button id="btn-close-lightbox" class="btn-close" type="button" aria-label="Đóng">✕</button>
+        </div>
+        <div class="lightbox-stage">
+          <button id="btn-lb-prev" class="lb-nav-btn prev" type="button" aria-label="Ảnh trước">◀</button>
+          <img id="lb-img" class="lb-img" alt="Ảnh thực tế địa điểm" referrerpolicy="no-referrer" />
+          <button id="btn-lb-next" class="lb-nav-btn next" type="button" aria-label="Ảnh tiếp theo">▶</button>
+        </div>
+        <div class="lightbox-meta">
+          <p id="lb-caption" class="lb-caption"></p>
+          <a id="lb-source-link" class="btn-link-map" href="#" target="_blank" rel="noopener noreferrer">🔗 Nguồn ảnh ↗</a>
+        </div>
+        <div id="lb-thumbs" class="lb-thumbs"></div>
       </div>
     </div>
   `;
@@ -542,6 +584,21 @@ function bindGlobalControls(): void {
   crewModal.addEventListener("click", (e) => {
     if (e.target === crewModal) crewModal.classList.remove("open");
   });
+
+  // Cozy Photo Lightbox Controls
+  const lbModal = document.getElementById("photo-lightbox")!;
+  document.getElementById("btn-close-lightbox")!.addEventListener("click", closeLightbox);
+  lbModal.addEventListener("click", (e) => {
+    if (e.target === lbModal) closeLightbox();
+  });
+  document.getElementById("btn-lb-prev")!.addEventListener("click", () => stepLightbox(-1));
+  document.getElementById("btn-lb-next")!.addEventListener("click", () => stepLightbox(1));
+  window.addEventListener("keydown", (e) => {
+    if (!state.lightbox) return;
+    if (e.key === "Escape") closeLightbox();
+    else if (e.key === "ArrowLeft") stepLightbox(-1);
+    else if (e.key === "ArrowRight") stepLightbox(1);
+  });
 }
 
 function getCurrentDay(): DayPlan | null {
@@ -700,6 +757,105 @@ function renderTimeline(): void {
       )
       .join("");
 
+    const photos = p.photos ?? [];
+    const photoSpots = p.photo_spots ?? [];
+    const reviews = p.review_highlights ?? [];
+    const activeFilter = state.slotPhotoFilter[slot.slot_id] ?? "all";
+    const filteredPhotos =
+      activeFilter === "all" ? photos : photos.filter((ph) => ph.kind === activeFilter);
+    const visiblePhotos = filteredPhotos.length > 0 ? filteredPhotos : photos;
+
+    const kindCounts: Record<PhotoKind, number> = { space: 0, food: 0, menu: 0, checkin: 0 };
+    for (const ph of photos) {
+      kindCounts[ph.kind] = (kindCounts[ph.kind] ?? 0) + 1;
+    }
+
+    const filterPillsHtml =
+      photos.length > 0
+        ? [
+            `<button type="button" class="photo-filter-btn ${activeFilter === "all" ? "active" : ""}" data-photo-filter-slot="${slot.slot_id}" data-photo-kind="all">🖼️ Tất cả (${photos.length})</button>`,
+            ...(["space", "food", "menu", "checkin"] as PhotoKind[])
+              .filter((k) => kindCounts[k] > 0)
+              .map((k) => {
+                const km = PHOTO_KIND_META[k];
+                return `<button type="button" class="photo-filter-btn ${activeFilter === k ? "active" : ""}" data-photo-filter-slot="${slot.slot_id}" data-photo-kind="${k}">${km.emoji} ${km.label} (${kindCounts[k]})</button>`;
+              }),
+          ].join("")
+        : "";
+
+    const photoStripHtml =
+      visiblePhotos.length > 0
+        ? `<div class="photo-gallery-block">
+            <div class="photo-filter-row">${filterPillsHtml}</div>
+            <div class="photo-strip">
+              ${visiblePhotos
+                .map((ph) => {
+                  const km = PHOTO_KIND_META[ph.kind];
+                  const origIdx = photos.indexOf(ph);
+                  return `
+                  <button type="button" class="photo-tile" data-open-lb-slot="${slot.slot_id}" data-open-lb-idx="${origIdx}" title="${escapeHtml(ph.caption || p.name)}">
+                    <img src="${escapeHtml(ph.url)}" data-raw-src="${escapeHtml(ph.url)}" alt="${escapeHtml(ph.caption || p.name)}" loading="lazy" referrerpolicy="no-referrer" />
+                    <span class="photo-kind-pill ${km.cls}">${km.emoji} ${km.label}</span>
+                    ${ph.caption ? `<span class="photo-cap">${escapeHtml(ph.caption)}</span>` : ""}
+                  </button>`;
+                })
+                .join("")}
+            </div>
+          </div>`
+        : "";
+
+    const photoSpotsHtml =
+      photoSpots.length > 0
+        ? `<div class="photo-spots-box">
+            <div class="photo-spots-head">📸 Góc chụp nổi bật & Mẹo check-in</div>
+            <ul class="photo-spots-list">
+              ${photoSpots
+                .slice(0, 3)
+                .map(
+                  (sp) => `
+                  <li>
+                    <div class="spot-title-row">
+                      <strong>${escapeHtml(sp.title)}</strong>
+                      ${sp.best_light ? `<span class="spot-light-pill">☀️ ${escapeHtml(sp.best_light)}</span>` : ""}
+                    </div>
+                    <p>${escapeHtml(sp.angle_tip)}</p>
+                  </li>`
+                )
+                .join("")}
+            </ul>
+          </div>`
+        : "";
+
+    const reviewsHtml =
+      reviews.length > 0
+        ? `<div class="review-box">
+            <div class="review-head">💬 Review thực tế từ khách đi trước</div>
+            ${reviews
+              .slice(0, 2)
+              .map(
+                (rv) => `
+                <div class="review-item">
+                  <div class="review-meta">
+                    <strong>${escapeHtml(rv.author)}</strong>
+                    ${rv.rating ? `<span class="review-stars">⭐ ${rv.rating.toFixed(1)}</span>` : ""}
+                    ${rv.url ? `<a href="${escapeHtml(rv.url)}" target="_blank" rel="noopener noreferrer">Xem bài ↗</a>` : ""}
+                  </div>
+                  <p>“${escapeHtml(rv.text)}”</p>
+                </div>`
+              )
+              .join("")}
+          </div>`
+        : "";
+
+    const quickMedia = buildQuickMediaLinks(p, trip.destination);
+    const compactThumbHtml =
+      photos.length > 0
+        ? `<div class="compact-thumb-wrap">
+            <img src="${escapeHtml(photos[0].url)}" data-raw-src="${escapeHtml(photos[0].url)}" alt="${escapeHtml(p.name)}" loading="lazy" referrerpolicy="no-referrer" />
+            <span class="compact-thumb-count">📷 ${photos.length}</span>
+          </div>`
+        : "";
+
     parts.push(`
       <article class="slot-card ${isActive ? "active" : "compact"}" data-slot-id="${slot.slot_id}">
         <div class="slot-top">
@@ -722,12 +878,17 @@ function renderTimeline(): void {
         ${
           !isActive
             ? `<div class="slot-compact-preview">
-                <span class="compact-dish">${escapeHtml(p.signature_items[0] || slot.why_picked)}</span>
-                <span class="compact-more">Xem chi tiết ▾</span>
+                <div class="compact-text-col">
+                  <span class="compact-dish">${escapeHtml(p.signature_items[0] || slot.why_picked)}</span>
+                  <span class="compact-more">${photos.length > 0 ? `Xem ${photos.length} ảnh thật & chi tiết ▾` : "Xem chi tiết ▾"}</span>
+                </div>
+                ${compactThumbHtml}
               </div>`
             : `
+            ${photoStripHtml}
             <p class="slot-why">${escapeHtml(slot.why_picked)}</p>
             <div class="sig-tags">${sigChips}</div>
+            ${photoSpotsHtml}
             ${
               slot.recommended_combo
                 ? `<div class="combo-box">
@@ -742,17 +903,24 @@ function renderTimeline(): void {
                   </div>`
                 : ""
             }
+            ${reviewsHtml}
             ${slot.insider_tip ? `<div class="slot-tip">💡 ${escapeHtml(slot.insider_tip)}</div>` : ""}
             ${slot.what_next_note ? `<div class="next-step-box">➡️ ${escapeHtml(slot.what_next_note)}</div>` : ""}
 
             <div class="slot-actions">
               <a class="btn-link-map" href="${escapeHtml(p.maps_url)}" target="_blank" rel="noopener noreferrer">
-                🗺️ Google Maps ↗
+                🗺️ Maps ↗
+              </a>
+              <a class="btn-link-media" href="${escapeHtml(quickMedia.menuSearchUrl)}" target="_blank" rel="noopener noreferrer">
+                📋 Menu ↗
+              </a>
+              <a class="btn-link-media" href="${escapeHtml(quickMedia.tiktokUrl)}" target="_blank" rel="noopener noreferrer">
+                🎵 Check-in ↗
               </a>
               ${
                 slot.backups.length > 0
                   ? `<button type="button" class="btn-toggle-backup" data-toggle-backup="${slot.slot_id}">
-                      🔄 Option thay thế (${slot.backups.length}) ${backupsOpen ? "▲" : "▼"}
+                      🔄 Đổi quán (${slot.backups.length}) ${backupsOpen ? "▲" : "▼"}
                     </button>`
                   : ""
               }
@@ -798,6 +966,34 @@ function renderTimeline(): void {
       if (target.closest("a") || target.closest("button")) return;
       const sid = card.dataset.slotId;
       if (sid) selectSlot(sid, false);
+    });
+  });
+
+  // Attach resilient image fallback handlers (live proxy retry -> clean hide if dead)
+  bindResilientImages(container);
+
+  // Bind photo category filter pills
+  container.querySelectorAll<HTMLButtonElement>("[data-photo-filter-slot]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const sid = btn.dataset.photoFilterSlot!;
+      const kind = (btn.dataset.photoKind ?? "all") as "all" | PhotoKind;
+      state.slotPhotoFilter[sid] = kind;
+      audio.playPop(620);
+      renderTimeline();
+    });
+  });
+
+  // Bind photo tile click -> open cozy lightbox!
+  container.querySelectorAll<HTMLButtonElement>("[data-open-lb-slot]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const sid = btn.dataset.openLbSlot!;
+      const idx = Number(btn.dataset.openLbIdx ?? 0);
+      const targetSlot = day.slots.find((s) => s.slot_id === sid);
+      if (targetSlot && (targetSlot.primary.photos?.length ?? 0) > 0) {
+        openLightbox(targetSlot.primary.name, targetSlot.primary.photos!, idx);
+      }
     });
   });
 
@@ -916,10 +1112,36 @@ function renderStopActionCard(day: DayPlan, slot: AgendaSlot): void {
       </div>`
     : `<div class="sac-next-row"><span>✨ <strong>Điểm cuối trong ngày!</strong> Nghỉ ngơi nạp pin sau ${escapeHtml(slot.end_time)}.</span></div>`;
 
-  document.getElementById("sac-body")!.innerHTML = `
+  const sacPhotos = p.photos ?? [];
+  const sacPhotoHtml =
+    sacPhotos.length > 0
+      ? `<div class="sac-photo-row">
+          ${sacPhotos
+            .slice(0, 4)
+            .map((ph, pIdx) => {
+              const km = PHOTO_KIND_META[ph.kind];
+              return `<button type="button" class="sac-photo-thumb" data-sac-lb-idx="${pIdx}" title="${escapeHtml(ph.caption || p.name)}">
+                <img src="${escapeHtml(ph.url)}" data-raw-src="${escapeHtml(ph.url)}" alt="${escapeHtml(ph.caption || p.name)}" loading="lazy" referrerpolicy="no-referrer" />
+                <span class="sac-photo-badge">${km.emoji}</span>
+              </button>`;
+            })
+            .join("")}
+        </div>`
+      : "";
+
+  const sacBodyEl = document.getElementById("sac-body")!;
+  sacBodyEl.innerHTML = `
+    ${sacPhotoHtml}
     <ul class="sac-todo-list">${todos.map((t) => `<li>${t}</li>`).join("")}</ul>
     ${nextHtml}
   `;
+  bindResilientImages(sacBodyEl);
+  sacBodyEl.querySelectorAll<HTMLButtonElement>("[data-sac-lb-idx]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.dataset.sacLbIdx ?? 0);
+      openLightbox(p.name, sacPhotos, idx);
+    });
+  });
 
   const dirBtn =
     slot.route_to_next
@@ -1121,7 +1343,7 @@ async function handleCreateTrip(): Promise<void> {
 
   state.planningBusy = true;
   submitBtn.disabled = true;
-  submitBtn.textContent = "🐾 Đội 5 Agent đang đi khảo sát thực tế...";
+  submitBtn.textContent = "🐾 Đội 6 Agent đang đi khảo sát thực tế...";
 
   const pushMsg = (ev: AgentEvent) => {
     const div = document.createElement("div");
@@ -1427,6 +1649,123 @@ async function loadTripById(tripId: string): Promise<void> {
   state.activeTab = "day";
   state.selectedSlotId = state.currentTrip.days[0]?.slots[0]?.slot_id ?? null;
   renderAllCurrentDay();
+}
+
+function cleanSearchTitle(name: string): string {
+  return name.split("/")[0].split("—")[0].replace(/\([^)]*\)/g, "").trim() || name;
+}
+
+function buildQuickMediaLinks(place: PlaceCandidate, destination: string): {
+  menuSearchUrl: string;
+  tiktokUrl: string;
+} {
+  const clean = cleanSearchTitle(place.name);
+  return {
+    menuSearchUrl: `https://www.google.com/search?tbm=isch&q=${encodeURIComponent(`${clean} ${destination} menu bảng giá`)}`,
+    tiktokUrl: `https://www.tiktok.com/search?q=${encodeURIComponent(`${clean} ${destination} review góc chụp`)}`,
+  };
+}
+
+function bindResilientImages(root: HTMLElement): void {
+  root.querySelectorAll<HTMLImageElement>("img[data-raw-src]").forEach((img) => {
+    img.addEventListener("error", () => {
+      const raw = img.dataset.rawSrc ?? "";
+      if (api.isLive && raw && img.dataset.proxyTried !== "1") {
+        img.dataset.proxyTried = "1";
+        img.src = `./api/image-proxy?url=${encodeURIComponent(raw)}`;
+        return;
+      }
+      // Hide broken tile gracefully so users never see ugly broken-image icons
+      const tile = img.closest<HTMLElement>(".photo-tile, .sac-photo-thumb, .compact-thumb-wrap");
+      if (tile) tile.style.display = "none";
+      else img.style.display = "none";
+    });
+  });
+}
+
+function openLightbox(placeName: string, photos: PlacePhoto[], index: number): void {
+  if (!photos.length) return;
+  state.lightbox = {
+    placeName,
+    photos,
+    index: Math.max(0, Math.min(photos.length - 1, index)),
+  };
+  renderLightbox();
+  document.getElementById("photo-lightbox")!.classList.add("open");
+  audio.playPop(660);
+}
+
+function closeLightbox(): void {
+  state.lightbox = null;
+  document.getElementById("photo-lightbox")!.classList.remove("open");
+}
+
+function stepLightbox(delta: number): void {
+  if (!state.lightbox || state.lightbox.photos.length <= 1) return;
+  const n = state.lightbox.photos.length;
+  state.lightbox.index = (state.lightbox.index + delta + n) % n;
+  audio.playPop(580);
+  renderLightbox();
+}
+
+function renderLightbox(): void {
+  const lb = state.lightbox;
+  if (!lb) return;
+  const ph = lb.photos[lb.index];
+  const km = PHOTO_KIND_META[ph.kind];
+
+  const badge = document.getElementById("lb-kind-badge")!;
+  badge.className = `photo-kind-pill ${km.cls}`;
+  badge.textContent = `${km.emoji} ${km.label}`;
+
+  document.getElementById("lb-place-name")!.textContent = lb.placeName;
+  document.getElementById("lb-counter")!.textContent = `${lb.index + 1} / ${lb.photos.length}`;
+
+  const imgEl = document.getElementById("lb-img") as HTMLImageElement;
+  imgEl.dataset.proxyTried = "0";
+  imgEl.onerror = () => {
+    if (api.isLive && imgEl.dataset.proxyTried !== "1") {
+      imgEl.dataset.proxyTried = "1";
+      imgEl.src = `./api/image-proxy?url=${encodeURIComponent(ph.url)}`;
+    }
+  };
+  imgEl.src = ph.url;
+  imgEl.alt = ph.caption || lb.placeName;
+
+  document.getElementById("lb-caption")!.textContent = ph.caption || `Ảnh thực tế tại ${lb.placeName}`;
+  const srcLink = document.getElementById("lb-source-link") as HTMLAnchorElement;
+  if (ph.source_url) {
+    srcLink.style.display = "inline-flex";
+    srcLink.href = ph.source_url;
+    srcLink.textContent = `🔗 ${ph.source_name || "Nguồn ảnh"} ↗`;
+  } else {
+    srcLink.style.display = "none";
+  }
+
+  const prevBtn = document.getElementById("btn-lb-prev") as HTMLButtonElement;
+  const nextBtn = document.getElementById("btn-lb-next") as HTMLButtonElement;
+  const showNav = lb.photos.length > 1;
+  prevBtn.style.display = showNav ? "grid" : "none";
+  nextBtn.style.display = showNav ? "grid" : "none";
+
+  const thumbsEl = document.getElementById("lb-thumbs")!;
+  thumbsEl.innerHTML = lb.photos
+    .map(
+      (item, idx) => `
+      <button type="button" class="lb-thumb ${idx === lb.index ? "active" : ""}" data-lb-jump="${idx}">
+        <img src="${escapeHtml(item.url)}" data-raw-src="${escapeHtml(item.url)}" alt="${escapeHtml(item.caption)}" referrerpolicy="no-referrer" />
+      </button>`
+    )
+    .join("");
+  bindResilientImages(thumbsEl);
+  thumbsEl.querySelectorAll<HTMLButtonElement>("[data-lb-jump]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (!state.lightbox) return;
+      state.lightbox.index = Number(btn.dataset.lbJump ?? 0);
+      audio.playPop(600);
+      renderLightbox();
+    });
+  });
 }
 
 function formatCount(n: number): string {

@@ -3,7 +3,7 @@
   "title": "Đà Lạt 2 Ngày: Săn Quán Hot & Tuyến Thẳng Không Vòng Ngược",
   "subtitle": "Từ Túi Mơ To xuôi Ga cổ, Hồ Xuân Hương tới Đồi Thông & Lẩu Gà Lá É — có sẵn option trú mưa!",
   "destination": "Đà Lạt",
-  "created_at": "2026-12-29T07:03:41.757497+00:00",
+  "created_at": "2026-12-30T07:45:14.342762+00:00",
   "center": {
     "destination": "Đà Lạt",
     "display_name": "Đà Lạt, Lâm Đồng, Việt Nam",
@@ -279,6 +279,64 @@
                 "viral_score": 0.95
               }
             ],
+            "photos": [
+              {
+                "url": "https://img.cnt.traveloka.com/tvlk/blog/2024/03/go-and-share-san-may-cau-dat-da-lat-10.webp",
+                "kind": "checkin",
+                "caption": "Cầu Gỗ Săn Mây Cầu Đất & Đồi Chè bình minh Đà Lạt",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/gns-san-may-cau-dat-da-lat/332321?utm_id=Pamlbfc2"
+              },
+              {
+                "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2024/03/go-and-share-san-may-cau-dat-da-lat-1-768x1024.webp",
+                "kind": "checkin",
+                "caption": "Cầu Gỗ Săn Mây Cầu Đất & Đồi Chè bình minh Đà Lạt",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/gns-san-may-cau-dat-da-lat/332321?utm_id=Pamlbfc2"
+              },
+              {
+                "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2024/03/go-and-share-san-may-cau-dat-da-lat-2-768x1024.webp",
+                "kind": "checkin",
+                "caption": "Cầu Gỗ Săn Mây Cầu Đất & Đồi Chè bình minh Đà Lạt",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/gns-san-may-cau-dat-da-lat/332321?utm_id=Pamlbfc2"
+              },
+              {
+                "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2024/03/go-and-share-san-may-cau-dat-da-lat-3-1024x768.webp",
+                "kind": "checkin",
+                "caption": "Cầu Gỗ Săn Mây Cầu Đất & Đồi Chè bình minh Đà Lạt",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/gns-san-may-cau-dat-da-lat/332321?utm_id=Pamlbfc2"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc cầu gỗ chữ S hướng thẳng biển mây",
+                "angle_tip": "Đứng giữa sàn gỗ quay nhẹ lưng về phía biển mây, chụp góc rộng 0.5x–1x từ trên dốc nhìn xuống để thấy trọn đường gỗ uốn lượn.",
+                "best_light": "05:15–05:55 bình minh ló dạng"
+              },
+              {
+                "title": "Góc cối xay gió & đồi chè Cầu Đất phía sau",
+                "angle_tip": "Chếch máy sang bên cánh quạt gió trắng nổi bật trên nền sương sớm và đồi chè xanh mướt.",
+                "best_light": "05:45–06:25 nắng xiên vàng ấm"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Newlifetravel",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Review chi tiết Cầu Gỗ săn mây Cầu Đất Đà Lạt – thiên đường bình minh, nơi săn mây lý tưởng, chụp ảnh “triệu like” cho giới trẻ.",
+                "url": "https://newlifetravel.vn/san-may-cau-go-da-lat/"
+              },
+              {
+                "author": "Pystravel",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Cầu gỗ săn mây Đà Lạt - Nơi sống ảo kỳ diệu mà du khách không nên bỏ qua. Hãy để PYS Travel dẫn bạn bước chân vào cổ tích thực tế, nơi mà thiên đường săn mây hiện lên ngay trước mắt…",
+                "url": "https://pystravel.vn/tin/17257-tour-san-may-cau-go.html"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.961200,108.484800",
             "website": "",
             "indoor": false
@@ -328,6 +386,50 @@
                     "viral_score": 0.97
                   }
                 ],
+                "photos": [
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/06/du-lich-da-lat-kham-pha-4-diem-cam-trai-ly-tuong-doi-thien-phuc-duc-6-1024x768.jpg",
+                    "kind": "checkin",
+                    "caption": "Góc check-in nổi bật tại Đồi Thiên Phúc Đức",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/doi-thien-phuc-duc-acc/237082"
+                  },
+                  {
+                    "url": "https://img.cnt.traveloka.com/tvlk/blog/2023/06/Sanmay-31.jpg",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại Đồi Thiên Phúc Đức",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/doi-thien-phuc-duc-acc/237082"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc cây thông cô đơn trên đỉnh đồi",
+                    "angle_tip": "Lùi xuống triền cỏ khoảng 5m, lấy trọn dáng cây thông nghiêng cùng biển mây trắng phủ thung lũng phía sau.",
+                    "best_light": "05:20–06:10 sáng sớm"
+                  },
+                  {
+                    "title": "Góc ngược sáng đón tia nắng xuyên rừng thông",
+                    "angle_tip": "Hạ độ sáng (-0.5 EV) chụp bóng dáng đứng trên sống đồi giữa lớp sương mù bảng lảng.",
+                    "best_light": "05:50–06:30 sáng"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Traveloka",
+                    "source": "review_web",
+                    "rating": 4.7,
+                    "text": "Đồi Thiên Phúc Đức là ngọn đồi khá cao và còn giữ nguyên được nét hoang sơ của thiên nhiên Đà Lạt . Tại đây bạn có thể chiêm ngưỡng được 2 cảnh sắc đẹp nhất trong ngày.",
+                    "url": "https://www.traveloka.com/vi-vn/explore/destination/doi-thien-phuc-duc-acc/237082"
+                  },
+                  {
+                    "author": "Lamdongtours",
+                    "source": "review_web",
+                    "rating": 4.7,
+                    "text": "Khám phá đồi Thiên Phúc Đức Đà Lạt : đường lên, thời điểm ngắm bình minh, góc chụp , chi phí và gợi ý lịch trình cho chuyến đi cùng nhóm bạn",
+                    "url": "https://lamdongtours.com/dia-diem-du-lich-da-lat/thien-nhien/doi-thien-phuc-duc/"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.978400,108.459600",
                 "website": "",
                 "indoor": false
@@ -372,6 +474,78 @@
                       "Đỡ đông hơn Cầu Đất"
                     ],
                     "viral_score": 0.91
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/01/doi-da-phu-da-lat-1.jpg",
+                    "kind": "food",
+                    "caption": "Đồi Đa Phú ở Đà Lạt",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/doi-da-phu-da-lat/193627"
+                  },
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/01/doi-da-phu-da-lat-2.jpg",
+                    "kind": "food",
+                    "caption": "Đồi Đa Phú buổi sáng",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/doi-da-phu-da-lat/193627"
+                  },
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/01/doi-da-phu-da-lat-3.jpg",
+                    "kind": "checkin",
+                    "caption": "Săn mây đồi Đa Phú",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/doi-da-phu-da-lat/193627"
+                  },
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/01/doi-da-phu-da-lat-4-1024x767.jpg",
+                    "kind": "checkin",
+                    "caption": "Bình minh ở đồi Đa Phú",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/doi-da-phu-da-lat/193627"
+                  },
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/01/doi-da-phu-da-lat-5-768x1024.jpg",
+                    "kind": "checkin",
+                    "caption": "Check-in đồi Đa Phú",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/doi-da-phu-da-lat/193627"
+                  },
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/01/doi-da-phu-da-lat-6-1024x776.jpg",
+                    "kind": "food",
+                    "caption": "Đồi Đa Phú thu hút nhiều bạn trẻ",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/doi-da-phu-da-lat/193627"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc đỉnh đồi Đa Phú nhìn toàn cảnh thung lũng mây",
+                    "angle_tip": "Chụp ngang góc rộng hướng về phía Đông Bắc khi mây còn dày kín thung lũng.",
+                    "best_light": "05:15–06:00 sáng"
+                  },
+                  {
+                    "title": "Góc lều cắm trại & rừng thông sớm",
+                    "angle_tip": "Chụp candid cầm ly cà phê nóng trước rừng thông sương sớm, tone ấm cực chill.",
+                    "best_light": "06:00–06:45 sáng"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Traveloka",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Đồi Đa Phú là địa điểm săn mây Đà Lạt cực kỳ lý tưởng và được rất nhiều bạn trẻ yêu thích. Với độ cao lý tưởng, du khách có thể ngắm nhìn toàn cảnh Đà Lạt tuyệt đẹp từ trên cao.",
+                    "url": "https://www.traveloka.com/vi-vn/explore/destination/doi-da-phu-da-lat/193627"
+                  },
+                  {
+                    "author": "Tiktok",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Đồi Đa Phú nổi tiếng với cảnh săn mây và bình minh, trong khi Đồi Container (hay còn gọi là đồi container hồng) lại nổi tiếng với các bức tường màu sắc rực rỡ để chụp ảnh .",
+                    "url": "https://www.tiktok.com/@hatrangnee/video/7692449281147505940"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.981200,108.426500",
@@ -458,6 +632,71 @@
                 "viral_score": 0.96
               }
             ],
+            "photos": [
+              {
+                "url": "https://static.vinwonders.com/production/tui-mo-to-2.jpg",
+                "kind": "space",
+                "caption": "Không gian hiên gỗ & view thung lũng tại Tiệm Cà Phê Túi Mơ To",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/review-tui-mo-to/"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/tui-mo-to-5.jpg",
+                "kind": "space",
+                "caption": "Góc sân vườn thoáng đãng nhìn xuống thung lũng Đà Lạt",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/review-tui-mo-to/"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/tui-mo-to-1.jpg",
+                "kind": "checkin",
+                "caption": "Góc nhà kính & vườn cúc họa mi check-in tại Túi Mơ To",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/review-tui-mo-to/"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/tui-mo-to-4.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn & đồ uống thực tế tại Túi Mơ To",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/review-tui-mo-to/"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/tui-mo-to-3.jpg",
+                "kind": "menu",
+                "caption": "Bảng hiệu & không gian thực đơn tại Túi Mơ To",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/review-tui-mo-to/"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc nhà kính giữa vườn cúc họa mi (iconic)",
+                "angle_tip": "Đứng ở lối đi gạch giữa vườn cúc, chụp hơi chếch 30° lấy trọn khung nhà kính gỗ và cánh hoa cúc trắng phía trước.",
+                "best_light": "06:45–08:30 sáng (nắng trong & cực vắng)"
+              },
+              {
+                "title": "Góc ban công gỗ ngắm thung lũng nhà lồng lên đèn",
+                "angle_tip": "Ngồi tựa lan can gỗ chụp 2x chân dung hướng ra thung lũng Trại Mát, đẹp nhất lúc nắng xiên chiều hoặc khi nhà kính lên đèn.",
+                "best_light": "16:30–17:45 chiều vàng"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Vietravel",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Tiệm cà phê Túi Mơ To là quán cà phê nổi tiếng tại Đà Lạt nhờ không gian hoài niệm, vườn hoa, căn nhà kính và tầm nhìn xuống thung lũng nhà lồng Trại Mát.",
+                "url": "https://travel.com.vn/tin-tuc-du-lich/tiem-ca-phe-tui-mo-v18538.aspx"
+              },
+              {
+                "author": "Tinhte Review",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Hy vọng những thông tin trên sẽ giúp bạn có thêm kinh nghiệm tham quan Tiệm Cà Phê Túi Mơ To và Nhà hàng Túi Mơ To Garden Restaurant, từ đó lên kế hoạch cho chuyến du lịch Đà Lạt trọn…",
+                "url": "https://tinhte.vn/thread/review-chi-tiet-quan-cafe-tui-mo-to-da-lat.4151736/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.958500,108.472800",
             "website": "",
             "indoor": false
@@ -517,6 +756,71 @@
                     "viral_score": 0.89
                   }
                 ],
+                "photos": [
+                  {
+                    "url": "https://cdn3.ivivu.com/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-o-da-lat-ivivu-2.jpg",
+                    "kind": "space",
+                    "caption": "Trần nhà cao tạo cho không gian quán rộng và thoáng. Ảnh: Là Việt Coffee",
+                    "source_name": "Ivivu",
+                    "source_url": "https://www.ivivu.com/blog/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-nguyen-chat-o-da-lat/"
+                  },
+                  {
+                    "url": "https://hdvlocal.com/cdn/shop/articles/La_Viet_Coffee.png?v=1695114309&width=1200",
+                    "kind": "food",
+                    "caption": "Review Là Việt Coffee - quán cafe chất lượng, đậm chất industry tại Đà Lạt",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/la-viet-coffee"
+                  },
+                  {
+                    "url": "https://cdn3.ivivu.com/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-o-da-lat-ivivu-3.jpeg",
+                    "kind": "checkin",
+                    "caption": "Không gian của quán khá lạ và đẹp tha hồ cho bạn chụp hình check in, sống ảo với bạn bè. Ảnh: goasia",
+                    "source_name": "Ivivu",
+                    "source_url": "https://www.ivivu.com/blog/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-nguyen-chat-o-da-lat/"
+                  },
+                  {
+                    "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/La_Viet_Coffee_1_600x600.jpg?v=1697710316",
+                    "kind": "food",
+                    "caption": "Là Việt Coffee",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/la-viet-coffee"
+                  },
+                  {
+                    "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/La_Viet_Coffee_2_600x600.jpg?v=1697710326",
+                    "kind": "food",
+                    "caption": "Là Việt Coffee",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/la-viet-coffee"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc xưởng rang gỗ & tường kính ánh sáng công nghiệp",
+                    "angle_tip": "Chụp góc 1x từ bàn dài trung tâm lấy chiều sâu khu rang cà phê và khung cửa sáng.",
+                    "best_light": "08:30–10:30 sáng"
+                  },
+                  {
+                    "title": "Flatlay ly Cold Brew Cầu Đất & túi hạt rang",
+                    "angle_tip": "Đặt ly thủy tinh trên mặt bàn gỗ mộc, chụp góc 45° rõ màu hổ phách của cà phê.",
+                    "best_light": "Cả ngày (trong nhà rộng rãi)"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Vietnammm",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Là Việt Coffee là quán cà phê theo mô hình công xưởng nổi tiếng ở Đà Lạt , với cơ sở chính tại 200 Nguyễn Công Trứ , phường 8, nơi khách vừa uống cà phê vừa xem trọn quy trình rang xay…",
+                    "url": "https://vietnammm.com/la-viet-coffee-da-lat/"
+                  },
+                  {
+                    "author": "Nangtrip",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Khám phá Là Việt Coffee tại 200 Nguyễn Công Trứ , Đà Lạt với không gian xanh mát, đồ uống đặc sản và giá cả hợp lý. Gợi ý điểm dừng chân lý tưởng cho du khách.",
+                    "url": "https://nangtrip.com/activities/la-viet-coffee"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.953200,108.442600",
                 "website": "",
                 "indoor": true
@@ -563,6 +867,78 @@
                       "Cozy"
                     ],
                     "viral_score": 0.92
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://img02.restaurantguru.com/c210-Cafe-Still-cafe-facade.jpg",
+                    "kind": "space",
+                    "caption": "Mặt tiền & không gian bên ngoài Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/ccb9-Cafe-Still-cafe-food.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c02a-Cafe-Still-cafe-meals.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cf70-Cafe-Still-cafe-hot-and-sour-soup.jpg",
+                    "kind": "food",
+                    "caption": "Hot and sour soup at Still Cafe",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c85b-Cafe-Still-cafe-dishes.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cc95-Cafe-Still-cafe-interior.jpg",
+                    "kind": "space",
+                    "caption": "Không gian bên trong Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc mặt tiền nhà gỗ & biển hiệu phong cách Ghibli",
+                    "angle_tip": "Đứng phía ngoài sân sỏi chụp vào hiên gỗ ấm cúng với cây xanh và bảng hiệu vải cute.",
+                    "best_light": "08:30–10:00 hoặc 15:00–16:30"
+                  },
+                  {
+                    "title": "Góc hiên cửa sổ gỗ & tiệm bánh mì",
+                    "angle_tip": "Ngồi tựa khung cửa gỗ bên trong nhìn ra sân nắng, chụp chân dung 2x tông màu film Nhật.",
+                    "best_light": "15:00–16:45 nắng xiên"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe in Dalat rated 4.9 out of 5 on Restaurant Guru: 3178 reviews by visitors, 51 photos. Explore menu , check opening hours.",
+                    "url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "author": "Cotrang",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe Đà Lạt là tổ hợp quán Cafe đầu tiên tại Đà Lạt , mang trong mình một Nhật Bản thu nhỏ độc đáo và rất xưa.",
+                    "url": "https://www.cotrang.org/still-cafe-da-lat-mot-nhat-ban-thu-nho-doc-dao-va-rat-xua-menu-review-n884.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
@@ -649,6 +1025,78 @@
                 "viral_score": 0.91
               }
             ],
+            "photos": [
+              {
+                "url": "https://img02.restaurantguru.com/c284-Restaurant-Banh-can-Le-interior.jpg",
+                "kind": "space",
+                "caption": "Không gian bên trong Bánh Căn Lệ Yersin",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-Can-Le-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/ca05-Restaurant-Banh-Can-Le-food.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Bánh Căn Lệ Yersin",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-Can-Le-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c7bf-Restaurant-Banh-Can-Le-meals.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Bánh Căn Lệ Yersin",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-Can-Le-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c0ea-Restaurant-Banh-can-Le-design.jpg",
+                "kind": "space",
+                "caption": "Không gian bên trong Bánh Căn Lệ Yersin",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-Can-Le-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c693-Restaurant-Banh-can-Le-food.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Bánh Căn Lệ Yersin",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-Can-Le-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c103-Banh-can-Le-Dalat-interior.jpg",
+                "kind": "space",
+                "caption": "Góc ngồi thực tế tại Bánh Căn Lệ Yersin",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-Can-Le-Dalat-Lam-Dong"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Cận cảnh lò đổ bánh căn đất nung bốc khói",
+                "angle_tip": "Chụp nhanh khoảnh khắc cô chủ mở nắp khuôn đất với bánh căn trứng lòng đào nóng hổi.",
+                "best_light": "07:30–09:00 sáng"
+              },
+              {
+                "title": "Top-down mẹt bánh căn + chén xíu mại mắm nêm",
+                "angle_tip": "Đặt đĩa bánh căn bên cạnh chén xíu mại có hành lá và ly sữa đậu nành, chụp 45° zoom 2x.",
+                "best_light": "Ngay khi dọn nóng lên bàn"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Godalat",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Ở Đà Lạt có rất nhiều chỗ bán bánh căn, nhưng nếu bạn muốn một quán chịu chơi về nhân và nước chấm, Bánh căn Lệ trong hẻm 27/44 đường Yersin là cái tên đáng nhớ.",
+                "url": "https://www.godalat.com.vn/bai-viet/banh-can-le-yersin-da-lat"
+              },
+              {
+                "author": "MIA.vn",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Là một món ăn sáng phổ biến của người Đà Lạt , bánh căn được làm từ bột gạo nguyên chất, nướng trực tiếp trên khuôn đất nung.",
+                "url": "https://mia.vn/cam-nang-du-lich/review-quan-banh-can-le-da-lat-18801"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.946200,108.456500",
             "website": "",
             "indoor": true
@@ -706,6 +1154,35 @@
                     "viral_score": 0.72
                   }
                 ],
+                "photos": [],
+                "photo_spots": [
+                  {
+                    "title": "Cận cảnh bàn đồ ăn nóng hổi (Phở tái nạm nước thanh)",
+                    "angle_tip": "Chụp góc 45° hoặc từ trên xuống (top-down) ngay khi bưng món tại Phở Bằng Nguyễn Văn Trỗi, zoom nhẹ 2x cho đồ ăn nổi khối.",
+                    "best_light": "Ánh sáng tự nhiên gần cửa / đèn vàng ấm buổi tối"
+                  },
+                  {
+                    "title": "Góc bảng hiệu & không khí quán địa phương",
+                    "angle_tip": "Chụp nhanh khoảnh khắc bếp đang chế biến hoặc bảng hiệu quán làm ảnh mở đầu story food-tour.",
+                    "best_light": "Lúc mới tới quán (trước giờ cao điểm đông khách)"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "All the guests like the menu that offers gorgeous Vietnamese cuisine at Phở Hiếu. Here visitors can delve deep into delicious dishes, and degust nicely cooked broth, pho noodles and…",
+                    "url": "https://restaurantguru.com/Pho-Hieu-Dalat-Lam-Dong-3"
+                  },
+                  {
+                    "author": "Ph-bng",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "At Phở BẰNG , a delightful culinary experience awaits with a menu rich in vibrant flavors and generous portions.",
+                    "url": "https://ph-bng.wheree.com/menu"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.944500,108.438400",
                 "website": "",
                 "indoor": true
@@ -750,6 +1227,66 @@
                       "Huyền thoại sáng sớm"
                     ],
                     "viral_score": 0.88
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://hdvlocal.com/cdn/shop/articles/Banh_Mi_Xiu_Mai_Hoang_Dieu.png?v=1703395301&width=1200",
+                    "kind": "food",
+                    "caption": "Review Quán Bánh Mì Xíu Mại Hoàng Diệu Quán - Bánh Mì Ngon Tại Đà Lạt",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+                  },
+                  {
+                    "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/Banh_Mi_Xiu_Mai_Hoang_Dieu_1_600x600.jpg?v=1702210988",
+                    "kind": "food",
+                    "caption": "Hoang Dieu Meatball Banh Mi",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+                  },
+                  {
+                    "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/Banh_Mi_Xiu_Mai_Hoang_Dieu_2_600x600.jpg?v=1702210993",
+                    "kind": "food",
+                    "caption": "Hoang Dieu Meatball Banh Mi",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+                  },
+                  {
+                    "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/Banh_Mi_Xiu_Mai_Hoang_Dieu_3_600x600.jpg?v=1702210998",
+                    "kind": "food",
+                    "caption": "Hoang Dieu Meatball Banh Mi",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+                  },
+                  {
+                    "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/Banh_Mi_Xiu_Mai_Hoang_Dieu_4_600x600.jpg?v=1702211005",
+                    "kind": "food",
+                    "caption": "Hoang Dieu Meatball Banh Mi",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc chén xíu mại da heo nóng hổi chấm bánh mì",
+                    "angle_tip": "Bẻ nửa ổ bánh mì giòn chấm ngập nước xíu mại đỏ cam, chụp cận 2x cực kích thích vị giác.",
+                    "best_light": "07:00–08:45 sáng"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Vietnammm",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Bánh mì xíu mại Hoàng Diệu — tên thật là quán Bé Linh — là hàng ăn sáng nổi tiếng tại số 26 và 37 đường Hoàng Diệu , phường 5, thành phố Đà Lạt , nổi bật với chén xíu mại chan nước hầm…",
+                    "url": "https://vietnammm.com/banh-mi-xiu-mai-hoang-dieu/"
+                  },
+                  {
+                    "author": "Agotourist",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Quán bánh mì xíu mại Hoàng Diệu được đánh giá là một trong 30 quán ăn ngon Đà Lạtthu hút đông đảo thực khách nhất.",
+                    "url": "https://agotourist.com/banh-mi-xiu-mai-hoang-dieu/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.939800,108.431900",
@@ -834,6 +1371,78 @@
                 "viral_score": 0.86
               }
             ],
+            "photos": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Da_Lat_train_station_37.jpg/960px-Da_Lat_train_station_37.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Ảnh thực tế Ga Đà Lạt",
+                "source_name": "Wikipedia",
+                "source_url": "https://vi.wikipedia.org/wiki/Ga_Đà_Lạt"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/ga-xe-lua-da-lat-1.jpg",
+                "kind": "food",
+                "caption": "Ga xe lửa ở Đà Lạt là công trình mang hơi hướng kiến trúc của Pháp",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/"
+              },
+              {
+                "url": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Thay%20Anh%20Traffic%20Tieng%20Viet/checkin%20da%20lat/nha-tho-con-ga-la-cong-trinh-kien-truc-co-kinh-mang-phong-cach-chau-au-noi-bat-giua-trung-tam-thanh.png",
+                "kind": "checkin",
+                "caption": "Nhà thờ Con Gà là công trình kiến trúc cổ kính mang phong cách châu Âu, nổi bật giữa trung tâm thành phố với t",
+                "source_name": "Vietnamairlines",
+                "source_url": "https://www.vietnamairlines.com/la/vi/plan-book/travel/travel-guide/check-in-da-lat"
+              },
+              {
+                "url": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Thay%20Anh%20Traffic%20Tieng%20Viet/checkin%20da%20lat/ga-da-lat-la-nha-ga-co-nhat-dong-duong-noi-bat-voi-kien-truc-mai-nhon-mau-vang-va-net-co-kinh-dac.png",
+                "kind": "checkin",
+                "caption": "Ga Đà Lạt là nhà ga cổ nhất Đông Dương, nổi bật với kiến trúc mái nhọn màu vàng và nét cổ kính đặc trưng của t",
+                "source_name": "Vietnamairlines",
+                "source_url": "https://www.vietnamairlines.com/la/vi/plan-book/travel/travel-guide/check-in-da-lat"
+              },
+              {
+                "url": "https://static.vinwonders.com/production/ga-xe-lua-da-lat-2.jpg",
+                "kind": "food",
+                "caption": "Ga Đà Lạt chủ yếu phục vụ hoạt động du lịch, tham quan của du khách",
+                "source_name": "VinWonders",
+                "source_url": "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/"
+              },
+              {
+                "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2022/09/dia-diem-check-in-da-lat-15.jpg",
+                "kind": "checkin",
+                "caption": "Ga Đà Lạt",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/dia-diem-check-in-da-lat/161353"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc mặt tiền 3 chóp mái tam giác Ga Đà Lạt",
+                "angle_tip": "Đứng giữa sân rộng phía trước nhà ga, chụp góc 1x đối xứng lấy trọn 3 đỉnh mái tượng trưng núi Langbiang.",
+                "best_light": "09:15–10:30 sáng nắng trong"
+              },
+              {
+                "title": "Góc toa tàu gỗ cổ & đường ray",
+                "angle_tip": "Đứng bên bậc lên xuống toa tàu hoặc nghiêng đầu qua ô cửa gỗ cổ, mặc đồ tone be/nâu/trắng rất ăn ảnh.",
+                "best_light": "09:30–10:45 hoặc 15:30–16:45"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Didaudalat",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Tổng hợp hình ảnh về Ga Đà lạt . Ga xe lửa Đà Lạt là ga đường sắt lâu đời nhất ở Việt Nam và Đông Dương.",
+                "url": "https://didaudalat.com/ga-da-lat/"
+              },
+              {
+                "author": "Facebook",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Ga Đà Lạt có kiến trúc rất đẹp, một trong những nhà ga đẹp nhất Đông Dương thời bấy giờ mà. Tuy chỉ còn hoạt động tuyến xe lửa đến Trại Mát thôi, nhưng bù lại, nơi này lại là địa điểm…",
+                "url": "https://www.facebook.com/gocdalat.vn/posts/top-9-%C4%91%E1%BB%8Ba-%C4%91i%E1%BB%83m-ch%E1%BB%A5p-%E1%BA%A3nh-%C4%91%E1%BA%B9p-t%E1%BA%A1i-%C4%91%C3%A0-l%E1%BA%A1t-1-ga-%C4%91%C3%A0-l%E1%BA%A1t-ga-%C4%91%C3%A0-l%E1%BA%A1t-c%C3%B3-ki%E1%BA%BFn-tr%C3%BAc-r%E1%BA%A5t-%C4%91%E1%BA%B9/2441329446143049/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.941900,108.454500",
             "website": "",
             "indoor": true
@@ -883,6 +1492,78 @@
                     "viral_score": 0.92
                   }
                 ],
+                "photos": [
+                  {
+                    "url": "https://img02.restaurantguru.com/c210-Cafe-Still-cafe-facade.jpg",
+                    "kind": "space",
+                    "caption": "Mặt tiền & không gian bên ngoài Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/ccb9-Cafe-Still-cafe-food.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c02a-Cafe-Still-cafe-meals.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cf70-Cafe-Still-cafe-hot-and-sour-soup.jpg",
+                    "kind": "food",
+                    "caption": "Hot and sour soup at Still Cafe",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c85b-Cafe-Still-cafe-dishes.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cc95-Cafe-Still-cafe-interior.jpg",
+                    "kind": "space",
+                    "caption": "Không gian bên trong Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc mặt tiền nhà gỗ & biển hiệu phong cách Ghibli",
+                    "angle_tip": "Đứng phía ngoài sân sỏi chụp vào hiên gỗ ấm cúng với cây xanh và bảng hiệu vải cute.",
+                    "best_light": "08:30–10:00 hoặc 15:00–16:30"
+                  },
+                  {
+                    "title": "Góc hiên cửa sổ gỗ & tiệm bánh mì",
+                    "angle_tip": "Ngồi tựa khung cửa gỗ bên trong nhìn ra sân nắng, chụp chân dung 2x tông màu film Nhật.",
+                    "best_light": "15:00–16:45 nắng xiên"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe in Dalat rated 4.9 out of 5 on Restaurant Guru: 3178 reviews by visitors, 51 photos. Explore menu , check opening hours.",
+                    "url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "author": "Cotrang",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe Đà Lạt là tổ hợp quán Cafe đầu tiên tại Đà Lạt , mang trong mình một Nhật Bản thu nhỏ độc đáo và rất xưa.",
+                    "url": "https://www.cotrang.org/still-cafe-da-lat-mot-nhat-ban-thu-nho-doc-dao-va-rat-xua-menu-review-n884.html"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
                 "website": "",
                 "indoor": true
@@ -927,6 +1608,78 @@
                       "Tuyến đường thẳng"
                     ],
                     "viral_score": 0.82
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ho_Xuan_Huong.png?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                    "kind": "space",
+                    "caption": "Ảnh thực tế Hồ Xuân Hương",
+                    "source_name": "Wikipedia",
+                    "source_url": "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng%2C_032016.jpg/960px-H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng%2C_032016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Hồ Xuân Hương, 032016",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Hồ_Xuân_Hương,_032016.jpg"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ph%C6%B0%E1%BB%9Dng_10%2C_Dalat%2C_L%C3%A2m_%C4%90%E1%BB%93ng%2C_Vietnam_-_panoramio_%281%29.jpg/960px-Ph%C6%B0%E1%BB%9Dng_10%2C_Dalat%2C_L%C3%A2m_%C4%90%E1%BB%93ng%2C_Vietnam_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Phường 10, Dalat, Lâm Đồng, Vietnam - panoramio (1)",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Phường_10,_Dalat,_Lâm_Đồng,_Vietnam_-_panoramio_(1).jpg"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Hố Xuân Hương ĐL - panoramio",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio.jpg"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%281%29.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Hố Xuân Hương ĐL - panoramio (1)",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio_(1).jpg"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%283%29.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Hố Xuân Hương ĐL - panoramio (3)",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio_(3).jpg"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc nụ hoa Atiso kính xanh Quảng Trường Lâm Viên",
+                    "angle_tip": "Chụp từ góc thấp hơi chéo bên bậc thang hướng lên khối kính nụ hoa và bầu trời xanh.",
+                    "best_light": "08:30–10:00 hoặc 16:00–17:30"
+                  },
+                  {
+                    "title": "Góc bờ Hồ Xuân Hương hàng thông phản chiếu",
+                    "angle_tip": "Chụp dọc lối đi ven hồ lúc mặt nước phẳng lặng có ánh nắng cuối chiều.",
+                    "best_light": "16:30–17:45 chiều"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "HoaDaLatTravel",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Kinh nghiệm đi Quảng trường Lâm Viên Đà Lạt 2026: giờ chụp ảnh , điểm hẹn, gửi xe, lịch sự kiện và cách chọn khách sạn gần quảng trường.",
+                    "url": "https://hoadalattravel.vn/dia-diem-du-lich/quang-truong-lam-vien-da-lat/"
+                  },
+                  {
+                    "author": "Vinpearl",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Tại Quảng trường Lâm Viên bạn có thể tham gia rất nhiều trò chơi và các hoạt động thú vị như thả diều, trượt patin, chơi ô tô đụng hoặc lê la các quán nước, quán bánh tráng nướng gần…",
+                    "url": "https://vinpearl.com/vi/quang-truong-lam-vien"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
@@ -1011,6 +1764,45 @@
                 "viral_score": 0.87
               }
             ],
+            "photos": [
+              {
+                "url": "https://cdn.langthangdalat.com/media/nem-nuong-ba-hung-JODiN0Wo-cover-1200x900.jpg",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Nem Nướng Bà Hùng",
+                "source_name": "Langthangdalat",
+                "source_url": "https://langthangdalat.com/en/places/nem-nuong-ba-hung/"
+              },
+              {
+                "url": "https://photos.sodiachi.com/locations/2051/img_2051_thumb_1793680036.webp",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Nem Nướng Bà Hùng",
+                "source_name": "Sodiachi",
+                "source_url": "https://sodiachi.com/bai-viet/review-nem-nuong-ba-hung-da-lat"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Mâm nem nướng cuốn bánh tráng & tương đậu nóng",
+                "angle_tip": "Sắp đầy đủ đĩa nem nướng vàng ươm, ram giòn, rau sống và chén tương chấm sệt rồi chụp góc 45°.",
+                "best_light": "11:30–13:00 trưa"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Foody",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "Sự thất vọng đầu tiên là về nem nướng , nem vừa nguội, vừa dở, vừa giống như không phải nướng mà là hấp.",
+                "url": "https://www.foody.vn/lam-dong/nem-nuong-ba-hung-phan-dinh-phung"
+              },
+              {
+                "author": "Thichdalat",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "Review chi tiết từ Thích Đà Lạt về quán nem nướng bà Hùng . Quán có 3 chi nhánh, ở đường Hoàng Văn Thụ, Phan Đình Phùng , Trần Hưng Đạo.",
+                "url": "https://thichdalat.net/nem-nuong-ba-hung/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.945000,108.436800",
             "website": "",
             "indoor": true
@@ -1068,6 +1860,73 @@
                     "viral_score": 0.85
                   }
                 ],
+                "photos": [
+                  {
+                    "url": "https://img02.restaurantguru.com/c1d1-Restaurant-Banh-uot-long-ga-dac-san-Da-lat-exterior.jpg",
+                    "kind": "space",
+                    "caption": "Mặt tiền & không gian bên ngoài Bánh Ướt Lòng Gà Long",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c2f1-Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City-food.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Bánh Ướt Lòng Gà Long",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c4ca-Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City-meals.jpg",
+                    "kind": "food",
+                    "caption": "Among different things one can find food and interior at Bánh ướt lòng gà (đặc sản Đà lạt)",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c377-Restaurant-Banh-uot-long-ga-dac-san-Da-lat-facade.jpg",
+                    "kind": "space",
+                    "caption": "Mặt tiền & không gian bên ngoài Bánh Ướt Lòng Gà Long",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cf04-Restaurant-Banh-uot-long-ga-dac-san-Da-lat-food.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Bánh Ướt Lòng Gà Long",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/ca67-Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City-exterior.jpg",
+                    "kind": "space",
+                    "caption": "Bánh ướt lòng gà (đặc sản Đà lạt) is distinguished by exterior and food",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Cận cảnh tô bánh ướt lòng gà trứng non đầy ắp",
+                    "angle_tip": "Gắp miếng lòng gà & trứng non nổi trên lớp bánh ướt nóng, thêm chén nước mắm ớt kế bên.",
+                    "best_light": "11:00–13:00"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "Bánh ướt lòng gà (đặc sản Đà lạt ) in Ho Chi Minh City rated 2.7 out of 5 on Restaurant Guru: 32 reviews by visitors, 36 photos. Explore menu , check opening hours.",
+                    "url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+                  },
+                  {
+                    "author": "HoaDaLatTravel",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "Bánh ướt lòng gà Đà Lạt là một trong những món ngon nổi tiếng, thu hút không chỉ khách du lịch mà còn được sự yêu thích của người dân địa phương.",
+                    "url": "https://hoadalattravel.vn/mon-ngon-da-lat/quan-banh-uot-long-ga-ngon-o-da-lat/"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943400,108.439100",
                 "website": "",
                 "indoor": true
@@ -1112,6 +1971,35 @@
                       "Ít phải chờ"
                     ],
                     "viral_score": 0.72
+                  }
+                ],
+                "photos": [],
+                "photo_spots": [
+                  {
+                    "title": "Cận cảnh bàn đồ ăn nóng hổi (Phở tái nạm nước thanh)",
+                    "angle_tip": "Chụp góc 45° hoặc từ trên xuống (top-down) ngay khi bưng món tại Phở Bằng Nguyễn Văn Trỗi, zoom nhẹ 2x cho đồ ăn nổi khối.",
+                    "best_light": "Ánh sáng tự nhiên gần cửa / đèn vàng ấm buổi tối"
+                  },
+                  {
+                    "title": "Góc bảng hiệu & không khí quán địa phương",
+                    "angle_tip": "Chụp nhanh khoảnh khắc bếp đang chế biến hoặc bảng hiệu quán làm ảnh mở đầu story food-tour.",
+                    "best_light": "Lúc mới tới quán (trước giờ cao điểm đông khách)"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "All the guests like the menu that offers gorgeous Vietnamese cuisine at Phở Hiếu. Here visitors can delve deep into delicious dishes, and degust nicely cooked broth, pho noodles and…",
+                    "url": "https://restaurantguru.com/Pho-Hieu-Dalat-Lam-Dong-3"
+                  },
+                  {
+                    "author": "Ph-bng",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "At Phở BẰNG , a delightful culinary experience awaits with a menu rich in vibrant flavors and generous portions.",
+                    "url": "https://ph-bng.wheree.com/menu"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.944500,108.438400",
@@ -1198,6 +2086,50 @@
                 "viral_score": 0.94
               }
             ],
+            "photos": [
+              {
+                "url": "https://img.restaurantguru.com/w550/h367/r0d4-Binh-Minh-Oi-Ca-Phe-Tiem-Ca-Phe-Binh-Minh-Oi-Da-Lat-interior.jpg",
+                "kind": "space",
+                "caption": "Ảnh thực tế tại Tiệm Cà Phê Bình Minh Ơi",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Tiem-ca-phe-Binh-Minh-Oi-Dalat-Lam-Dong/menu"
+              },
+              {
+                "url": "https://cdn.langthangdalat.com/media/tiem-ca-phe-binh-minh-oi-cover-1200x900.jpg",
+                "kind": "checkin",
+                "caption": "Ảnh thực tế tại Tiệm Cà Phê Bình Minh Ơi",
+                "source_name": "Langthangdalat",
+                "source_url": "https://langthangdalat.com/dia-diem/tiem-ca-phe-binh-minh-oi/"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc hiên gỗ tầng dưới nhìn thẳng thung lũng thông",
+                "angle_tip": "Ngồi ghế gỗ ngoài hiên hướng mắt ra đồi, chụp từ phía sau chéo 45° lấy cả người và thung lũng nắng vàng.",
+                "best_light": "14:45–16:30 nắng chiều cực mềm"
+              },
+              {
+                "title": "Góc khung cửa vòm & vườn hoa cúc trước sân",
+                "angle_tip": "Đứng gần lối bậc thang gỗ chụp lên lấy khung quán gỗ kiểu Đà Lạt cổ điển.",
+                "best_light": "15:00–16:15"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Lyoncoffee",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Tiệm cà phê Bình Minh Ơi , review đánh giá menu thực đơn của quán cafe nhỏ chuyên săn mây ngắm mặt trời mọc ở Đà Lạt .",
+                "url": "https://lyoncoffee.com.vn/tiem-ca-phe-binh-minh-oi/"
+              },
+              {
+                "author": "Vn",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Bạn đang lên kế hoạch dùng bữa tại Tiệm cà phê Bình Minh Ơi ở Đà Lạt ? Khám phá các thông tin chi tiết như địa chỉ, giờ mở cửa và hình ảnh món ăn trên Trip.com, nền tảng tra cứu thông…",
+                "url": "https://vn.trip.com/restaurant/vietnam/dalat/detail/tim-c-ph-bnh-minh-i-145047907/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.930600,108.458100",
             "website": "",
             "indoor": true
@@ -1257,6 +2189,78 @@
                     "viral_score": 0.92
                   }
                 ],
+                "photos": [
+                  {
+                    "url": "https://img02.restaurantguru.com/c210-Cafe-Still-cafe-facade.jpg",
+                    "kind": "space",
+                    "caption": "Mặt tiền & không gian bên ngoài Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/ccb9-Cafe-Still-cafe-food.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c02a-Cafe-Still-cafe-meals.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cf70-Cafe-Still-cafe-hot-and-sour-soup.jpg",
+                    "kind": "food",
+                    "caption": "Hot and sour soup at Still Cafe",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c85b-Cafe-Still-cafe-dishes.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cc95-Cafe-Still-cafe-interior.jpg",
+                    "kind": "space",
+                    "caption": "Không gian bên trong Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc mặt tiền nhà gỗ & biển hiệu phong cách Ghibli",
+                    "angle_tip": "Đứng phía ngoài sân sỏi chụp vào hiên gỗ ấm cúng với cây xanh và bảng hiệu vải cute.",
+                    "best_light": "08:30–10:00 hoặc 15:00–16:30"
+                  },
+                  {
+                    "title": "Góc hiên cửa sổ gỗ & tiệm bánh mì",
+                    "angle_tip": "Ngồi tựa khung cửa gỗ bên trong nhìn ra sân nắng, chụp chân dung 2x tông màu film Nhật.",
+                    "best_light": "15:00–16:45 nắng xiên"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe in Dalat rated 4.9 out of 5 on Restaurant Guru: 3178 reviews by visitors, 51 photos. Explore menu , check opening hours.",
+                    "url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "author": "Cotrang",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe Đà Lạt là tổ hợp quán Cafe đầu tiên tại Đà Lạt , mang trong mình một Nhật Bản thu nhỏ độc đáo và rất xưa.",
+                    "url": "https://www.cotrang.org/still-cafe-da-lat-mot-nhat-ban-thu-nho-doc-dao-va-rat-xua-menu-review-n884.html"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
                 "website": "",
                 "indoor": true
@@ -1303,6 +2307,71 @@
                       "Trong nhà rộng"
                     ],
                     "viral_score": 0.89
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://cdn3.ivivu.com/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-o-da-lat-ivivu-2.jpg",
+                    "kind": "space",
+                    "caption": "Trần nhà cao tạo cho không gian quán rộng và thoáng. Ảnh: Là Việt Coffee",
+                    "source_name": "Ivivu",
+                    "source_url": "https://www.ivivu.com/blog/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-nguyen-chat-o-da-lat/"
+                  },
+                  {
+                    "url": "https://hdvlocal.com/cdn/shop/articles/La_Viet_Coffee.png?v=1695114309&width=1200",
+                    "kind": "food",
+                    "caption": "Review Là Việt Coffee - quán cafe chất lượng, đậm chất industry tại Đà Lạt",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/la-viet-coffee"
+                  },
+                  {
+                    "url": "https://cdn3.ivivu.com/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-o-da-lat-ivivu-3.jpeg",
+                    "kind": "checkin",
+                    "caption": "Không gian của quán khá lạ và đẹp tha hồ cho bạn chụp hình check in, sống ảo với bạn bè. Ảnh: goasia",
+                    "source_name": "Ivivu",
+                    "source_url": "https://www.ivivu.com/blog/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-nguyen-chat-o-da-lat/"
+                  },
+                  {
+                    "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/La_Viet_Coffee_1_600x600.jpg?v=1697710316",
+                    "kind": "food",
+                    "caption": "Là Việt Coffee",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/la-viet-coffee"
+                  },
+                  {
+                    "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/La_Viet_Coffee_2_600x600.jpg?v=1697710326",
+                    "kind": "food",
+                    "caption": "Là Việt Coffee",
+                    "source_name": "Hdvlocal",
+                    "source_url": "https://hdvlocal.com/en/blogs/du-lich/la-viet-coffee"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc xưởng rang gỗ & tường kính ánh sáng công nghiệp",
+                    "angle_tip": "Chụp góc 1x từ bàn dài trung tâm lấy chiều sâu khu rang cà phê và khung cửa sáng.",
+                    "best_light": "08:30–10:30 sáng"
+                  },
+                  {
+                    "title": "Flatlay ly Cold Brew Cầu Đất & túi hạt rang",
+                    "angle_tip": "Đặt ly thủy tinh trên mặt bàn gỗ mộc, chụp góc 45° rõ màu hổ phách của cà phê.",
+                    "best_light": "Cả ngày (trong nhà rộng rãi)"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Vietnammm",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Là Việt Coffee là quán cà phê theo mô hình công xưởng nổi tiếng ở Đà Lạt , với cơ sở chính tại 200 Nguyễn Công Trứ , phường 8, nơi khách vừa uống cà phê vừa xem trọn quy trình rang xay…",
+                    "url": "https://vietnammm.com/la-viet-coffee-da-lat/"
+                  },
+                  {
+                    "author": "Nangtrip",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Khám phá Là Việt Coffee tại 200 Nguyễn Công Trứ , Đà Lạt với không gian xanh mát, đồ uống đặc sản và giá cả hợp lý. Gợi ý điểm dừng chân lý tưởng cho du khách.",
+                    "url": "https://nangtrip.com/activities/la-viet-coffee"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.953200,108.442600",
@@ -1389,6 +2458,64 @@
                 "viral_score": 0.93
               }
             ],
+            "photos": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Vietnam_-_panoramio_%2848%29.jpg/960px-Vietnam_-_panoramio_%2848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "checkin",
+                "caption": "Vietnam - panoramio (48)",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Vietnam_-_panoramio_(48).jpg"
+              },
+              {
+                "url": "https://img.cnt.traveloka.com/tvlk/blog/2023/11/gioi-thieu-doi-robin-da-lat-1170x780-1-1024x683.jpg?tr=q-75&tvlk-w=1170&tvlk-h=780",
+                "kind": "checkin",
+                "caption": "Góc check-in nổi bật tại Đồi Robin",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/activities/review-cap-treo-da-lat-trai-nghiem-dang-thu-tai-doi-robin/124013"
+              },
+              {
+                "url": "https://img.cnt.traveloka.com/tvlk/blog/2023/11/doi-robin-da-lat-o-dau-1170x780-1-1024x683.jpg?tr=q-75&tvlk-w=1170&tvlk-h=780",
+                "kind": "checkin",
+                "caption": "Góc check-in nổi bật tại Đồi Robin",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/activities/review-cap-treo-da-lat-trai-nghiem-dang-thu-tai-doi-robin/124013"
+              },
+              {
+                "url": "https://img.cnt.traveloka.com/tvlk/blog/2023/11/san-may-da-lat-o-doi-robin.jpg",
+                "kind": "checkin",
+                "caption": "Góc check-in nổi bật tại Đồi Robin",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/activities/review-cap-treo-da-lat-trai-nghiem-dang-thu-tai-doi-robin/124013"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc ban công đồi thông bắt trọn hoàng hôn đỏ rực",
+                "angle_tip": "Canh trước lúc mặt trời chạm đỉnh thông 15 phút, hạ sáng nhẹ (-0.3 EV) để giữ rõ tầng mây cam tím.",
+                "best_light": "17:05–17:50 (giờ vàng)"
+              },
+              {
+                "title": "Góc ngắm cáp treo & toàn cảnh Đà Lạt lên đèn",
+                "angle_tip": "Chụp thêm 1 tấm lúc 18:00 khi đèn thành phố bắt đầu lấp lánh dưới nền trời xanh tím.",
+                "best_light": "17:50–18:15 (blue hour)"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "HoaDaLatTravel",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Khám phá Đồi Robin Đà Lạt 2026: Cập nhật bảng giá vé cáp treo mới nhất và kinh nghiệm săn mây \"độc bản\" từ 05:00 sáng.",
+                "url": "https://hoadalattravel.vn/dia-diem-du-lich/doi-robin-da-lat/"
+              },
+              {
+                "author": "Traveloka",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Là một trong những địa điểm du lịch thu hút du khách thời gian gần đây, đồi Robin và hệ thống cáp treo Đà Lạt chắc chắn sẽ mang lại cho bạn những trải nghiệm vô cùng mới mẻ tại thành…",
+                "url": "https://www.traveloka.com/vi-vn/explore/activities/review-cap-treo-da-lat-trai-nghiem-dang-thu-tai-doi-robin/124013"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.922800,108.445500",
             "website": "",
             "indoor": false
@@ -1434,6 +2561,78 @@
                       "Tuyến đường thẳng"
                     ],
                     "viral_score": 0.82
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ho_Xuan_Huong.png?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                    "kind": "space",
+                    "caption": "Ảnh thực tế Hồ Xuân Hương",
+                    "source_name": "Wikipedia",
+                    "source_url": "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng%2C_032016.jpg/960px-H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng%2C_032016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Hồ Xuân Hương, 032016",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Hồ_Xuân_Hương,_032016.jpg"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ph%C6%B0%E1%BB%9Dng_10%2C_Dalat%2C_L%C3%A2m_%C4%90%E1%BB%93ng%2C_Vietnam_-_panoramio_%281%29.jpg/960px-Ph%C6%B0%E1%BB%9Dng_10%2C_Dalat%2C_L%C3%A2m_%C4%90%E1%BB%93ng%2C_Vietnam_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Phường 10, Dalat, Lâm Đồng, Vietnam - panoramio (1)",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Phường_10,_Dalat,_Lâm_Đồng,_Vietnam_-_panoramio_(1).jpg"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Hố Xuân Hương ĐL - panoramio",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio.jpg"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%281%29.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Hố Xuân Hương ĐL - panoramio (1)",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio_(1).jpg"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%283%29.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Hố Xuân Hương ĐL - panoramio (3)",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio_(3).jpg"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc nụ hoa Atiso kính xanh Quảng Trường Lâm Viên",
+                    "angle_tip": "Chụp từ góc thấp hơi chéo bên bậc thang hướng lên khối kính nụ hoa và bầu trời xanh.",
+                    "best_light": "08:30–10:00 hoặc 16:00–17:30"
+                  },
+                  {
+                    "title": "Góc bờ Hồ Xuân Hương hàng thông phản chiếu",
+                    "angle_tip": "Chụp dọc lối đi ven hồ lúc mặt nước phẳng lặng có ánh nắng cuối chiều.",
+                    "best_light": "16:30–17:45 chiều"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "HoaDaLatTravel",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Kinh nghiệm đi Quảng trường Lâm Viên Đà Lạt 2026: giờ chụp ảnh , điểm hẹn, gửi xe, lịch sự kiện và cách chọn khách sạn gần quảng trường.",
+                    "url": "https://hoadalattravel.vn/dia-diem-du-lich/quang-truong-lam-vien-da-lat/"
+                  },
+                  {
+                    "author": "Vinpearl",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Tại Quảng trường Lâm Viên bạn có thể tham gia rất nhiều trò chơi và các hoạt động thú vị như thả diều, trượt patin, chơi ô tô đụng hoặc lê la các quán nước, quán bánh tráng nướng gần…",
+                    "url": "https://vinpearl.com/vi/quang-truong-lam-vien"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
@@ -1520,6 +2719,66 @@
                 "viral_score": 0.92
               }
             ],
+            "photos": [
+              {
+                "url": "https://laugataongo10bis3-4dalat.com/assets/hero-lau.jpg",
+                "kind": "food",
+                "caption": "Nồi lẩu gà lá é nóng hổi tại Tao Ngộ Đà Lạt",
+                "source_name": "Laugataongo10bis3-4dalat",
+                "source_url": "https://laugataongo10bis3-4dalat.com/"
+              },
+              {
+                "url": "https://laugataongo10bis3-4dalat.com/assets/flatlay.jpg",
+                "kind": "food",
+                "caption": "Mâm lẩu gà lá é đầy đủ",
+                "source_name": "Laugataongo10bis3-4dalat",
+                "source_url": "https://laugataongo10bis3-4dalat.com/"
+              },
+              {
+                "url": "https://laugataongo10bis3-4dalat.com/assets/poster.jpg",
+                "kind": "food",
+                "caption": "Combo lẩu Tao Ngộ",
+                "source_name": "Laugataongo10bis3-4dalat",
+                "source_url": "https://laugataongo10bis3-4dalat.com/"
+              },
+              {
+                "url": "https://laugataongo10bis3-4dalat.com/assets/storefront-day.jpg",
+                "kind": "food",
+                "caption": "Quán Tao Ngộ ban ngày",
+                "source_name": "Laugataongo10bis3-4dalat",
+                "source_url": "https://laugataongo10bis3-4dalat.com/"
+              },
+              {
+                "url": "https://laugataongo10bis3-4dalat.com/assets/lau-ga-nguyen-con.jpg",
+                "kind": "food",
+                "caption": "Lẩu gà nguyên con với trứng non, ngọc kê",
+                "source_name": "Laugataongo10bis3-4dalat",
+                "source_url": "https://laugataongo10bis3-4dalat.com/"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc nồi lẩu gà lá é nghi ngút khói giữa trời lạnh",
+                "angle_tip": "Chụp cận lúc nước lẩu sôi bùng với lá é xanh mướt và măng tươi vàng ươm, bật chế độ chụp đêm nhẹ.",
+                "best_light": "18:30–20:00 tối"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Facebook",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Vậy thì một buổi liên hoan bên nồi lẩu gà lá é Tao Ngộ có thể là gợi ý đáng để cả nhóm tham khảo đấy!",
+                "url": "https://www.facebook.com/Laugalaetaongoquandalat0987845268/"
+              },
+              {
+                "author": "Facebook",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Quán ăn ngon Lẩu Gà Lá É Tao Ngộ quán Đà Lạt . Cũng từng đi du lịch ghé ăn rất ngon. Quán nhiệt tình nữa. Oke. 🌄 LƯU LẠI MỘT CHỖ NGỒI ẤM GIỮA ĐÀ LẠT NẮNG NHẸ Đà Lạt .",
+                "url": "https://www.facebook.com/people/Tao-Ng%E1%BB%99-Qu%C3%A1n-L%E1%BA%A9u-G%C3%A0-L%C3%A1-%C3%89-%C4%90%C3%A0-L%E1%BA%A1t/100065510048819/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.930100,108.445800",
             "website": "",
             "indoor": true
@@ -1575,6 +2834,66 @@
                       "View rừng thông tối"
                     ],
                     "viral_score": 0.9
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://www.cotrang.org/public/images/tin_dang/9/37_tiem-nuong-khoi-thong-da-lat-bk-39.jpg",
+                    "kind": "food",
+                    "caption": "Tiệm Nướng Khói Thông Đà Lạt - 19 Đặng Thái Thân",
+                    "source_name": "Cotrang",
+                    "source_url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
+                  },
+                  {
+                    "url": "https://www.cotrang.org/public/images/tin_dang/9/233_tiem-nuong-khoi-thong-da-lat-bk-7.jpg",
+                    "kind": "checkin",
+                    "caption": "Góc checkin tại Tiệm Nướng Khói Thông Đà Lạt",
+                    "source_name": "Cotrang",
+                    "source_url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
+                  },
+                  {
+                    "url": "https://img.restaurantguru.com/w550/h367/r3c7-Tiem-nuong-Khoi-Thong-interior.jpg",
+                    "kind": "space",
+                    "caption": "Ảnh thực tế tại Tiệm Nướng Khói Thông",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Tiem-nuong-Khoi-Thong-Dalat-Lam-Dong/menu"
+                  },
+                  {
+                    "url": "https://www.cotrang.org/public/images/tin_dang/9/159_tiem-nuong-khoi-thong-da-lat-bk-8.jpg",
+                    "kind": "checkin",
+                    "caption": "Góc checkin tại Tiệm Nướng Khói Thông Đà Lạt",
+                    "source_name": "Cotrang",
+                    "source_url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
+                  },
+                  {
+                    "url": "https://www.cotrang.org/public/images/tin_dang/9/294_tiem-nuong-khoi-thong-da-lat-bk-1.jpg",
+                    "kind": "food",
+                    "caption": "Tiệm Nướng Khói Thông - Đà Lạt",
+                    "source_name": "Cotrang",
+                    "source_url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc bàn nướng ngoài trời dưới dãy đèn dây vàng",
+                    "angle_tip": "Ngồi hàng ghế hướng đồi thông, chụp góc 1x lấy cả vỉ thịt xèo xèo lẫn background đèn vàng lung linh.",
+                    "best_light": "18:00–19:30 tối"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.7,
+                    "text": "The actual menu of the Tiệm nướng Khói Thông . Prices and visitors' opinions on dishes.",
+                    "url": "https://restaurantguru.com/Tiem-nuong-Khoi-Thong-Dalat-Lam-Dong/menu"
+                  },
+                  {
+                    "author": "Cotrang",
+                    "source": "review_web",
+                    "rating": 4.7,
+                    "text": "Tiệm Nướng Khói Thông là một trong những tiệm nướng đẹp và chill tại Đà Lạt với view nhìn ra đồi thông xanh mướt, tuyệt đẹp.",
+                    "url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.932400,108.451200",
@@ -1659,6 +2978,78 @@
                 "viral_score": 0.89
               }
             ],
+            "photos": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Blue_moon_%28tr%C4%83ng_xanh%29_in_Vietnam_Sep_1st_2012.jpg/960px-Blue_moon_%28tr%C4%83ng_xanh%29_in_Vietnam_Sep_1st_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Blue moon (trăng xanh) in Vietnam Sep 1st 2012",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Blue_moon_(trăng_xanh)_in_Vietnam_Sep_1st_2012.jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Qu%E1%BA%A3_b%C6%A1_b%C3%A1n_t%E1%BA%A1i_ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_Vietnam.JPG/960px-Qu%E1%BA%A3_b%C6%A1_b%C3%A1n_t%E1%BA%A1i_ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_Vietnam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Quả bơ bán tại chợ Đà Lạt, Vietnam",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Quả_bơ_bán_tại_chợ_Đà_Lạt,_Vietnam.JPG"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Atis%C3%B4_b%C3%A1n_t%E1%BA%A1i_ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_Vietnam.JPG/960px-Atis%C3%B4_b%C3%A1n_t%E1%BA%A1i_ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_Vietnam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Atisô bán tại chợ Đà Lạt, Vietnam",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Atisô_bán_tại_chợ_Đà_Lạt,_Vietnam.JPG"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Envy_Lounge_%5E_Bar_in_Dalat_-_panoramio.jpg/960px-Envy_Lounge_%5E_Bar_in_Dalat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Envy Lounge ^ Bar in Dalat - panoramio",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Envy_Lounge_^_Bar_in_Dalat_-_panoramio.jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Dalat_night_market_-_panoramio_%283%29.jpg/960px-Dalat_night_market_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Dalat night market - panoramio (3)",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio_(3).jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Da_Lat_1212-0793.jpg/960px-Da_Lat_1212-0793.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Da Lat 1212-0793",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Da_Lat_1212-0793.jpg"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc cầu thang Chợ Đêm Đà Lạt từ trên cao",
+                "angle_tip": "Đứng ở chiếu nghỉ bậc thang nhìn xuống biển đèn vàng & dòng người nhộn nhịp của chợ đêm.",
+                "best_light": "20:30–21:30 tối"
+              },
+              {
+                "title": "Góc ly sữa đậu nành nóng + bánh su kem phố Tăng Bạt Hổ",
+                "angle_tip": "Cầm ly sữa nóng bốc khói với background phố đêm mờ bokeh phía sau.",
+                "best_light": "20:45–22:00 tối"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Vietravel",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "Chợ đêm Đà Lạt có gì ngon? Review chi tiết các quán Sữa đậu nành & Bánh mì xíu mại \"gốc\" ngon trứ danh. Bỏ túi địa chỉ ăn uống chuẩn vị cùng Nam Thiên Travel.",
+                "url": "https://namthientravel.com.vn/cho-dem-da-lat-co-gi-ngon/"
+              },
+              {
+                "author": "Vietmaptravel",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "Để thưởng thức món ngon này, bạn hãy tham khảo top 8 quán sữa ngon có tiếng nhất mà Vietmaptravel gợi ý dưới đây nhé!",
+                "url": "https://vietmaptravel.vn/sua-dau-nanh-da-lat.html"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.942200,108.436900",
             "website": "",
             "indoor": true
@@ -1715,6 +3106,45 @@
                       "Chill tối"
                     ],
                     "viral_score": 0.86
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%282%29.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Hố Xuân Hương ĐL - panoramio (2)",
+                    "source_name": "Wikimedia Commons",
+                    "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio_(2).jpg"
+                  },
+                  {
+                    "url": "https://cdn.langthangdalat.com/media/le-coin-cocktail-bar-da-lat-vgn4vm4-cover-1200x900.jpg",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại Léon: The Professional Cocktail Bar",
+                    "source_name": "Langthangdalat",
+                    "source_url": "https://langthangdalat.com/dia-diem/le-coin-cocktail-bar-da-lat/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc quầy bar vintage ánh đèn hổ phách",
+                    "angle_tip": "Chụp chân dung ly signature cocktail cạnh ánh nến mờ, không dùng flash để giữ chất phim điện ảnh.",
+                    "best_light": "20:30–22:30 tối"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Vnguide",
+                    "source": "review_web",
+                    "rating": 4.8,
+                    "text": "Leon - The Professional , còn được biết với tên Xưởng Film Cũ Léon Bar , là quán bar cocktail ở số 278 Hai Bà Trưng, Đà Lạt .",
+                    "url": "https://vnguide.vn/restaurant/leon-the-professional"
+                  },
+                  {
+                    "author": "VnExpress",
+                    "source": "review_web",
+                    "rating": 4.8,
+                    "text": "Ở Léon , bạn có thể tìm thấy những đồ uống mang đậm dấu ấn của quán. Có thể kể đến cocktail Mathilda lấy tên từ nhân vật chính của bộ phim Léon : The Professional .",
+                    "url": "https://vnexpress.net/dem-da-lat-tai-quan-bar-dien-anh-4203434.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.941200,108.438800",
@@ -1789,6 +3219,66 @@
                 "viral_score": 0.88
               }
             ],
+            "photos": [
+              {
+                "url": "https://hdvlocal.com/cdn/shop/articles/Banh_Mi_Xiu_Mai_Hoang_Dieu.png?v=1703395301&width=1200",
+                "kind": "food",
+                "caption": "Review Quán Bánh Mì Xíu Mại Hoàng Diệu Quán - Bánh Mì Ngon Tại Đà Lạt",
+                "source_name": "Hdvlocal",
+                "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+              },
+              {
+                "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/Banh_Mi_Xiu_Mai_Hoang_Dieu_1_600x600.jpg?v=1702210988",
+                "kind": "food",
+                "caption": "Hoang Dieu Meatball Banh Mi",
+                "source_name": "Hdvlocal",
+                "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+              },
+              {
+                "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/Banh_Mi_Xiu_Mai_Hoang_Dieu_2_600x600.jpg?v=1702210993",
+                "kind": "food",
+                "caption": "Hoang Dieu Meatball Banh Mi",
+                "source_name": "Hdvlocal",
+                "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+              },
+              {
+                "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/Banh_Mi_Xiu_Mai_Hoang_Dieu_3_600x600.jpg?v=1702210998",
+                "kind": "food",
+                "caption": "Hoang Dieu Meatball Banh Mi",
+                "source_name": "Hdvlocal",
+                "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+              },
+              {
+                "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/Banh_Mi_Xiu_Mai_Hoang_Dieu_4_600x600.jpg?v=1702211005",
+                "kind": "food",
+                "caption": "Hoang Dieu Meatball Banh Mi",
+                "source_name": "Hdvlocal",
+                "source_url": "https://hdvlocal.com/en/blogs/du-lich/banh-mi-xiu-mai-hoang-dieu"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc chén xíu mại da heo nóng hổi chấm bánh mì",
+                "angle_tip": "Bẻ nửa ổ bánh mì giòn chấm ngập nước xíu mại đỏ cam, chụp cận 2x cực kích thích vị giác.",
+                "best_light": "07:00–08:45 sáng"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Vietnammm",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Bánh mì xíu mại Hoàng Diệu — tên thật là quán Bé Linh — là hàng ăn sáng nổi tiếng tại số 26 và 37 đường Hoàng Diệu , phường 5, thành phố Đà Lạt , nổi bật với chén xíu mại chan nước hầm…",
+                "url": "https://vietnammm.com/banh-mi-xiu-mai-hoang-dieu/"
+              },
+              {
+                "author": "Agotourist",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Quán bánh mì xíu mại Hoàng Diệu được đánh giá là một trong 30 quán ăn ngon Đà Lạtthu hút đông đảo thực khách nhất.",
+                "url": "https://agotourist.com/banh-mi-xiu-mai-hoang-dieu/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.939800,108.431900",
             "website": "",
             "indoor": true
@@ -1844,6 +3334,35 @@
                       "Ít phải chờ"
                     ],
                     "viral_score": 0.72
+                  }
+                ],
+                "photos": [],
+                "photo_spots": [
+                  {
+                    "title": "Cận cảnh bàn đồ ăn nóng hổi (Phở tái nạm nước thanh)",
+                    "angle_tip": "Chụp góc 45° hoặc từ trên xuống (top-down) ngay khi bưng món tại Phở Bằng Nguyễn Văn Trỗi, zoom nhẹ 2x cho đồ ăn nổi khối.",
+                    "best_light": "Ánh sáng tự nhiên gần cửa / đèn vàng ấm buổi tối"
+                  },
+                  {
+                    "title": "Góc bảng hiệu & không khí quán địa phương",
+                    "angle_tip": "Chụp nhanh khoảnh khắc bếp đang chế biến hoặc bảng hiệu quán làm ảnh mở đầu story food-tour.",
+                    "best_light": "Lúc mới tới quán (trước giờ cao điểm đông khách)"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "All the guests like the menu that offers gorgeous Vietnamese cuisine at Phở Hiếu. Here visitors can delve deep into delicious dishes, and degust nicely cooked broth, pho noodles and…",
+                    "url": "https://restaurantguru.com/Pho-Hieu-Dalat-Lam-Dong-3"
+                  },
+                  {
+                    "author": "Ph-bng",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "At Phở BẰNG , a delightful culinary experience awaits with a menu rich in vibrant flavors and generous portions.",
+                    "url": "https://ph-bng.wheree.com/menu"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.944500,108.438400",
@@ -1930,6 +3449,71 @@
                 "viral_score": 0.89
               }
             ],
+            "photos": [
+              {
+                "url": "https://cdn3.ivivu.com/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-o-da-lat-ivivu-2.jpg",
+                "kind": "space",
+                "caption": "Trần nhà cao tạo cho không gian quán rộng và thoáng. Ảnh: Là Việt Coffee",
+                "source_name": "Ivivu",
+                "source_url": "https://www.ivivu.com/blog/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-nguyen-chat-o-da-lat/"
+              },
+              {
+                "url": "https://hdvlocal.com/cdn/shop/articles/La_Viet_Coffee.png?v=1695114309&width=1200",
+                "kind": "food",
+                "caption": "Review Là Việt Coffee - quán cafe chất lượng, đậm chất industry tại Đà Lạt",
+                "source_name": "Hdvlocal",
+                "source_url": "https://hdvlocal.com/en/blogs/du-lich/la-viet-coffee"
+              },
+              {
+                "url": "https://cdn3.ivivu.com/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-o-da-lat-ivivu-3.jpeg",
+                "kind": "checkin",
+                "caption": "Không gian của quán khá lạ và đẹp tha hồ cho bạn chụp hình check in, sống ảo với bạn bè. Ảnh: goasia",
+                "source_name": "Ivivu",
+                "source_url": "https://www.ivivu.com/blog/2016/05/la-viet-coffee-diem-hen-ly-tuong-de-chup-choet-va-thuong-thuc-ca-phe-nguyen-chat-o-da-lat/"
+              },
+              {
+                "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/La_Viet_Coffee_1_600x600.jpg?v=1697710316",
+                "kind": "food",
+                "caption": "Là Việt Coffee",
+                "source_name": "Hdvlocal",
+                "source_url": "https://hdvlocal.com/en/blogs/du-lich/la-viet-coffee"
+              },
+              {
+                "url": "https://cdn.shopify.com/s/files/1/0275/9091/8282/files/La_Viet_Coffee_2_600x600.jpg?v=1697710326",
+                "kind": "food",
+                "caption": "Là Việt Coffee",
+                "source_name": "Hdvlocal",
+                "source_url": "https://hdvlocal.com/en/blogs/du-lich/la-viet-coffee"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc xưởng rang gỗ & tường kính ánh sáng công nghiệp",
+                "angle_tip": "Chụp góc 1x từ bàn dài trung tâm lấy chiều sâu khu rang cà phê và khung cửa sáng.",
+                "best_light": "08:30–10:30 sáng"
+              },
+              {
+                "title": "Flatlay ly Cold Brew Cầu Đất & túi hạt rang",
+                "angle_tip": "Đặt ly thủy tinh trên mặt bàn gỗ mộc, chụp góc 45° rõ màu hổ phách của cà phê.",
+                "best_light": "Cả ngày (trong nhà rộng rãi)"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Vietnammm",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Là Việt Coffee là quán cà phê theo mô hình công xưởng nổi tiếng ở Đà Lạt , với cơ sở chính tại 200 Nguyễn Công Trứ , phường 8, nơi khách vừa uống cà phê vừa xem trọn quy trình rang xay…",
+                "url": "https://vietnammm.com/la-viet-coffee-da-lat/"
+              },
+              {
+                "author": "Nangtrip",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Khám phá Là Việt Coffee tại 200 Nguyễn Công Trứ , Đà Lạt với không gian xanh mát, đồ uống đặc sản và giá cả hợp lý. Gợi ý điểm dừng chân lý tưởng cho du khách.",
+                "url": "https://nangtrip.com/activities/la-viet-coffee"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.953200,108.442600",
             "website": "",
             "indoor": true
@@ -1987,6 +3571,78 @@
                       "Cozy"
                     ],
                     "viral_score": 0.92
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://img02.restaurantguru.com/c210-Cafe-Still-cafe-facade.jpg",
+                    "kind": "space",
+                    "caption": "Mặt tiền & không gian bên ngoài Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/ccb9-Cafe-Still-cafe-food.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c02a-Cafe-Still-cafe-meals.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cf70-Cafe-Still-cafe-hot-and-sour-soup.jpg",
+                    "kind": "food",
+                    "caption": "Hot and sour soup at Still Cafe",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c85b-Cafe-Still-cafe-dishes.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cc95-Cafe-Still-cafe-interior.jpg",
+                    "kind": "space",
+                    "caption": "Không gian bên trong Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc mặt tiền nhà gỗ & biển hiệu phong cách Ghibli",
+                    "angle_tip": "Đứng phía ngoài sân sỏi chụp vào hiên gỗ ấm cúng với cây xanh và bảng hiệu vải cute.",
+                    "best_light": "08:30–10:00 hoặc 15:00–16:30"
+                  },
+                  {
+                    "title": "Góc hiên cửa sổ gỗ & tiệm bánh mì",
+                    "angle_tip": "Ngồi tựa khung cửa gỗ bên trong nhìn ra sân nắng, chụp chân dung 2x tông màu film Nhật.",
+                    "best_light": "15:00–16:45 nắng xiên"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe in Dalat rated 4.9 out of 5 on Restaurant Guru: 3178 reviews by visitors, 51 photos. Explore menu , check opening hours.",
+                    "url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "author": "Cotrang",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe Đà Lạt là tổ hợp quán Cafe đầu tiên tại Đà Lạt , mang trong mình một Nhật Bản thu nhỏ độc đáo và rất xưa.",
+                    "url": "https://www.cotrang.org/still-cafe-da-lat-mot-nhat-ban-thu-nho-doc-dao-va-rat-xua-menu-review-n884.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
@@ -2071,6 +3727,73 @@
                 "viral_score": 0.85
               }
             ],
+            "photos": [
+              {
+                "url": "https://img02.restaurantguru.com/c1d1-Restaurant-Banh-uot-long-ga-dac-san-Da-lat-exterior.jpg",
+                "kind": "space",
+                "caption": "Mặt tiền & không gian bên ngoài Bánh Ướt Lòng Gà Long",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c2f1-Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City-food.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Bánh Ướt Lòng Gà Long",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c4ca-Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City-meals.jpg",
+                "kind": "food",
+                "caption": "Among different things one can find food and interior at Bánh ướt lòng gà (đặc sản Đà lạt)",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c377-Restaurant-Banh-uot-long-ga-dac-san-Da-lat-facade.jpg",
+                "kind": "space",
+                "caption": "Mặt tiền & không gian bên ngoài Bánh Ướt Lòng Gà Long",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/cf04-Restaurant-Banh-uot-long-ga-dac-san-Da-lat-food.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Bánh Ướt Lòng Gà Long",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/ca67-Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City-exterior.jpg",
+                "kind": "space",
+                "caption": "Bánh ướt lòng gà (đặc sản Đà lạt) is distinguished by exterior and food",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Cận cảnh tô bánh ướt lòng gà trứng non đầy ắp",
+                "angle_tip": "Gắp miếng lòng gà & trứng non nổi trên lớp bánh ướt nóng, thêm chén nước mắm ớt kế bên.",
+                "best_light": "11:00–13:00"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "Bánh ướt lòng gà (đặc sản Đà lạt ) in Ho Chi Minh City rated 2.7 out of 5 on Restaurant Guru: 32 reviews by visitors, 36 photos. Explore menu , check opening hours.",
+                "url": "https://restaurantguru.com/Banh-uot-long-ga-dac-san-Da-lat-Ho-Chi-Minh-City"
+              },
+              {
+                "author": "HoaDaLatTravel",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "Bánh ướt lòng gà Đà Lạt là một trong những món ngon nổi tiếng, thu hút không chỉ khách du lịch mà còn được sự yêu thích của người dân địa phương.",
+                "url": "https://hoadalattravel.vn/mon-ngon-da-lat/quan-banh-uot-long-ga-ngon-o-da-lat/"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943400,108.439100",
             "website": "",
             "indoor": true
@@ -2126,6 +3849,45 @@
                       "Top Google Maps"
                     ],
                     "viral_score": 0.87
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://cdn.langthangdalat.com/media/nem-nuong-ba-hung-JODiN0Wo-cover-1200x900.jpg",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại Nem Nướng Bà Hùng",
+                    "source_name": "Langthangdalat",
+                    "source_url": "https://langthangdalat.com/en/places/nem-nuong-ba-hung/"
+                  },
+                  {
+                    "url": "https://photos.sodiachi.com/locations/2051/img_2051_thumb_1793680036.webp",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại Nem Nướng Bà Hùng",
+                    "source_name": "Sodiachi",
+                    "source_url": "https://sodiachi.com/bai-viet/review-nem-nuong-ba-hung-da-lat"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Mâm nem nướng cuốn bánh tráng & tương đậu nóng",
+                    "angle_tip": "Sắp đầy đủ đĩa nem nướng vàng ươm, ram giòn, rau sống và chén tương chấm sệt rồi chụp góc 45°.",
+                    "best_light": "11:30–13:00 trưa"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Foody",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "Sự thất vọng đầu tiên là về nem nướng , nem vừa nguội, vừa dở, vừa giống như không phải nướng mà là hấp.",
+                    "url": "https://www.foody.vn/lam-dong/nem-nuong-ba-hung-phan-dinh-phung"
+                  },
+                  {
+                    "author": "Thichdalat",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "Review chi tiết từ Thích Đà Lạt về quán nem nướng bà Hùng . Quán có 3 chi nhánh, ở đường Hoàng Văn Thụ, Phan Đình Phùng , Trần Hưng Đạo.",
+                    "url": "https://thichdalat.net/nem-nuong-ba-hung/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.945000,108.436800",
@@ -2210,6 +3972,78 @@
                 "viral_score": 0.82
               }
             ],
+            "photos": [
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ho_Xuan_Huong.png?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "kind": "space",
+                "caption": "Ảnh thực tế Hồ Xuân Hương",
+                "source_name": "Wikipedia",
+                "source_url": "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng%2C_032016.jpg/960px-H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng%2C_032016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Hồ Xuân Hương, 032016",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Hồ_Xuân_Hương,_032016.jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ph%C6%B0%E1%BB%9Dng_10%2C_Dalat%2C_L%C3%A2m_%C4%90%E1%BB%93ng%2C_Vietnam_-_panoramio_%281%29.jpg/960px-Ph%C6%B0%E1%BB%9Dng_10%2C_Dalat%2C_L%C3%A2m_%C4%90%E1%BB%93ng%2C_Vietnam_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Phường 10, Dalat, Lâm Đồng, Vietnam - panoramio (1)",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Phường_10,_Dalat,_Lâm_Đồng,_Vietnam_-_panoramio_(1).jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Hố Xuân Hương ĐL - panoramio",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio.jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%281%29.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Hố Xuân Hương ĐL - panoramio (1)",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio_(1).jpg"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%283%29.jpg/960px-H%E1%BB%91_Xu%C3%A2n_H%C6%B0%C6%A1ng_%C4%90L_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Hố Xuân Hương ĐL - panoramio (3)",
+                "source_name": "Wikimedia Commons",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Hố_Xuân_Hương_ĐL_-_panoramio_(3).jpg"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc nụ hoa Atiso kính xanh Quảng Trường Lâm Viên",
+                "angle_tip": "Chụp từ góc thấp hơi chéo bên bậc thang hướng lên khối kính nụ hoa và bầu trời xanh.",
+                "best_light": "08:30–10:00 hoặc 16:00–17:30"
+              },
+              {
+                "title": "Góc bờ Hồ Xuân Hương hàng thông phản chiếu",
+                "angle_tip": "Chụp dọc lối đi ven hồ lúc mặt nước phẳng lặng có ánh nắng cuối chiều.",
+                "best_light": "16:30–17:45 chiều"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "HoaDaLatTravel",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Kinh nghiệm đi Quảng trường Lâm Viên Đà Lạt 2026: giờ chụp ảnh , điểm hẹn, gửi xe, lịch sự kiện và cách chọn khách sạn gần quảng trường.",
+                "url": "https://hoadalattravel.vn/dia-diem-du-lich/quang-truong-lam-vien-da-lat/"
+              },
+              {
+                "author": "Vinpearl",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Tại Quảng trường Lâm Viên bạn có thể tham gia rất nhiều trò chơi và các hoạt động thú vị như thả diều, trượt patin, chơi ô tô đụng hoặc lê la các quán nước, quán bánh tráng nướng gần…",
+                "url": "https://vinpearl.com/vi/quang-truong-lam-vien"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.940800,108.445200",
             "website": "",
             "indoor": false
@@ -2257,6 +4091,78 @@
                       "Cozy"
                     ],
                     "viral_score": 0.92
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://img02.restaurantguru.com/c210-Cafe-Still-cafe-facade.jpg",
+                    "kind": "space",
+                    "caption": "Mặt tiền & không gian bên ngoài Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/ccb9-Cafe-Still-cafe-food.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c02a-Cafe-Still-cafe-meals.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cf70-Cafe-Still-cafe-hot-and-sour-soup.jpg",
+                    "kind": "food",
+                    "caption": "Hot and sour soup at Still Cafe",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/c85b-Cafe-Still-cafe-dishes.jpg",
+                    "kind": "food",
+                    "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "url": "https://img02.restaurantguru.com/cc95-Cafe-Still-cafe-interior.jpg",
+                    "kind": "space",
+                    "caption": "Không gian bên trong Still Cafe Nguyễn Trãi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc mặt tiền nhà gỗ & biển hiệu phong cách Ghibli",
+                    "angle_tip": "Đứng phía ngoài sân sỏi chụp vào hiên gỗ ấm cúng với cây xanh và bảng hiệu vải cute.",
+                    "best_light": "08:30–10:00 hoặc 15:00–16:30"
+                  },
+                  {
+                    "title": "Góc hiên cửa sổ gỗ & tiệm bánh mì",
+                    "angle_tip": "Ngồi tựa khung cửa gỗ bên trong nhìn ra sân nắng, chụp chân dung 2x tông màu film Nhật.",
+                    "best_light": "15:00–16:45 nắng xiên"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe in Dalat rated 4.9 out of 5 on Restaurant Guru: 3178 reviews by visitors, 51 photos. Explore menu , check opening hours.",
+                    "url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+                  },
+                  {
+                    "author": "Cotrang",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Still Cafe Đà Lạt là tổ hợp quán Cafe đầu tiên tại Đà Lạt , mang trong mình một Nhật Bản thu nhỏ độc đáo và rất xưa.",
+                    "url": "https://www.cotrang.org/still-cafe-da-lat-mot-nhat-ban-thu-nho-doc-dao-va-rat-xua-menu-review-n884.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
@@ -2343,6 +4249,78 @@
                 "viral_score": 0.92
               }
             ],
+            "photos": [
+              {
+                "url": "https://img02.restaurantguru.com/c210-Cafe-Still-cafe-facade.jpg",
+                "kind": "space",
+                "caption": "Mặt tiền & không gian bên ngoài Still Cafe Nguyễn Trãi",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/ccb9-Cafe-Still-cafe-food.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c02a-Cafe-Still-cafe-meals.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/cf70-Cafe-Still-cafe-hot-and-sour-soup.jpg",
+                "kind": "food",
+                "caption": "Hot and sour soup at Still Cafe",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/c85b-Cafe-Still-cafe-dishes.jpg",
+                "kind": "food",
+                "caption": "Đồ ăn thực tế tại Still Cafe Nguyễn Trãi",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+              },
+              {
+                "url": "https://img02.restaurantguru.com/cc95-Cafe-Still-cafe-interior.jpg",
+                "kind": "space",
+                "caption": "Không gian bên trong Still Cafe Nguyễn Trãi",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc mặt tiền nhà gỗ & biển hiệu phong cách Ghibli",
+                "angle_tip": "Đứng phía ngoài sân sỏi chụp vào hiên gỗ ấm cúng với cây xanh và bảng hiệu vải cute.",
+                "best_light": "08:30–10:00 hoặc 15:00–16:30"
+              },
+              {
+                "title": "Góc hiên cửa sổ gỗ & tiệm bánh mì",
+                "angle_tip": "Ngồi tựa khung cửa gỗ bên trong nhìn ra sân nắng, chụp chân dung 2x tông màu film Nhật.",
+                "best_light": "15:00–16:45 nắng xiên"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Still Cafe in Dalat rated 4.9 out of 5 on Restaurant Guru: 3178 reviews by visitors, 51 photos. Explore menu , check opening hours.",
+                "url": "https://restaurantguru.com/Still-cafe-Dalat-Lam-Dong"
+              },
+              {
+                "author": "Cotrang",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Still Cafe Đà Lạt là tổ hợp quán Cafe đầu tiên tại Đà Lạt , mang trong mình một Nhật Bản thu nhỏ độc đáo và rất xưa.",
+                "url": "https://www.cotrang.org/still-cafe-da-lat-mot-nhat-ban-thu-nho-doc-dao-va-rat-xua-menu-review-n884.html"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.943800,108.455200",
             "website": "",
             "indoor": true
@@ -2400,6 +4378,50 @@
                       "Acoustic"
                     ],
                     "viral_score": 0.94
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://img.restaurantguru.com/w550/h367/r0d4-Binh-Minh-Oi-Ca-Phe-Tiem-Ca-Phe-Binh-Minh-Oi-Da-Lat-interior.jpg",
+                    "kind": "space",
+                    "caption": "Ảnh thực tế tại Tiệm Cà Phê Bình Minh Ơi",
+                    "source_name": "RestaurantGuru",
+                    "source_url": "https://restaurantguru.com/Tiem-ca-phe-Binh-Minh-Oi-Dalat-Lam-Dong/menu"
+                  },
+                  {
+                    "url": "https://cdn.langthangdalat.com/media/tiem-ca-phe-binh-minh-oi-cover-1200x900.jpg",
+                    "kind": "checkin",
+                    "caption": "Ảnh thực tế tại Tiệm Cà Phê Bình Minh Ơi",
+                    "source_name": "Langthangdalat",
+                    "source_url": "https://langthangdalat.com/dia-diem/tiem-ca-phe-binh-minh-oi/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc hiên gỗ tầng dưới nhìn thẳng thung lũng thông",
+                    "angle_tip": "Ngồi ghế gỗ ngoài hiên hướng mắt ra đồi, chụp từ phía sau chéo 45° lấy cả người và thung lũng nắng vàng.",
+                    "best_light": "14:45–16:30 nắng chiều cực mềm"
+                  },
+                  {
+                    "title": "Góc khung cửa vòm & vườn hoa cúc trước sân",
+                    "angle_tip": "Đứng gần lối bậc thang gỗ chụp lên lấy khung quán gỗ kiểu Đà Lạt cổ điển.",
+                    "best_light": "15:00–16:15"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Lyoncoffee",
+                    "source": "review_web",
+                    "rating": 4.7,
+                    "text": "Tiệm cà phê Bình Minh Ơi , review đánh giá menu thực đơn của quán cafe nhỏ chuyên săn mây ngắm mặt trời mọc ở Đà Lạt .",
+                    "url": "https://lyoncoffee.com.vn/tiem-ca-phe-binh-minh-oi/"
+                  },
+                  {
+                    "author": "Vn",
+                    "source": "review_web",
+                    "rating": 4.7,
+                    "text": "Bạn đang lên kế hoạch dùng bữa tại Tiệm cà phê Bình Minh Ơi ở Đà Lạt ? Khám phá các thông tin chi tiết như địa chỉ, giờ mở cửa và hình ảnh món ăn trên Trip.com, nền tảng tra cứu thông…",
+                    "url": "https://vn.trip.com/restaurant/vietnam/dalat/detail/tim-c-ph-bnh-minh-i-145047907/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.930600,108.458100",
@@ -2484,6 +4506,66 @@
                 "viral_score": 0.9
               }
             ],
+            "photos": [
+              {
+                "url": "https://www.cotrang.org/public/images/tin_dang/9/37_tiem-nuong-khoi-thong-da-lat-bk-39.jpg",
+                "kind": "food",
+                "caption": "Tiệm Nướng Khói Thông Đà Lạt - 19 Đặng Thái Thân",
+                "source_name": "Cotrang",
+                "source_url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
+              },
+              {
+                "url": "https://www.cotrang.org/public/images/tin_dang/9/233_tiem-nuong-khoi-thong-da-lat-bk-7.jpg",
+                "kind": "checkin",
+                "caption": "Góc checkin tại Tiệm Nướng Khói Thông Đà Lạt",
+                "source_name": "Cotrang",
+                "source_url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
+              },
+              {
+                "url": "https://img.restaurantguru.com/w550/h367/r3c7-Tiem-nuong-Khoi-Thong-interior.jpg",
+                "kind": "space",
+                "caption": "Ảnh thực tế tại Tiệm Nướng Khói Thông",
+                "source_name": "RestaurantGuru",
+                "source_url": "https://restaurantguru.com/Tiem-nuong-Khoi-Thong-Dalat-Lam-Dong/menu"
+              },
+              {
+                "url": "https://www.cotrang.org/public/images/tin_dang/9/159_tiem-nuong-khoi-thong-da-lat-bk-8.jpg",
+                "kind": "checkin",
+                "caption": "Góc checkin tại Tiệm Nướng Khói Thông Đà Lạt",
+                "source_name": "Cotrang",
+                "source_url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
+              },
+              {
+                "url": "https://www.cotrang.org/public/images/tin_dang/9/294_tiem-nuong-khoi-thong-da-lat-bk-1.jpg",
+                "kind": "food",
+                "caption": "Tiệm Nướng Khói Thông - Đà Lạt",
+                "source_name": "Cotrang",
+                "source_url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc bàn nướng ngoài trời dưới dãy đèn dây vàng",
+                "angle_tip": "Ngồi hàng ghế hướng đồi thông, chụp góc 1x lấy cả vỉ thịt xèo xèo lẫn background đèn vàng lung linh.",
+                "best_light": "18:00–19:30 tối"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "The actual menu of the Tiệm nướng Khói Thông . Prices and visitors' opinions on dishes.",
+                "url": "https://restaurantguru.com/Tiem-nuong-Khoi-Thong-Dalat-Lam-Dong/menu"
+              },
+              {
+                "author": "Cotrang",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Tiệm Nướng Khói Thông là một trong những tiệm nướng đẹp và chill tại Đà Lạt với view nhìn ra đồi thông xanh mướt, tuyệt đẹp.",
+                "url": "https://www.cotrang.org/tiem-nuong-khoi-thong-da-lat-nham-nhi-mon-nuong-view-rung-thong-sieu-hit-hot-menu-review-n195.html"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=11.932400,108.451200",
             "website": "",
             "indoor": true
@@ -2543,6 +4625,66 @@
                     "viral_score": 0.92
                   }
                 ],
+                "photos": [
+                  {
+                    "url": "https://laugataongo10bis3-4dalat.com/assets/hero-lau.jpg",
+                    "kind": "food",
+                    "caption": "Nồi lẩu gà lá é nóng hổi tại Tao Ngộ Đà Lạt",
+                    "source_name": "Laugataongo10bis3-4dalat",
+                    "source_url": "https://laugataongo10bis3-4dalat.com/"
+                  },
+                  {
+                    "url": "https://laugataongo10bis3-4dalat.com/assets/flatlay.jpg",
+                    "kind": "food",
+                    "caption": "Mâm lẩu gà lá é đầy đủ",
+                    "source_name": "Laugataongo10bis3-4dalat",
+                    "source_url": "https://laugataongo10bis3-4dalat.com/"
+                  },
+                  {
+                    "url": "https://laugataongo10bis3-4dalat.com/assets/poster.jpg",
+                    "kind": "food",
+                    "caption": "Combo lẩu Tao Ngộ",
+                    "source_name": "Laugataongo10bis3-4dalat",
+                    "source_url": "https://laugataongo10bis3-4dalat.com/"
+                  },
+                  {
+                    "url": "https://laugataongo10bis3-4dalat.com/assets/storefront-day.jpg",
+                    "kind": "food",
+                    "caption": "Quán Tao Ngộ ban ngày",
+                    "source_name": "Laugataongo10bis3-4dalat",
+                    "source_url": "https://laugataongo10bis3-4dalat.com/"
+                  },
+                  {
+                    "url": "https://laugataongo10bis3-4dalat.com/assets/lau-ga-nguyen-con.jpg",
+                    "kind": "food",
+                    "caption": "Lẩu gà nguyên con với trứng non, ngọc kê",
+                    "source_name": "Laugataongo10bis3-4dalat",
+                    "source_url": "https://laugataongo10bis3-4dalat.com/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc nồi lẩu gà lá é nghi ngút khói giữa trời lạnh",
+                    "angle_tip": "Chụp cận lúc nước lẩu sôi bùng với lá é xanh mướt và măng tươi vàng ươm, bật chế độ chụp đêm nhẹ.",
+                    "best_light": "18:30–20:00 tối"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Facebook",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Vậy thì một buổi liên hoan bên nồi lẩu gà lá é Tao Ngộ có thể là gợi ý đáng để cả nhóm tham khảo đấy!",
+                    "url": "https://www.facebook.com/Laugalaetaongoquandalat0987845268/"
+                  },
+                  {
+                    "author": "Facebook",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Quán ăn ngon Lẩu Gà Lá É Tao Ngộ quán Đà Lạt . Cũng từng đi du lịch ghé ăn rất ngon. Quán nhiệt tình nữa. Oke. 🌄 LƯU LẠI MỘT CHỖ NGỒI ẤM GIỮA ĐÀ LẠT NẮNG NHẸ Đà Lạt .",
+                    "url": "https://www.facebook.com/people/Tao-Ng%E1%BB%99-Qu%C3%A1n-L%E1%BA%A9u-G%C3%A0-L%C3%A1-%C3%89-%C4%90%C3%A0-L%E1%BA%A1t/100065510048819/"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=11.930100,108.445800",
                 "website": "",
                 "indoor": true
@@ -2561,7 +4703,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T07:03:41.757231+00:00",
+      "timestamp": "2026-12-30T07:45:14.342499+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -2570,7 +4712,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.757489+00:00",
+      "timestamp": "2026-12-30T07:45:14.342753+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -2579,7 +4721,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.757492+00:00",
+      "timestamp": "2026-12-30T07:45:14.342755+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -2588,7 +4730,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.757493+00:00",
+      "timestamp": "2026-12-30T07:45:14.342757+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -2597,12 +4739,21 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.757494+00:00",
+      "timestamp": "2026-12-30T07:45:14.342758+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",
       "phase": "route",
       "message": "Tối ưu lộ trình tuyến tính Bắc → Nam đạt 95% độ thẳng, không phải chạy vòng lên vòng xuống!",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-30T07:45:14.345333+00:00",
+      "agent": "Yuzu",
+      "role": "Media & Photo Scout",
+      "emoji": "📸",
+      "phase": "media",
+      "message": "Sưu tầm 73 ảnh thực tế (không gian, món ăn, menu, góc check-in), trích đoạn review & mẹo góc chụp nổi bật cho từng điểm dừng!",
       "detail": {}
     }
   ],
@@ -2610,7 +4761,8 @@
     "OpenStreetMap",
     "OSRM Routing",
     "TikTok / MXH Scout",
-    "PokoTrip Verified Gems"
+    "PokoTrip Verified Gems",
+    "Real Venue Photos (Review Web & Wikimedia)"
   ],
   "llm_provider_used": "curated_showcase"
 }

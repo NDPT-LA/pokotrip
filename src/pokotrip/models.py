@@ -43,6 +43,30 @@ StayStyle = Literal["any", "none", "homestay", "hotel", "resort", "budget"]
 
 BudgetTier = Literal["flexible", "budget", "moderate", "treat", "custom"]
 
+PhotoKind = Literal["space", "food", "menu", "checkin"]
+
+
+class PlacePhoto(BaseModel):
+    url: str
+    kind: PhotoKind = "space"
+    caption: str = ""
+    source_name: str = ""
+    source_url: str = ""
+
+
+class PhotoSpot(BaseModel):
+    title: str               # e.g. "Góc nhà kính giữa vườn cúc họa mi"
+    angle_tip: str           # Where to stand & framing tip
+    best_light: str = ""     # e.g. "07:30–09:00 nắng sớm hoặc 16:45 đèn vàng"
+
+
+class ReviewHighlight(BaseModel):
+    author: str = "Review thực tế"
+    source: Literal["google_maps", "review_web", "tiktok", "curated"] = "review_web"
+    rating: float | None = Field(default=None, ge=0.0, le=5.0)
+    text: str
+    url: str = ""
+
 
 class MenuComboSuggestion(BaseModel):
     title: str               # e.g. "Combo chuẩn cho 2 người"
@@ -150,6 +174,9 @@ class PlaceCandidate(BaseModel):
     social_buzz_score: float = Field(default=0.0, ge=0.0, le=1.0)
     social_reason: str = ""
     social_signals: list[SocialSignal] = Field(default_factory=list)
+    photos: list[PlacePhoto] = Field(default_factory=list)
+    photo_spots: list[PhotoSpot] = Field(default_factory=list)
+    review_highlights: list[ReviewHighlight] = Field(default_factory=list)
     maps_url: str = ""
     website: str = ""
     indoor: bool = True

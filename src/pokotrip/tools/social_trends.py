@@ -11,10 +11,9 @@ import html
 import re
 from urllib.parse import parse_qs, unquote, urlparse
 
-import httpx
-
 from pokotrip.config import Settings
 from pokotrip.models import SocialSignal
+from pokotrip.tools.http_utils import make_async_client
 
 LINK_RE = re.compile(
     r'<a[^>]+class="result__a"[^>]+href="(?P<href>[^"]+)"[^>]*>(?P<title>.*?)</a>',
@@ -126,7 +125,7 @@ async def scout_social_trends(
     signals: list[SocialSignal] = []
     seen_urls: set[str] = set()
 
-    async with httpx.AsyncClient(
+    async with make_async_client(
         timeout=min(settings.http_timeout_seconds, 10.0),
         headers=headers,
         follow_redirects=True,
@@ -137,22 +136,39 @@ async def scout_social_trends(
                     "https://html.duckduckgo.com/html/",
                     data={"q": q},
                 )
-                if resp.status_code != 200:
-                    continue
-                body = resp.text
-                links = list(LINK_RE.finditer(body))
-                snippets = list(SNIPPET_RE.finditer(body))
-                for idx, match in enumerate(links[:6]):
-                    url = _unwrap_ddg_url(match.group("href"))
-                    if not url or url in seen_urls:
+                items: list[tuple[str, str, str]] = []
+                if resp.status_code == 200:
+                    body = resp.text
+                    links = list(LINK_RE.finditer(body))
+                    snippets = list(SNIPPET_RE.finditer(body))
+                    for idx, match in enumerate(links[:6]):
+                        u = _unwrap_ddg_url(match.group("href"))
+                        t = _clean_html(match.group("title"))
+                        sn = ""
+                        if idx < len(snippets):
+                            sn = _clean_html(
+                                snippets[idx].group("snippet") or snippets[idx].group("snippet2") or ""
+                            )
+                        items.append((u, t, sn))
+
+                # Yahoo organic fallback if DDG throttles with 202 / empty links
+                if not items:
+                    yr = await client.get("https://search.yahoo.com/search", params={"p": q})
+                    if yr.status_code == 200:
+                        for blk in re.split(r'<div[^>]+class="[^"]*\bdd\s+algo\b[^"]*"', yr.text, flags=re.I)[1:7]:
+                            ru_m = re.search(r'RU=(https?%3a%2f%2f[^/"]+)', blk, re.I)
+                            u = unquote(ru_m.group(1)) if ru_m else ""
+                            tm = re.search(r"<h3[^>]*>(.*?)</h3>", blk, re.I | re.S)
+                            t = _clean_html(tm.group(1)) if tm else ""
+                            sm = re.search(r'<div[^>]+class="[^"]*compText[^"]*"[^>]*>(.*?)</div>', blk, re.I | re.S)
+                            sn = _clean_html(sm.group(1)) if sm else ""
+                            if u:
+                                items.append((u, t, sn))
+
+                for url, title, snippet in items:
+                    if not url or url in seen_urls or "ad_domain=" in url.lower():
                         continue
                     seen_urls.add(url)
-                    title = _clean_html(match.group("title"))
-                    snippet = ""
-                    if idx < len(snippets):
-                        snippet = _clean_html(
-                            snippets[idx].group("snippet") or snippets[idx].group("snippet2") or ""
-                        )
                     platform = _detect_platform(url, title)
                     combined = f"{title} {snippet}"
                     buzz_tags = _extract_buzz_tags(combined)

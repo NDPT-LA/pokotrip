@@ -13,6 +13,8 @@ from pokotrip.config import Settings
 from pokotrip.models import AgendaSlot, DayPlan, PlaceCandidate, TripRequest
 from pokotrip.seed_trips import build_showcase_trips
 from pokotrip.store import TripStore
+from pokotrip.tools.http_utils import is_safe_public_http_url
+from pokotrip.tools.media_scout import build_fallback_photo_spots, classify_photo_kind
 
 
 def _mk_place(pid: str, cat: str, lat: float, lon: float) -> PlaceCandidate:
@@ -85,6 +87,8 @@ def test_showcase_trips_have_high_linearity_and_backups() -> None:
                 assert -0.9 <= slot.island_x <= 0.9
                 assert -0.9 <= slot.island_z <= 0.9
                 assert len(slot.backups) >= 1
+                assert len(slot.primary.photos) >= 1, f"{trip.trip_id} {slot.slot_id} missing real photos"
+                assert len(slot.primary.photo_spots) >= 1, f"{trip.trip_id} {slot.slot_id} missing photo spots"
 
 
 @pytest.mark.asyncio
@@ -173,3 +177,29 @@ def test_api_list_get_and_live_backup_swap(tmp_path: Path) -> None:
     assert updated_slot0["primary"]["place_id"] == backup_id
     # Original primary becomes the new backup so user can always swap back!
     assert any(b["place"]["place_id"] == original_primary_id for b in updated_slot0["backups"])
+
+
+def test_photo_kind_classification_and_ssrf_guard(tmp_path: Path) -> None:
+    assert classify_photo_kind("Tiệm cà phê Túi Mơ To thực đơn bảng giá", "https://example.com/a.jpg") == "menu"
+    assert classify_photo_kind("Khung cảnh Túi Mơ To check-in nhà kính", "https://example.com/b.jpg") == "checkin"
+    assert classify_photo_kind("Food at Bánh căn Lệ", "https://example.com/food.jpg") == "food"
+    assert classify_photo_kind("The interior of Okkio", "https://example.com/okkio-interior.jpg") == "space"
+
+    # SSRF guard blocks loopback, private LAN, and non-HTTP schemes
+    assert not is_safe_public_http_url("http://127.0.0.1:8000/secret")
+    assert not is_safe_public_http_url("http://localhost/admin")
+    assert not is_safe_public_http_url("http://169.254.169.254/latest/meta-data/")
+    assert not is_safe_public_http_url("http://192.168.1.1/router")
+    assert not is_safe_public_http_url("file:///etc/passwd")
+
+    settings = Settings(pokotrip_db_path=str(tmp_path / "proxy.sqlite3"))
+    app = create_app(settings)
+    client = TestClient(app)
+    bad_proxy = client.get("/api/image-proxy", params={"url": "http://127.0.0.1:8000/api/health"})
+    assert bad_proxy.status_code == 400
+
+    # Fallback photo spots always yield helpful venue-tailored tips
+    cafe = _mk_place("c1", "coffee", 11.95, 108.45)
+    spots = build_fallback_photo_spots(cafe)
+    assert len(spots) >= 2
+    assert all(sp.title and sp.angle_tip for sp in spots)

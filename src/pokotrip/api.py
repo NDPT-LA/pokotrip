@@ -8,9 +8,11 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import AsyncGenerator
 
-from fastapi import FastAPI, HTTPException
+from urllib.parse import urlparse
+
+from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import StreamingResponse
+from fastapi.responses import Response, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
 from pokotrip.agents.must_try import get_city_must_try_preview
@@ -21,6 +23,8 @@ from pokotrip.config import Settings, get_settings
 from pokotrip.models import AgentEvent, BackupOption, SwapSlotRequest, TripAgenda, TripRequest
 from pokotrip.seed_trips import build_showcase_trips
 from pokotrip.store import TripStore
+from pokotrip.tools.http_utils import is_safe_public_http_url, make_async_client
+from pokotrip.tools.media_scout import build_fallback_photo_spots, scout_place_media
 from pokotrip.tools.routing import compute_route_leg, haversine_km
 
 
@@ -29,9 +33,14 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     store = TripStore(cfg.db_path)
 
     def ensure_seed_trips() -> None:
-        if not store.list_trips():
-            for trip in build_showcase_trips():
+        existing_ids = {str(s["trip_id"]) for s in store.list_trips()}
+        for trip in build_showcase_trips():
+            if trip.trip_id not in existing_ids:
                 store.save_trip(trip)
+            else:
+                saved = store.get_trip(trip.trip_id)
+                if saved and not any(slot.primary.photos for d in saved.days for slot in d.slots):
+                    store.save_trip(trip)
 
     @asynccontextmanager
     async def lifespan(_: FastAPI) -> AsyncGenerator[None, None]:
@@ -71,6 +80,41 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @app.get("/api/must-try")
     async def must_try_preview(destination: str = "") -> dict[str, object]:
         return {"destination": destination, "items": get_city_must_try_preview(destination)}
+
+    @app.get("/api/image-proxy")
+    async def image_proxy(url: str = Query(..., min_length=10, max_length=1200)) -> Response:
+        """SSRF-safe image proxy fallback when a third-party review blog blocks browser Referer hotlinking."""
+        if not is_safe_public_http_url(url):
+            raise HTTPException(status_code=400, detail="URL ảnh không hợp lệ.")
+
+        parsed = urlparse(url)
+        headers = {
+            "User-Agent": (
+                "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+            ),
+            "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+            "Referer": f"{parsed.scheme}://{parsed.netloc}/",
+        }
+        try:
+            async with make_async_client(timeout=8.0, headers=headers) as client:
+                resp = await client.get(url)
+                if resp.status_code != 200:
+                    raise HTTPException(status_code=502, detail="Không tải được ảnh nguồn.")
+                ctype = (resp.headers.get("content-type") or "").split(";")[0].strip().lower()
+                if not ctype.startswith("image/"):
+                    raise HTTPException(status_code=415, detail="Tài nguyên không phải hình ảnh.")
+                if len(resp.content) > 6 * 1024 * 1024:
+                    raise HTTPException(status_code=413, detail="Ảnh vượt quá dung lượng cho phép.")
+                return Response(
+                    content=resp.content,
+                    media_type=ctype,
+                    headers={"Cache-Control": "public, max-age=86400"},
+                )
+        except HTTPException:
+            raise
+        except Exception as exc:
+            raise HTTPException(status_code=502, detail=f"Lỗi tải ảnh: {exc}") from exc
 
     @app.get("/api/trips/{trip_id}", response_model=TripAgenda)
     async def get_trip(trip_id: str) -> TripAgenda:
@@ -176,6 +220,23 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 trip.transport,
                 cfg,
             )
+
+        if not slot.primary.photo_spots:
+            slot.primary.photo_spots = build_fallback_photo_spots(slot.primary)
+        if not slot.primary.photos:
+            try:
+                photos, spots, reviews = await asyncio.wait_for(
+                    scout_place_media(slot.primary, trip.destination, cfg, max_photos=5),
+                    timeout=4.5,
+                )
+                if photos:
+                    slot.primary.photos = photos
+                if spots:
+                    slot.primary.photo_spots = spots
+                if reviews and not slot.primary.review_highlights:
+                    slot.primary.review_highlights = reviews
+            except Exception:
+                pass
 
         day_obj.total_distance_km = round(
             sum(s.route_to_next.distance_km for s in day_obj.slots if s.route_to_next),

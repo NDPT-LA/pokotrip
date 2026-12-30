@@ -87,9 +87,12 @@ def export_static_data(out_dir: Path, extra_trips: list | None = None) -> None:
     settings = get_settings()
     store = TripStore(settings.db_path)
 
-    all_trips = {t.trip_id: t for t in build_showcase_trips()}
+    showcase_trips = {t.trip_id: t for t in build_showcase_trips()}
+    all_trips = dict(showcase_trips)
     for summary in store.list_trips():
         tid = str(summary["trip_id"])
+        if tid in showcase_trips:
+            continue
         loaded = store.get_trip(tid)
         if loaded:
             all_trips[tid] = loaded

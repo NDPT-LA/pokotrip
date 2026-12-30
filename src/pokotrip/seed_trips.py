@@ -21,6 +21,7 @@ from pokotrip.models import (
     TripAgenda,
     TripRequest,
 )
+from pokotrip.place_media_catalog import apply_curated_media
 from pokotrip.tools.routing import build_google_maps_directions_url, haversine_km
 
 
@@ -154,7 +155,7 @@ def get_curated_candidates_for_city(destination: str) -> list[PlaceCandidate]:
     }
     for k, canonical in mapping.items():
         if k in low:
-            return [p.model_copy(deep=True) for p in CURATED_CITY_PLACES[canonical]]
+            return [apply_curated_media(p.model_copy(deep=True)) for p in CURATED_CITY_PLACES[canonical]]
     return []
 
 
@@ -738,10 +739,27 @@ def build_showcase_trips() -> list[TripAgenda]:
         trip.cafe_style = req.cafe_style
         trip.cuisine_prefs = req.cuisine_prefs
         trip.stay_style = req.stay_style
+        photo_total = 0
         for d in trip.days:
             for s in d.slots:
+                apply_curated_media(s.primary)
+                photo_total += len(s.primary.photos)
+                for b in s.backups:
+                    apply_curated_media(b.place)
                 if s.recommended_combo is None:
                     s.recommended_combo = build_menu_combo(s.primary, req.group_size, s.category, req.budget)
+        if "Real Venue Photos (Review Web & Wikimedia)" not in trip.data_sources:
+            trip.data_sources.append("Real Venue Photos (Review Web & Wikimedia)")
+        if not any(ev.agent == "Yuzu" for ev in trip.crew_log):
+            trip.crew_log.append(
+                AgentEvent(
+                    agent="Yuzu",
+                    role="Media & Photo Scout",
+                    emoji="📸",
+                    phase="media",
+                    message=f"Sưu tầm {photo_total} ảnh thực tế (không gian, món ăn, menu, góc check-in), trích đoạn review & mẹo góc chụp nổi bật cho từng điểm dừng!",
+                )
+            )
         trip.must_try = build_must_try_checklist(trip.center, trip.days)
         trip.souvenirs = build_souvenir_guide(trip.center)
         trip.practical_guide = build_practical_guide(req, trip.center, trip.days)

@@ -7,6 +7,7 @@ import re
 import uuid
 from typing import Awaitable, Callable
 
+from pokotrip.agents.media_scout import MediaScoutAgent
 from pokotrip.agents.must_try import build_must_try_checklist, build_souvenir_guide
 from pokotrip.agents.navigator import NavigatorAgent
 from pokotrip.agents.planner import PlannerAgent
@@ -74,7 +75,7 @@ class TripOrchestrator:
                 role="Coordinator",
                 emoji="🌿",
                 phase="scout",
-                message=f"Chào mừng tới PokoTrip! Bắt đầu triệu hồi đội 5 agent lên lịch {request.days} ngày tại {request.destination}...",
+                message=f"Chào mừng tới PokoTrip! Bắt đầu triệu hồi đội 6 agent lên lịch {request.days} ngày tại {request.destination}...",
             )
         )
 
@@ -86,6 +87,7 @@ class TripOrchestrator:
         verifier = VerifierAgent(emit)
         planner = PlannerAgent(emit)
         navigator = NavigatorAgent(emit)
+        media_scout = MediaScoutAgent(emit)
 
         data_sources: list[str] = []
         osm_stays = []
@@ -119,6 +121,14 @@ class TripOrchestrator:
             use_live_osrm=use_live_network,
             day1_start_time=request.start_time,
         )
+        days = await media_scout.run(
+            center.destination,
+            days,
+            self.settings,
+            use_live_network=use_live_network,
+        )
+        if use_live_network and any(s.primary.photos for d in days for s in d.slots):
+            data_sources.append("Real Venue Photos (Review Web & Wikimedia)")
 
         practical_guide = build_practical_guide(request, center, days, osm_stays=osm_stays)
         must_try = build_must_try_checklist(center, days, social_signals=signals)

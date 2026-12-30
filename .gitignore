@@ -16,3 +16,6 @@ data/*.db
 web/node_modules/
 web/dist/
 .DS_Store
+
+# Local raw demo videos (use docs/images/demo.gif or GitHub user-attachments in README)
+docs/*.mp4

@@ -2,10 +2,9 @@
 
 from __future__ import annotations
 
-import httpx
-
 from pokotrip.config import Settings
 from pokotrip.models import GeoCenter
+from pokotrip.tools.http_utils import make_async_client
 
 KNOWN_DESTINATIONS: dict[str, GeoCenter] = {
     "da lat": GeoCenter(
@@ -169,7 +168,7 @@ async def geocode_destination(destination: str, settings: Settings) -> GeoCenter
         "addressdetails": 1,
     }
     try:
-        async with httpx.AsyncClient(timeout=settings.http_timeout_seconds, headers=headers) as client:
+        async with make_async_client(timeout=settings.http_timeout_seconds, headers=headers) as client:
             resp = await client.get("https://nominatim.openstreetmap.org/search", params=params)
             resp.raise_for_status()
             rows = resp.json()

@@ -3,7 +3,7 @@
   "title": "Trường Châu 1 Ngày: Ăn Malo (Mochi Xoài), Cá Viên Khổng Lồ & Đạp Xe Biển",
   "subtitle": "Lịch trình đi bộ & đạp xe cực chill quanh đảo biển — gom đủ các món phải ăn ở Trường Châu!",
   "destination": "Trường Châu",
-  "created_at": "2026-12-29T07:03:41.758609+00:00",
+  "created_at": "2026-12-30T07:45:14.344168+00:00",
   "center": {
     "destination": "Trường Châu",
     "display_name": "Cheung Chau Island, Hong Kong",
@@ -266,6 +266,45 @@
                 "viral_score": 0.92
               }
             ],
+            "photos": [
+              {
+                "url": "https://hongkongtravel.com/images/f-cc-buns.webp",
+                "kind": "food",
+                "caption": "Bánh bao Bình An (Ping On Bun) đặc sản đảo Trường Châu",
+                "source_name": "HongKongTravel",
+                "source_url": "https://hongkongtravel.com/cheung-chau/"
+              },
+              {
+                "url": "https://hongkongtravel.com/images/card/f-cc-buntower.webp",
+                "kind": "checkin",
+                "caption": "Tháp bánh bao biểu tượng lễ hội đảo Trường Châu",
+                "source_name": "HongKongTravel",
+                "source_url": "https://hongkongtravel.com/cheung-chau/"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc cầm chiếc bánh bao Bình An (Ping On Bun) trước tiệm cổ",
+                "angle_tip": "Giơ chiếc bánh bao đóng dấu đỏ chữ 'Bình An' trước mặt tiền tiệm Kwok Kam Kee hơn 40 năm tuổi.",
+                "best_light": "09:00–10:30 sáng"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Kwok Kam Kee is not only famous for its Ping An Bun, but its chicken biscuits retain the flavor of decades ago, which few bakeries can do so well. His walnut cakes are also good.",
+                "url": "https://restaurantguru.com/%E9%83%AD%E9%8C%A6%E8%A8%98%E9%A4%85%E5%BA%97-Hong-Kong"
+              },
+              {
+                "author": "Openrice",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Home Restaurant Hong Kong Cheung Chau Kwok Kam Kee Cake Shop Photo 郭錦記餅店 Kwok Kam Kee Cake Shop 3.5 3.5 78 Reviews Taste Decor Service Hygiene Value | 2308 Cheung Chau Below $50 Hong…",
+                "url": "https://www.openrice.com/en/hongkong/r-kwok-kam-kee-cake-shop-cheung-chau-hong-kong-style-bakery-r1767/photos/interior?PhotoType=Inside"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=22.210200,114.027800",
             "website": "",
             "indoor": true
@@ -321,6 +360,38 @@
                       "Ăn vặt quốc dân"
                     ],
                     "viral_score": 0.94
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://static3.grubbio.com/8939g-albums-1.jpg",
+                    "kind": "food",
+                    "caption": "Ăn vặt đường phố nổi tiếng đảo Trường Châu",
+                    "source_name": "Review Web",
+                    "source_url": "https://www.discoverhongkong.com/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc cầm xiên cá viên khổng lồ dạo phố ven biển",
+                    "angle_tip": "Cầm xiên cá viên to bằng nắm tay chụp cận 2x với nền biển và phố đảo phía sau.",
+                    "best_light": "09:30–11:00"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Timeout",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "This legendary stall has been serving up its giant, chewy fishball skewers for more than 40 years.",
+                    "url": "https://www.timeout.hk/restaurant/kam-wing-tai-fish-balls"
+                  },
+                  {
+                    "author": "Facebook",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "Lúc mình coi clip này có nhiều cảm xúc lắm, biết được quy trình làm cá viên như thế nào, ông đã rất tâm huyết với tiệm cá viên ra sao, một ngày bình yên của ông nữa, ông đi dọc bãi…",
+                    "url": "https://www.facebook.com/longnhonghongkong/videos/c%C3%A1-vi%C3%AAn-%E1%BB%9F-cheung-chau-kim-wing-tai-fishball/506748734437508/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208900,114.028100",
@@ -407,6 +478,38 @@
                 "viral_score": 0.98
               }
             ],
+            "photos": [
+              {
+                "url": "https://static3.grubbio.com/8939g-albums-1.jpg",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Wan Sing Dessert",
+                "source_name": "Wan-sing-dessert",
+                "source_url": "https://wan-sing-dessert.grubbio.com/"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc bẻ đôi bánh Mochi Xoài (Malo) lộ nguyên má xoài mọng",
+                "angle_tip": "Cắn hoặc tách đôi chiếc Malo vỏ dẻo trắng lộ phần xoài vàng rực bên trong, chụp 2x trước biển hiệu Wan Sing.",
+                "best_light": "10:30–12:00"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Magicpin",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Wan Sing Dessert is a local place to enjoy meals within Cheung Chau , Hong Kong. Guests can explore different food choices here.",
+                "url": "https://magicpin.com/hong-kong/Hong-Kong/Cheung-Chau/Restaurant/Wan-Sing-Dessert/store/23180cc"
+              },
+              {
+                "author": "Discover Hong Kong",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "Mango features heavily on the menu , with signature items including mango coconut rice roll, a variety of mango smoothies, mango pomelo sago and mango tofu pudding.",
+                "url": "https://tastehk.discoverhongkong.com/en/restaurants/wan-sing-dessert"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208400,114.028400",
             "website": "",
             "indoor": true
@@ -462,6 +565,38 @@
                       "Ăn vặt quốc dân"
                     ],
                     "viral_score": 0.94
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://static3.grubbio.com/8939g-albums-1.jpg",
+                    "kind": "food",
+                    "caption": "Ăn vặt đường phố nổi tiếng đảo Trường Châu",
+                    "source_name": "Review Web",
+                    "source_url": "https://www.discoverhongkong.com/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc cầm xiên cá viên khổng lồ dạo phố ven biển",
+                    "angle_tip": "Cầm xiên cá viên to bằng nắm tay chụp cận 2x với nền biển và phố đảo phía sau.",
+                    "best_light": "09:30–11:00"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Timeout",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "This legendary stall has been serving up its giant, chewy fishball skewers for more than 40 years.",
+                    "url": "https://www.timeout.hk/restaurant/kam-wing-tai-fish-balls"
+                  },
+                  {
+                    "author": "Facebook",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "Lúc mình coi clip này có nhiều cảm xúc lắm, biết được quy trình làm cá viên như thế nào, ông đã rất tâm huyết với tiệm cá viên ra sao, một ngày bình yên của ông nữa, ông đi dọc bãi…",
+                    "url": "https://www.facebook.com/longnhonghongkong/videos/c%C3%A1-vi%C3%AAn-%E1%BB%9F-cheung-chau-kim-wing-tai-fishball/506748734437508/"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208900,114.028100",
@@ -547,6 +682,38 @@
                 "viral_score": 0.88
               }
             ],
+            "photos": [
+              {
+                "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_postmag/public/d8/images/canvas/2024/05/03/29b6560f-75af-44cc-83d6-2b25a6951185_a8bb0793.jpg?itok=Q-ROX6BG&v=1714708394",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Cheung Chau Seafood",
+                "source_name": "Review Web",
+                "source_url": "https://www.scmp.com/magazines/post-magazine/food-drink/article/3261268/15-best-places-eat-cheung-chau-hong-kong-island-packed-restaurants-and-cafes-where-old-meets-new"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc bàn hải sản tươi sống ngay sát bến tàu gió lộng",
+                "angle_tip": "Chụp góc 45° mâm nghêu xào tàu xì, tôm hấp tỏi với nền bến thuyền đánh cá Trường Châu phía sau.",
+                "best_light": "12:00–13:30"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Tripadvisor",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "We discovered this seafood restaurant by the seaside in Cheung Chau , and it was such a surprise!",
+                "url": "https://www.tripadvisor.com/Restaurant_Review-g294217-d21327085-Reviews-Hung_Lok_Seafood_Restaurant-Hong_Kong.html"
+              },
+              {
+                "author": "Ph",
+                "source": "review_web",
+                "rating": 4.4,
+                "text": "同埋我哋平日同埋12點前入座，所以唔多人，坐得舒適，傾計輕鬆食飯一下最啱。 The above review is the personal opinion of a user which does not represent OpenRice's point of view.",
+                "url": "https://ph.openrice.com/en/hongkong/review/%E9%95%B7%E6%B4%B2%E6%B5%B7%E9%AE%AE-%E9%A4%90%E5%BB%B3%E9%A6%96%E9%81%B8-e5653450"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=22.207200,114.028900",
             "website": "",
             "indoor": true
@@ -603,6 +770,38 @@
                       "Chốt ngày sát bến phà"
                     ],
                     "viral_score": 0.91
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_postmag/public/d8/images/canvas/2024/05/03/29b6560f-75af-44cc-83d6-2b25a6951185_a8bb0793.jpg?itok=Q-ROX6BG&v=1714708394",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại Cheung Chau Seafood",
+                    "source_name": "Review Web",
+                    "source_url": "https://www.scmp.com/magazines/post-magazine/food-drink/article/3261268/15-best-places-eat-cheung-chau-hong-kong-island-packed-restaurants-and-cafes-where-old-meets-new"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc phố hải sản lên đèn dọc bến cảng đêm",
+                    "angle_tip": "Chụp dãy bàn ngoài trời lung linh ánh đèn phản chiếu xuống mặt nước bến phà trước khi lên tàu về.",
+                    "best_light": "18:45–20:00 tối"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Openrice",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "蘇波記川湘粵菜館So Bor Kee ' s Address, Telephone Number, Ratings, Reviews , Photos and Menu , located at G/F, 11C Pak She Praya Road Cheung Chau .",
+                    "url": "https://www.openrice.com.cn/en/hongkong/r-so-bor-kee-cheung-chau-sichuan-seafood-r25713/menus"
+                  },
+                  {
+                    "author": "Sluurpy",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Menu , popular dishes, photos, opening hours and how to get there.",
+                    "url": "https://www.sluurpy.com/en/%E9%A6%99%E6%B8%AF/restaurant/6272199/so-bor-kee"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=22.206600,114.028400",
@@ -688,6 +887,45 @@
                 "viral_score": 0.89
               }
             ],
+            "photos": [
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Blick_%C3%BCber_Cheung_Chau.JPG/960px-Blick_%C3%BCber_Cheung_Chau.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Con phố đảo Trường Châu quanh Valor Coffee",
+                "source_name": "Wikipedia",
+                "source_url": "https://en.wikipedia.org/wiki/Cheung_Chau"
+              },
+              {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/CheungChaubun_mountain.jpg/960px-CheungChaubun_mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "kind": "space",
+                "caption": "Con phố đảo Trường Châu quanh Valor Coffee",
+                "source_name": "Wikipedia",
+                "source_url": "https://en.wikipedia.org/wiki/Cheung_Chau"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc quán gỗ tối giản giữa hẻm biển đảo Trường Châu",
+                "angle_tip": "Chụp ly Dirty Latte bên quầy gỗ sáng hoặc ghế băng nhỏ ngay cửa tiệm.",
+                "best_light": "13:30–15:00"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Sg",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "啡寮Valor Cheung Chau ' s Address, Telephone Number, Ratings, Reviews , Photos and Menu , located at G/F, 4 Sun Hing Street Cheung Chau .",
+                "url": "https://sg.openrice.com/en/hongkong/r-valor-cheung-chau-cheung-chau-western-r546673"
+              },
+              {
+                "author": "RestaurantGuru",
+                "source": "review_web",
+                "rating": 4.6,
+                "text": "The actual menu of the Valor Cheung Chau cafe . Prices and visitors' opinions on dishes.",
+                "url": "https://restaurantguru.com/Valor-Hong-Kong/menu"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=22.207900,114.029400",
             "website": "",
             "indoor": true
@@ -745,6 +983,38 @@
                       "4.6★ Google Maps"
                     ],
                     "viral_score": 0.98
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://static3.grubbio.com/8939g-albums-1.jpg",
+                    "kind": "food",
+                    "caption": "Ảnh thực tế tại Wan Sing Dessert",
+                    "source_name": "Wan-sing-dessert",
+                    "source_url": "https://wan-sing-dessert.grubbio.com/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc bẻ đôi bánh Mochi Xoài (Malo) lộ nguyên má xoài mọng",
+                    "angle_tip": "Cắn hoặc tách đôi chiếc Malo vỏ dẻo trắng lộ phần xoài vàng rực bên trong, chụp 2x trước biển hiệu Wan Sing.",
+                    "best_light": "10:30–12:00"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Magicpin",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Wan Sing Dessert is a local place to enjoy meals within Cheung Chau , Hong Kong. Guests can explore different food choices here.",
+                    "url": "https://magicpin.com/hong-kong/Hong-Kong/Cheung-Chau/Restaurant/Wan-Sing-Dessert/store/23180cc"
+                  },
+                  {
+                    "author": "Discover Hong Kong",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "Mango features heavily on the menu , with signature items including mango coconut rice roll, a variety of mango smoothies, mango pomelo sago and mango tofu pudding.",
+                    "url": "https://tastehk.discoverhongkong.com/en/restaurants/wan-sing-dessert"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208400,114.028400",
@@ -829,6 +1099,59 @@
                 "viral_score": 0.9
               }
             ],
+            "photos": [
+              {
+                "url": "https://hongkongtravel.com/images/card/f-cc-buntower.webp",
+                "kind": "food",
+                "caption": "Tháp bánh bao cạnh miếu trong mùa lễ hội",
+                "source_name": "Hongkongtravel",
+                "source_url": "https://hongkongtravel.com/vi/cheung-chau/things-to-do/"
+              },
+              {
+                "url": "https://hongkongtravel.com/images/f-cc-buns.webp",
+                "kind": "food",
+                "caption": "Will629 · CC BY-SA 4.0",
+                "source_name": "Hongkongtravel",
+                "source_url": "https://hongkongtravel.com/vi/cheung-chau/things-to-do/"
+              },
+              {
+                "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/08/jAaJUeMh-cheung-chau-island-7-1024x684.jpg",
+                "kind": "food",
+                "caption": "Bãi biển Tung Wan trên Đảo Trường Châu",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/cheung-chau-island-acc/264536"
+              },
+              {
+                "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/08/OVvvvCdg-cheung-chau-island-5.jpg",
+                "kind": "food",
+                "caption": "Bãi biển Kwun Yam Wan với màu nước trong vắt",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/cheung-chau-island-acc/264536"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc đạp xe ven biển Tung Wan & hàng thuyền đầy màu sắc",
+                "angle_tip": "Chụp góc 1x dọc đường ven biển với bãi cát trắng mịn và bầu trời trong xanh không bóng ô tô.",
+                "best_light": "14:30–16:15 nắng chiều dịu"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Hongkongtravel",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Bãi Tung Wan (東灣泳灘, Đông Loan) là bãi cát cong rộng ở phía đông eo đất, cách bến mười phút đi bộ.",
+                "url": "https://hongkongtravel.com/vi/cheung-chau/things-to-do/"
+              },
+              {
+                "author": "Tripadvisor",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Đây là nơi tuyệt vời để nghỉ ngơi cùng bạn bè. Một nơi bạn có thể đi chơi cùng bạn bè hoặc gia đình.",
+                "url": "https://www.tripadvisor.com.vn/Attraction_Review-g294217-d20209891-Reviews-Tung_Wan_Beach-Hong_Kong.html"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208100,114.031500",
             "website": "",
             "indoor": false
@@ -875,6 +1198,45 @@
                       "Không gian gỗ tối giản"
                     ],
                     "viral_score": 0.89
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Blick_%C3%BCber_Cheung_Chau.JPG/960px-Blick_%C3%BCber_Cheung_Chau.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Con phố đảo Trường Châu quanh Valor Coffee",
+                    "source_name": "Wikipedia",
+                    "source_url": "https://en.wikipedia.org/wiki/Cheung_Chau"
+                  },
+                  {
+                    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/CheungChaubun_mountain.jpg/960px-CheungChaubun_mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                    "kind": "space",
+                    "caption": "Con phố đảo Trường Châu quanh Valor Coffee",
+                    "source_name": "Wikipedia",
+                    "source_url": "https://en.wikipedia.org/wiki/Cheung_Chau"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc quán gỗ tối giản giữa hẻm biển đảo Trường Châu",
+                    "angle_tip": "Chụp ly Dirty Latte bên quầy gỗ sáng hoặc ghế băng nhỏ ngay cửa tiệm.",
+                    "best_light": "13:30–15:00"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Sg",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "啡寮Valor Cheung Chau ' s Address, Telephone Number, Ratings, Reviews , Photos and Menu , located at G/F, 4 Sun Hing Street Cheung Chau .",
+                    "url": "https://sg.openrice.com/en/hongkong/r-valor-cheung-chau-cheung-chau-western-r546673"
+                  },
+                  {
+                    "author": "RestaurantGuru",
+                    "source": "review_web",
+                    "rating": 4.6,
+                    "text": "The actual menu of the Valor Cheung Chau cafe . Prices and visitors' opinions on dishes.",
+                    "url": "https://restaurantguru.com/Valor-Hong-Kong/menu"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=22.207900,114.029400",
@@ -959,6 +1321,38 @@
                 "viral_score": 0.93
               }
             ],
+            "photos": [
+              {
+                "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/08/jAaJUeMh-cheung-chau-island-7-1024x684.jpg",
+                "kind": "checkin",
+                "caption": "Toàn cảnh vịnh biển đảo Trường Châu nhìn từ trên cao",
+                "source_name": "Traveloka",
+                "source_url": "https://www.traveloka.com/vi-vn/explore/destination/cheung-chau-island-acc/264536"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc đình North Lookout nhìn trọn eo biển hình quả tạ",
+                "angle_tip": "Chụp toàn cảnh 0.5x–1x từ đỉnh đồi nhìn xuống hai bờ vịnh Trường Châu và ánh nắng hoàng hôn rải vàng mặt biển.",
+                "best_light": "16:50–17:45 (giờ vàng)"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Youtube",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "The North Lookout Pavilion is the highest point on Cheung Chau . Below it, the turquoise waters of Tung Wan glisten beautifully in the distance.",
+                "url": "https://www.youtube.com/watch?v=L2i3syeMEf8"
+              },
+              {
+                "author": "Time Out",
+                "source": "review_web",
+                "rating": 4.7,
+                "text": "Take the gentle 20-minute hike from the pier to the highest point of Cheung Chau around dusk, when the turquoise waters are muttered with hues of gold from the subdued rays of the…",
+                "url": "https://www.timeout.com/hong-kong/attractions/north-lookout-pavilion"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=22.215600,114.033800",
             "website": "",
             "indoor": false
@@ -1004,6 +1398,59 @@
                       "Đảo không ô tô"
                     ],
                     "viral_score": 0.9
+                  }
+                ],
+                "photos": [
+                  {
+                    "url": "https://hongkongtravel.com/images/card/f-cc-buntower.webp",
+                    "kind": "food",
+                    "caption": "Tháp bánh bao cạnh miếu trong mùa lễ hội",
+                    "source_name": "Hongkongtravel",
+                    "source_url": "https://hongkongtravel.com/vi/cheung-chau/things-to-do/"
+                  },
+                  {
+                    "url": "https://hongkongtravel.com/images/f-cc-buns.webp",
+                    "kind": "food",
+                    "caption": "Will629 · CC BY-SA 4.0",
+                    "source_name": "Hongkongtravel",
+                    "source_url": "https://hongkongtravel.com/vi/cheung-chau/things-to-do/"
+                  },
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/08/jAaJUeMh-cheung-chau-island-7-1024x684.jpg",
+                    "kind": "food",
+                    "caption": "Bãi biển Tung Wan trên Đảo Trường Châu",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/cheung-chau-island-acc/264536"
+                  },
+                  {
+                    "url": "https://s3-ap-southeast-1.amazonaws.com/cntatr-assets-ap-southeast-1-250226768838-55a62c9399d4d8a6/2023/08/OVvvvCdg-cheung-chau-island-5.jpg",
+                    "kind": "food",
+                    "caption": "Bãi biển Kwun Yam Wan với màu nước trong vắt",
+                    "source_name": "Traveloka",
+                    "source_url": "https://www.traveloka.com/vi-vn/explore/destination/cheung-chau-island-acc/264536"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc đạp xe ven biển Tung Wan & hàng thuyền đầy màu sắc",
+                    "angle_tip": "Chụp góc 1x dọc đường ven biển với bãi cát trắng mịn và bầu trời trong xanh không bóng ô tô.",
+                    "best_light": "14:30–16:15 nắng chiều dịu"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Hongkongtravel",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Bãi Tung Wan (東灣泳灘, Đông Loan) là bãi cát cong rộng ở phía đông eo đất, cách bến mười phút đi bộ.",
+                    "url": "https://hongkongtravel.com/vi/cheung-chau/things-to-do/"
+                  },
+                  {
+                    "author": "Tripadvisor",
+                    "source": "review_web",
+                    "rating": 4.5,
+                    "text": "Đây là nơi tuyệt vời để nghỉ ngơi cùng bạn bè. Một nơi bạn có thể đi chơi cùng bạn bè hoặc gia đình.",
+                    "url": "https://www.tripadvisor.com.vn/Attraction_Review-g294217-d20209891-Reviews-Tung_Wan_Beach-Hong_Kong.html"
                   }
                 ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208100,114.031500",
@@ -1089,6 +1536,38 @@
                 "viral_score": 0.91
               }
             ],
+            "photos": [
+              {
+                "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_postmag/public/d8/images/canvas/2024/05/03/29b6560f-75af-44cc-83d6-2b25a6951185_a8bb0793.jpg?itok=Q-ROX6BG&v=1714708394",
+                "kind": "food",
+                "caption": "Ảnh thực tế tại Cheung Chau Seafood",
+                "source_name": "Review Web",
+                "source_url": "https://www.scmp.com/magazines/post-magazine/food-drink/article/3261268/15-best-places-eat-cheung-chau-hong-kong-island-packed-restaurants-and-cafes-where-old-meets-new"
+              }
+            ],
+            "photo_spots": [
+              {
+                "title": "Góc phố hải sản lên đèn dọc bến cảng đêm",
+                "angle_tip": "Chụp dãy bàn ngoài trời lung linh ánh đèn phản chiếu xuống mặt nước bến phà trước khi lên tàu về.",
+                "best_light": "18:45–20:00 tối"
+              }
+            ],
+            "review_highlights": [
+              {
+                "author": "Openrice",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "蘇波記川湘粵菜館So Bor Kee ' s Address, Telephone Number, Ratings, Reviews , Photos and Menu , located at G/F, 11C Pak She Praya Road Cheung Chau .",
+                "url": "https://www.openrice.com.cn/en/hongkong/r-so-bor-kee-cheung-chau-sichuan-seafood-r25713/menus"
+              },
+              {
+                "author": "Sluurpy",
+                "source": "review_web",
+                "rating": 4.5,
+                "text": "Menu , popular dishes, photos, opening hours and how to get there.",
+                "url": "https://www.sluurpy.com/en/%E9%A6%99%E6%B8%AF/restaurant/6272199/so-bor-kee"
+              }
+            ],
             "maps_url": "https://www.google.com/maps/search/?api=1&query=22.206600,114.028400",
             "website": "",
             "indoor": true
@@ -1146,6 +1625,38 @@
                     "viral_score": 0.94
                   }
                 ],
+                "photos": [
+                  {
+                    "url": "https://static3.grubbio.com/8939g-albums-1.jpg",
+                    "kind": "food",
+                    "caption": "Ăn vặt đường phố nổi tiếng đảo Trường Châu",
+                    "source_name": "Review Web",
+                    "source_url": "https://www.discoverhongkong.com/"
+                  }
+                ],
+                "photo_spots": [
+                  {
+                    "title": "Góc cầm xiên cá viên khổng lồ dạo phố ven biển",
+                    "angle_tip": "Cầm xiên cá viên to bằng nắm tay chụp cận 2x với nền biển và phố đảo phía sau.",
+                    "best_light": "09:30–11:00"
+                  }
+                ],
+                "review_highlights": [
+                  {
+                    "author": "Timeout",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "This legendary stall has been serving up its giant, chewy fishball skewers for more than 40 years.",
+                    "url": "https://www.timeout.hk/restaurant/kam-wing-tai-fish-balls"
+                  },
+                  {
+                    "author": "Facebook",
+                    "source": "review_web",
+                    "rating": 4.4,
+                    "text": "Lúc mình coi clip này có nhiều cảm xúc lắm, biết được quy trình làm cá viên như thế nào, ông đã rất tâm huyết với tiệm cá viên ra sao, một ngày bình yên của ông nữa, ông đi dọc bãi…",
+                    "url": "https://www.facebook.com/longnhonghongkong/videos/c%C3%A1-vi%C3%AAn-%E1%BB%9F-cheung-chau-kim-wing-tai-fishball/506748734437508/"
+                  }
+                ],
                 "maps_url": "https://www.google.com/maps/search/?api=1&query=22.208900,114.028100",
                 "website": "",
                 "indoor": true
@@ -1164,7 +1675,7 @@
   ],
   "crew_log": [
     {
-      "timestamp": "2026-12-29T07:03:41.758602+00:00",
+      "timestamp": "2026-12-30T07:45:14.344159+00:00",
       "agent": "Mochi",
       "role": "Social Scout",
       "emoji": "🍡",
@@ -1173,7 +1684,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758604+00:00",
+      "timestamp": "2026-12-30T07:45:14.344161+00:00",
       "agent": "Bento",
       "role": "Map Scout",
       "emoji": "🍱",
@@ -1182,7 +1693,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758605+00:00",
+      "timestamp": "2026-12-30T07:45:14.344163+00:00",
       "agent": "Kuro",
       "role": "Verifier",
       "emoji": "🔍",
@@ -1191,7 +1702,7 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758606+00:00",
+      "timestamp": "2026-12-30T07:45:14.344164+00:00",
       "agent": "Pip",
       "role": "Itinerary Planner",
       "emoji": "🗺️",
@@ -1200,12 +1711,21 @@
       "detail": {}
     },
     {
-      "timestamp": "2026-12-29T07:03:41.758608+00:00",
+      "timestamp": "2026-12-30T07:45:14.344166+00:00",
       "agent": "Tama",
       "role": "Route Navigator",
       "emoji": "🧭",
       "phase": "route",
       "message": "Hoàn thiện vòng đi bộ mượt quanh bến phà → bãi biển → hải sản tối sát cửa lên phà!",
+      "detail": {}
+    },
+    {
+      "timestamp": "2026-12-30T07:45:14.345659+00:00",
+      "agent": "Yuzu",
+      "role": "Media & Photo Scout",
+      "emoji": "📸",
+      "phase": "media",
+      "message": "Sưu tầm 12 ảnh thực tế (không gian, món ăn, menu, góc check-in), trích đoạn review & mẹo góc chụp nổi bật cho từng điểm dừng!",
       "detail": {}
     }
   ],
@@ -1213,7 +1733,8 @@
     "OpenStreetMap",
     "OSRM Routing",
     "DuckDuckGo Must-Try",
-    "PokoTrip Verified Gems"
+    "PokoTrip Verified Gems",
+    "Real Venue Photos (Review Web & Wikimedia)"
   ],
   "llm_provider_used": "curated_showcase"
 }

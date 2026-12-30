@@ -31,6 +31,29 @@ export type IslandTheme = "highland_pine" | "sunny_street" | "sakura_town" | "co
 export type CafeStyle = "view" | "quality" | "both";
 export type StayStyle = "any" | "none" | "homestay" | "hotel" | "resort" | "budget";
 export type BudgetTier = "flexible" | "budget" | "moderate" | "treat" | "custom";
+export type PhotoKind = "space" | "food" | "menu" | "checkin";
+
+export interface PlacePhoto {
+  url: string;
+  kind: PhotoKind;
+  caption: string;
+  source_name: string;
+  source_url: string;
+}
+
+export interface PhotoSpot {
+  title: string;
+  angle_tip: string;
+  best_light: string;
+}
+
+export interface ReviewHighlight {
+  author: string;
+  source: "google_maps" | "review_web" | "tiktok" | "curated";
+  rating: number | null;
+  text: string;
+  url: string;
+}
 
 export interface MenuComboSuggestion {
   title: string;
@@ -124,6 +147,9 @@ export interface PlaceCandidate {
   social_buzz_score: number;
   social_reason: string;
   social_signals: SocialSignal[];
+  photos?: PlacePhoto[];
+  photo_spots?: PhotoSpot[];
+  review_highlights?: ReviewHighlight[];
   maps_url: string;
   website: string;
   indoor: boolean;
